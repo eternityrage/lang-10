@@ -9683,6 +9683,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T19:23:36.456327",
+      "dialogue": {
+        "topic": "Piazza greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "target_text": "Ciao, come stai?",
+            "japanese": "Ciao, come stai?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Good, thanks! And you?",
+            "target_text": "Bene, grazie! E tu?",
+            "japanese": "Bene, grazie! E tu?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Very well, thanks.",
+            "target_text": "Molto bene, grazie.",
+            "japanese": "Molto bene, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Well then, see you soon!",
+            "target_text": "Allora, a presto!",
+            "japanese": "Allora, a presto!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
