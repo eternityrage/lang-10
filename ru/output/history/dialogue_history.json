@@ -10719,6 +10719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T23:33:31.575389",
+      "dialogue": {
+        "topic": "Taxi to the metro",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, to the metro?",
+            "russian": "Здравствуйте, до метро можно?",
+            "translit": "Zdravstvuyte, do metro mozhno?",
+            "japanese": "Здравствуйте, до метро можно?",
+            "romaji": "Zdravstvuyte, do metro mozhno?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, get in!",
+            "russian": "Да, конечно, садитесь!",
+            "translit": "Da, konechno, sadites!",
+            "japanese": "Да, конечно, садитесь!",
+            "romaji": "Da, konechno, sadites!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far from here?",
+            "russian": "Это далеко отсюда?",
+            "translit": "Eto daleko otsyuda?",
+            "japanese": "Это далеко отсюда?",
+            "romaji": "Eto daleko otsyuda?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, five minutes.",
+            "russian": "Нет, пять минут.",
+            "translit": "Net, pyat minut.",
+            "japanese": "Нет, пять минут.",
+            "romaji": "Net, pyat minut."
+          }
+        ]
+      }
     }
   ]
 }
