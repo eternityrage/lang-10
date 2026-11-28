@@ -9611,6 +9611,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T19:48:21.204313",
+      "dialogue": {
+        "topic": "Rio Beach & Coconut Water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, beach today?",
+            "target_text": "Oi, praia hoje?",
+            "japanese": "Oi, praia hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, beautiful day!",
+            "target_text": "Claro, dia lindo!",
+            "japanese": "Claro, dia lindo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Coconut water too?",
+            "target_text": "Água de coco também?",
+            "japanese": "Água de coco também?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, at the kiosk!",
+            "target_text": "Sim, no quiosque!",
+            "japanese": "Sim, no quiosque!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
