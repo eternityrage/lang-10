@@ -10719,6 +10719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T19:29:42.466873",
+      "dialogue": {
+        "topic": "Hongdae cafe window seat",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is there a window seat?",
+            "korean": "창가 자리 있어요?",
+            "romaja": "Changga jari isseoyo?",
+            "japanese": "창가 자리 있어요?",
+            "romaji": "Changga jari isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is!",
+            "korean": "네, 자리 있어요!",
+            "romaja": "Ne, jari isseoyo!",
+            "japanese": "네, 자리 있어요!",
+            "romaji": "Ne, jari isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I take photos?",
+            "korean": "사진 찍어도 돼요?",
+            "romaja": "Sajin jjigeodo dwaeyo?",
+            "japanese": "사진 찍어도 돼요?",
+            "romaji": "Sajin jjigeodo dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, sit here!",
+            "korean": "좋아요, 여기 앉아요!",
+            "romaja": "Joayo, yeogi anjayo!",
+            "japanese": "좋아요, 여기 앉아요!",
+            "romaji": "Joayo, yeogi anjayo!"
+          }
+        ]
+      }
     }
   ]
 }
