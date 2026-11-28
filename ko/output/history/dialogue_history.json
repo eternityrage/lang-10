@@ -10759,6 +10759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T23:20:55.389122",
+      "dialogue": {
+        "topic": "A cute coffee date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have time today?",
+            "korean": "오늘 시간 있어요?",
+            "romaja": "Oneul sigan isseoyo?",
+            "japanese": "오늘 시간 있어요?",
+            "romaji": "Oneul sigan isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I have time!",
+            "korean": "네, 시간 있어요!",
+            "romaja": "Ne, sigan isseoyo!",
+            "japanese": "네, 시간 있어요!",
+            "romaji": "Ne, sigan isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we drink coffee together?",
+            "korean": "같이 커피 마실래요?",
+            "romaja": "Gachi keopi masillaeyo?",
+            "japanese": "같이 커피 마실래요?",
+            "romaji": "Gachi keopi masillaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, my heart flutters too!",
+            "korean": "좋아요, 저도 설레요!",
+            "romaja": "Joayo, jeodo seolleyo!",
+            "japanese": "좋아요, 저도 설레요!",
+            "romaji": "Joayo, jeodo seolleyo!"
+          }
+        ]
+      }
     }
   ]
 }
