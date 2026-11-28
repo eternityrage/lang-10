@@ -9647,6 +9647,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T19:05:35.155265",
+      "dialogue": {
+        "topic": "Música y refresco",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the music good?",
+            "target_text": "Hola, ¿la música está buena?",
+            "japanese": "Hola, ¿la música está buena?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very good!",
+            "target_text": "¡Sí, está muy buena!",
+            "japanese": "¡Sí, está muy buena!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want a soda?",
+            "target_text": "¿Quieres un refresco?",
+            "japanese": "¿Quieres un refresco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks, friend.",
+            "target_text": "Sí, gracias, amigo.",
+            "japanese": "Sí, gracias, amigo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
