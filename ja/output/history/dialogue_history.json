@@ -8671,6 +8671,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T22:44:21.875046",
+      "dialogue": {
+        "topic": "Tea invitation",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, your smile is lovely.",
+            "japanese": "マグさん、えがおが すてきです。",
+            "romaji": "Magu-san, egao ga suteki desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you. I am happy.",
+            "japanese": "ありがとう。うれしいです。",
+            "romaji": "Arigatou. Ureshii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Have tea with me?",
+            "japanese": "いっしょに おちゃしませんか？",
+            "romaji": "Issho ni ocha shimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's do it.",
+            "japanese": "はい、しましょう。",
+            "romaji": "Hai, shimashou."
+          }
+        ]
+      }
     }
   ]
 }
