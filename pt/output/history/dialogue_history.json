@@ -9647,6 +9647,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T23:39:37.367043",
+      "dialogue": {
+        "topic": "Uber to Pinheiros in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you going to Pinheiros?",
+            "target_text": "Oi, vai para Pinheiros?",
+            "japanese": "Oi, vai para Pinheiros?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go!",
+            "target_text": "Sim, vamos lá!",
+            "japanese": "Sim, vamos lá!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it take long now?",
+            "target_text": "Demora muito agora?",
+            "japanese": "Demora muito agora?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only fifteen minutes!",
+            "target_text": "Só quinze minutos!",
+            "japanese": "Só quinze minutos!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
