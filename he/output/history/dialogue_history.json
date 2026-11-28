@@ -10719,6 +10719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T18:59:18.717540",
+      "dialogue": {
+        "topic": "Shopping & Boutiques",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have black shoes?",
+            "target_text": "שלום, יש נעליים שחורות?",
+            "transliteration": "Shalom, yesh na'alayim shchorot?",
+            "japanese": "שלום, יש נעליים שחורות?",
+            "romaji": "Shalom, yesh na'alayim shchorot?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, what size?",
+            "target_text": "כן, בטח, איזו מידה?",
+            "transliteration": "Ken, betach, eizo mida?",
+            "japanese": "כן, בטח, איזו מידה?",
+            "romaji": "Ken, betach, eizo mida?"
+          },
+          {
+            "speaker": "A",
+            "english": "Size thirty-eight, please.",
+            "target_text": "מידה שלושים ושמונה, בבקשה.",
+            "transliteration": "Mida shloshim u-shmone, bevakasha.",
+            "japanese": "מידה שלושים ושמונה, בבקשה.",
+            "romaji": "Mida shloshim u-shmone, bevakasha."
+          },
+          {
+            "speaker": "B",
+            "english": "Great, here are the shoes.",
+            "target_text": "מעולה, הנה הנעליים.",
+            "transliteration": "Me'ule, hine ha-na'alayim.",
+            "japanese": "מעולה, הנה הנעליים.",
+            "romaji": "Me'ule, hine ha-na'alayim."
+          }
+        ]
+      }
     }
   ]
 }
