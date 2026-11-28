@@ -9719,6 +9719,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-28T19:17:36.864904",
+      "dialogue": {
+        "topic": "Bus in Berlin",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the bus coming soon?",
+            "target_text": "Kommt der Bus bald?",
+            "japanese": "Kommt der Bus bald?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes!",
+            "target_text": "Ja, in zwei Minuten!",
+            "japanese": "Ja, in zwei Minuten!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, to Kreuzberg?",
+            "target_text": "Super, nach Kreuzberg?",
+            "japanese": "Super, nach Kreuzberg?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, get in!",
+            "target_text": "Ja, steig ein!",
+            "japanese": "Ja, steig ein!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
