@@ -10839,6 +10839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T14:15:33.225970",
+      "dialogue": {
+        "topic": "Tel Aviv Kiosk Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there iced coffee?",
+            "target_text": "היי, יש קפה קר?",
+            "transliteration": "Hai, yesh kafe kar?",
+            "japanese": "היי, יש קפה קר?",
+            "romaji": "Hai, yesh kafe kar?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cold coffee!",
+            "target_text": "כן, קפה קר מאוד!",
+            "transliteration": "Ken, kafe kar me'od!",
+            "japanese": "כן, קפה קר מאוד!",
+            "romaji": "Ken, kafe kar me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, one please.",
+            "target_text": "מעולה, אחד בבקשה.",
+            "transliteration": "Me'ule, echad bevakasha.",
+            "japanese": "מעולה, אחד בבקשה.",
+            "romaji": "Me'ule, echad bevakasha."
+          },
+          {
+            "speaker": "B",
+            "english": "Here, have a good day!",
+            "target_text": "הנה, יום טוב!",
+            "transliteration": "Hine, yom tov!",
+            "japanese": "הנה, יום טוב!",
+            "romaji": "Hine, yom tov!"
+          }
+        ]
+      }
     }
   ]
 }
