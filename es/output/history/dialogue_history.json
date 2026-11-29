@@ -9827,6 +9827,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T23:16:43.979500",
+      "dialogue": {
+        "topic": "Ordering tortilla at a café",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have tortilla?",
+            "target_text": "Hola, ¿hay tortilla?",
+            "japanese": "Hola, ¿hay tortilla?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very tasty.",
+            "target_text": "Sí, está muy rica.",
+            "japanese": "Sí, está muy rica.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one slice, please.",
+            "target_text": "Quiero una porción, por favor.",
+            "japanese": "Quiero una porción, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here you go.",
+            "target_text": "Claro, aquí tienes.",
+            "japanese": "Claro, aquí tienes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
