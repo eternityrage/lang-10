@@ -9899,6 +9899,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T23:29:01.967816",
+      "dialogue": {
+        "topic": "Asking for a photo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, can you help?",
+            "target_text": "Entschuldigung, können Sie helfen?",
+            "japanese": "Entschuldigung, können Sie helfen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A photo, please.",
+            "target_text": "Ein Foto, bitte.",
+            "japanese": "Ein Foto, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, no problem!",
+            "target_text": "Natürlich, kein Problem!",
+            "japanese": "Natürlich, kein Problem!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
