@@ -10879,6 +10879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:17:28.101763",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there hot coffee?",
+            "target_text": "שלום, יש קפה חם?",
+            "transliteration": "Shalom, yesh kafe cham?",
+            "japanese": "שלום, יש קפה חם?",
+            "romaji": "Shalom, yesh kafe cham?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh coffee!",
+            "target_text": "כן, קפה טרי מאוד!",
+            "transliteration": "Ken, kafe tari me'od!",
+            "japanese": "כן, קפה טרי מאוד!",
+            "romaji": "Ken, kafe tari me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is there also a croissant?",
+            "target_text": "יש גם קרואסון?",
+            "transliteration": "Yesh gam kruason?",
+            "japanese": "יש גם קרואסון?",
+            "romaji": "Yesh gam kruason?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a warm croissant for you.",
+            "target_text": "כן, קרואסון חם בשבילך.",
+            "transliteration": "Ken, kruason cham bishvilcha.",
+            "japanese": "כן, קרואסון חם בשבילך.",
+            "romaji": "Ken, kruason cham bishvilcha."
+          }
+        ]
+      }
     }
   ]
 }
