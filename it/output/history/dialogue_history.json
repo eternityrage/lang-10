@@ -9791,6 +9791,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T14:41:06.878531",
+      "dialogue": {
+        "topic": "Rome & Florence Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you see the bridge?",
+            "target_text": "Ciao, vedi il ponte?",
+            "japanese": "Ciao, vedi il ponte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it’s beautiful!",
+            "target_text": "Sì, è bellissimo!",
+            "japanese": "Sì, è bellissimo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go to the Duomo?",
+            "target_text": "Andiamo verso il Duomo?",
+            "japanese": "Andiamo verso il Duomo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go slowly.",
+            "target_text": "Sì, andiamo piano.",
+            "japanese": "Sì, andiamo piano.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
