@@ -9863,6 +9863,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T14:28:43.420728",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have this dress?",
+            "target_text": "Bonjour, vous avez cette robe ?",
+            "japanese": "Bonjour, vous avez cette robe ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I try it on?",
+            "target_text": "Je peux l’essayer ?",
+            "japanese": "Je peux l’essayer ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the fitting room is there.",
+            "target_text": "Oui, la cabine est là.",
+            "japanese": "Oui, la cabine est là.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
