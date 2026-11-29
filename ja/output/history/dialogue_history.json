@@ -8735,6 +8735,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T14:09:16.533037",
+      "dialogue": {
+        "topic": "Too Hot Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you hot?",
+            "japanese": "マグさん、あついですか？",
+            "romaji": "Magu-san, atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little hot.",
+            "japanese": "はい、ちょっと あついです。",
+            "romaji": "Hai, chotto atsui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall I blow?",
+            "japanese": "ふうふう しましょうか？",
+            "romaji": "Fuu fuu shimashou ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please!",
+            "japanese": "はい、おねがいします！",
+            "romaji": "Hai, onegai shimasu!"
+          }
+        ]
+      }
     }
   ]
 }
