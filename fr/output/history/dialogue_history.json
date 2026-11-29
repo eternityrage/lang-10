@@ -9827,6 +9827,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T04:00:38.147801",
+      "dialogue": {
+        "topic": "Metro & Travel - Finding the Exit",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, where is the exit?",
+            "target_text": "Bonjour, où est la sortie ?",
+            "japanese": "Bonjour, où est la sortie ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Over there, on the right!",
+            "target_text": "Là-bas, à droite !",
+            "japanese": "Là-bas, à droite !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it very far?",
+            "target_text": "C'est très loin ?",
+            "japanese": "C'est très loin ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, very close!",
+            "target_text": "Non, tout près !",
+            "japanese": "Non, tout près !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
