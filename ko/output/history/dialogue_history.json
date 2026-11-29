@@ -10839,6 +10839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T14:47:31.236880",
+      "dialogue": {
+        "topic": "Movie Date Heart Flutter",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to watch a movie today?",
+            "korean": "오늘 영화 볼래?",
+            "romaja": "Oneul yeonghwa bollae?",
+            "japanese": "오늘 영화 볼래?",
+            "romaji": "Oneul yeonghwa bollae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, I’m so excited!",
+            "korean": "좋아, 정말 설레!",
+            "romaja": "Joa, jeongmal seolle!",
+            "japanese": "좋아, 정말 설레!",
+            "romaji": "Joa, jeongmal seolle!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I hold your hand?",
+            "korean": "손 잡아도 돼?",
+            "romaja": "Son jabado dwae?",
+            "japanese": "손 잡아도 돼?",
+            "romaji": "Son jabado dwae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure. Let’s go!",
+            "korean": "응, 좋아. 가자!",
+            "romaja": "Eung, joa. Gaja!",
+            "japanese": "응, 좋아. 가자!",
+            "romaji": "Eung, joa. Gaja!"
+          }
+        ]
+      }
     }
   ]
 }
