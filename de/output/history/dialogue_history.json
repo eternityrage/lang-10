@@ -9827,6 +9827,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T14:34:55.734670",
+      "dialogue": {
+        "topic": "Polite Requests",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have time?",
+            "target_text": "Entschuldigung, haben Sie Zeit?",
+            "japanese": "Entschuldigung, haben Sie Zeit?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can you help me?",
+            "target_text": "Können Sie mir helfen?",
+            "japanese": "Können Sie mir helfen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, gladly.",
+            "target_text": "Natürlich, ich helfe gern.",
+            "japanese": "Natürlich, ich helfe gern.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
