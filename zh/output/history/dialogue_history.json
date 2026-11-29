@@ -11079,6 +11079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T23:47:25.555046",
+      "dialogue": {
+        "topic": "Night Market Street Food",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want this?",
+            "chinese": "你吃这个吗？",
+            "pinyin": "Nǐ chī zhège ma?",
+            "japanese": "你吃这个吗？",
+            "romaji": "Nǐ chī zhège ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very tasty!",
+            "chinese": "好，很好吃！",
+            "pinyin": "Hǎo, hěn hǎochī!",
+            "japanese": "好，很好吃！",
+            "romaji": "Hǎo, hěn hǎochī!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much?",
+            "chinese": "多少钱？",
+            "pinyin": "Duōshao qián?",
+            "japanese": "多少钱？",
+            "romaji": "Duōshao qián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Five yuan.",
+            "chinese": "五块钱。",
+            "pinyin": "Wǔ kuài qián.",
+            "japanese": "五块钱。",
+            "romaji": "Wǔ kuài qián."
+          }
+        ]
+      }
     }
   ]
 }
