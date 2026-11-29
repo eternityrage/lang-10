@@ -8703,6 +8703,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T03:42:11.648026",
+      "dialogue": {
+        "topic": "Asking where the station is",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, where is the station?",
+            "japanese": "マグ、えきはどこですか？",
+            "romaji": "Magu, eki wa doko desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is over there.",
+            "japanese": "あそこです。",
+            "romaji": "Asoko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is it near?",
+            "japanese": "ちかいですか？",
+            "romaji": "Chikai desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very near!",
+            "japanese": "はい、とても ちかいです！",
+            "romaji": "Hai, totemo chikai desu!"
+          }
+        ]
+      }
     }
   ]
 }
