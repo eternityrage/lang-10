@@ -9755,6 +9755,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T14:21:55.121804",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! You look great.",
+            "target_text": "¡Hola! Te ves genial.",
+            "japanese": "¡Hola! Te ves genial.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I am very happy.",
+            "target_text": "¡Gracias! Estoy muy feliz.",
+            "japanese": "¡Gracias! Estoy muy feliz.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I like your shirt.",
+            "target_text": "Me gusta tu camisa.",
+            "japanese": "Me gusta tu camisa.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You are so kind!",
+            "target_text": "¡Qué amable eres!",
+            "japanese": "¡Qué amable eres!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
