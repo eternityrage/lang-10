@@ -11039,6 +11039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:55:03.874885",
+      "dialogue": {
+        "topic": "Bargaining for a small item",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "chinese": "这个多少钱？",
+            "pinyin": "Zhège duōshao qián?",
+            "japanese": "这个多少钱？",
+            "romaji": "Zhège duōshao qián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Five yuan!",
+            "chinese": "五元哦。",
+            "pinyin": "Wǔ yuán o.",
+            "japanese": "五元哦。",
+            "romaji": "Wǔ yuán o."
+          },
+          {
+            "speaker": "A",
+            "english": "Too expensive!",
+            "chinese": "太贵了！",
+            "pinyin": "Tài guì le!",
+            "japanese": "太贵了！",
+            "romaji": "Tài guì le!"
+          },
+          {
+            "speaker": "B",
+            "english": "Four yuan, then.",
+            "chinese": "四元吧。",
+            "pinyin": "Sì yuán ba.",
+            "japanese": "四元吧。",
+            "romaji": "Sì yuán ba."
+          }
+        ]
+      }
     }
   ]
 }
