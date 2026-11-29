@@ -9863,6 +9863,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:36:40.286890",
+      "dialogue": {
+        "topic": "Morning greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, are you awake?",
+            "target_text": "Guten Morgen, bist du wach?",
+            "japanese": "Guten Morgen, bist du wach?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am awake!",
+            "target_text": "Ja, ich bin wach!",
+            "japanese": "Ja, ich bin wach!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you coming along?",
+            "target_text": "Kommst du mit?",
+            "japanese": "Kommst du mit?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
