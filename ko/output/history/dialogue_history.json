@@ -10879,6 +10879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:48:54.596617",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is there a seat here?",
+            "korean": "여기 자리 있어요?",
+            "romaja": "yeogi jari isseoyo?",
+            "japanese": "여기 자리 있어요?",
+            "romaji": "yeogi jari isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is!",
+            "korean": "네, 자리 있어요!",
+            "romaja": "ne, jari isseoyo!",
+            "japanese": "네, 자리 있어요!",
+            "romaji": "ne, jari isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we get udon?",
+            "korean": "우동 먹을까요?",
+            "romaja": "udong meogeulkkayo?",
+            "japanese": "우동 먹을까요?",
+            "romaji": "udong meogeulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, it is warm!",
+            "korean": "좋아요, 따뜻해요!",
+            "romaja": "joayo, ttatteutaeyo!",
+            "japanese": "좋아요, 따뜻해요!",
+            "romaji": "joayo, ttatteutaeyo!"
+          }
+        ]
+      }
     }
   ]
 }
