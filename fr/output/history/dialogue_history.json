@@ -9899,6 +9899,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:30:34.024937",
+      "dialogue": {
+        "topic": "Boutique Shopping - Dresses",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have dresses?",
+            "target_text": "Bonjour, avez-vous des robes ?",
+            "japanese": "Bonjour, avez-vous des robes ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want the blue one.",
+            "target_text": "Je voudrais la bleue.",
+            "japanese": "Je voudrais la bleue.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, follow me.",
+            "target_text": "Parfait, suivez-moi.",
+            "japanese": "Parfait, suivez-moi.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
