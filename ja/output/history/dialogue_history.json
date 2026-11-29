@@ -8799,6 +8799,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T23:04:21.051480",
+      "dialogue": {
+        "topic": "Break time coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, free now?",
+            "japanese": "マグさん、いま ひまですか？",
+            "romaji": "Magu-san, ima hima desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, break time.",
+            "japanese": "はい、きゅうけいです。",
+            "romaji": "Hai, kyuukei desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is coffee hot?",
+            "japanese": "コーヒーは あついですか？",
+            "romaji": "Koohii wa atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hot.",
+            "japanese": "はい、とても あついです。",
+            "romaji": "Hai, totemo atsui desu."
+          }
+        ]
+      }
     }
   ]
 }
