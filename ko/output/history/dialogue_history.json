@@ -10919,6 +10919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T23:41:19.182767",
+      "dialogue": {
+        "topic": "Polite or casual speech?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Should I use polite speech?",
+            "korean": "존댓말 쓸까요?",
+            "romaja": "Jondaenmal sseulkkayo?",
+            "japanese": "존댓말 쓸까요?",
+            "romaji": "Jondaenmal sseulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds good!",
+            "korean": "네, 좋아요!",
+            "romaja": "Ne, joayo!",
+            "japanese": "네, 좋아요!",
+            "romaji": "Ne, joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is casual speech okay too?",
+            "korean": "반말도 괜찮아요?",
+            "romaja": "Banmaldo gwaenchanayo?",
+            "japanese": "반말도 괜찮아요?",
+            "romaji": "Banmaldo gwaenchanayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, because we're friends!",
+            "korean": "응, 친구니까!",
+            "romaja": "Eung, chingunikka!",
+            "japanese": "응, 친구니까!",
+            "romaji": "Eung, chingunikka!"
+          }
+        ]
+      }
     }
   ]
 }
