@@ -9791,6 +9791,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:24:00.444262",
+      "dialogue": {
+        "topic": "Madrid and Barcelona trip",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we go to Madrid?",
+            "target_text": "¿Vamos a Madrid?",
+            "japanese": "¿Vamos a Madrid?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, how exciting!",
+            "target_text": "¡Sí, qué emoción!",
+            "japanese": "¡Sí, qué emoción!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And then, Barcelona?",
+            "target_text": "¿Y después, Barcelona?",
+            "japanese": "¿Y después, Barcelona?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, two cities.",
+            "target_text": "Perfecto, dos ciudades.",
+            "japanese": "Perfecto, dos ciudades.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
