@@ -10919,6 +10919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T23:10:32.752929",
+      "dialogue": {
+        "topic": "Tel Aviv Street Life - Scooter",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is the scooter?",
+            "target_text": "סליחה, איפה הקורקינט?",
+            "transliteration": "Slicha, eifo ha-korkinet?",
+            "japanese": "סליחה, איפה הקורקינט?",
+            "romaji": "Slicha, eifo ha-korkinet?"
+          },
+          {
+            "speaker": "B",
+            "english": "There, near the tree!",
+            "target_text": "שם, ליד העץ!",
+            "transliteration": "Sham, leyad ha-etz!",
+            "japanese": "שם, ליד העץ!",
+            "romaji": "Sham, leyad ha-etz!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I ride now?",
+            "target_text": "אפשר לרכוב עכשיו?",
+            "transliteration": "Efshar lirkov achshav?",
+            "japanese": "אפשר לרכוב עכשיו?",
+            "romaji": "Efshar lirkov achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, ride carefully!",
+            "target_text": "כן, סע בזהירות!",
+            "transliteration": "Ken, sa be-zehirut!",
+            "japanese": "כן, סע בזהירות!",
+            "romaji": "Ken, sa be-zehirut!"
+          }
+        ]
+      }
     }
   ]
 }
