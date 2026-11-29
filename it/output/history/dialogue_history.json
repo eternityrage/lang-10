@@ -9755,6 +9755,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T04:12:44.485593",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you today?",
+            "target_text": "Ciao, come va oggi?",
+            "japanese": "Ciao, come va oggi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, thanks! And you?",
+            "target_text": "Benissimo, grazie! E tu?",
+            "japanese": "Benissimo, grazie! E tu?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Good. Want a coffee?",
+            "target_text": "Bene. Prendi un caffè?",
+            "japanese": "Bene. Prendi un caffè?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly. Let’s go!",
+            "target_text": "Sì, volentieri. Andiamo!",
+            "japanese": "Sì, volentieri. Andiamo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
