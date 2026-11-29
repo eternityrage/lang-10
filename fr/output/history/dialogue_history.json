@@ -9935,6 +9935,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T23:22:55.363976",
+      "dialogue": {
+        "topic": "Romantic Flirting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you want to dance with me?",
+            "target_text": "Tu veux danser avec moi ?",
+            "japanese": "Tu veux danser avec moi ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You have a beautiful smile.",
+            "target_text": "Tu as un beau sourire.",
+            "japanese": "Tu as un beau sourire.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, that's kind.",
+            "target_text": "Merci, c'est gentil.",
+            "japanese": "Merci, c'est gentil.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
