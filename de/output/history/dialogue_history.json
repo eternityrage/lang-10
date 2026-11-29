@@ -9791,6 +9791,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T04:06:42.593002",
+      "dialogue": {
+        "topic": "Ordering in a Biergarten",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, what are you ordering?",
+            "target_text": "Hallo, was bestellst du?",
+            "japanese": "Hallo, was bestellst du?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "A shandy, please!",
+            "target_text": "Ein Radler, bitte!",
+            "japanese": "Ein Radler, bitte!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And something to eat?",
+            "target_text": "Und etwas zu essen?",
+            "japanese": "Und etwas zu essen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a sausage, please!",
+            "target_text": "Ja, eine Wurst, bitte!",
+            "japanese": "Ja, eine Wurst, bitte!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
