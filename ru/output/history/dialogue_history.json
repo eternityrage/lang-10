@@ -10759,6 +10759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T04:31:11.507693",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the tea ready?",
+            "russian": "Здравствуйте, чай уже готов?",
+            "translit": "Zdravstvuyte, chay uzhe gotov?",
+            "japanese": "Здравствуйте, чай уже готов?",
+            "romaji": "Zdravstvuyte, chay uzhe gotov?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hot!",
+            "russian": "Да, очень горячий!",
+            "translit": "Da, ochen' goryachiy!",
+            "japanese": "Да, очень горячий!",
+            "romaji": "Da, ochen' goryachiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have one tea?",
+            "russian": "Можно один чай?",
+            "translit": "Mozhno odin chay?",
+            "japanese": "Можно один чай?",
+            "romaji": "Mozhno odin chay?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here is your tea.",
+            "russian": "Конечно, вот ваш чай.",
+            "translit": "Konechno, vot vash chay.",
+            "japanese": "Конечно, вот ваш чай.",
+            "romaji": "Konechno, vot vash chay."
+          }
+        ]
+      }
     }
   ]
 }
