@@ -8767,6 +8767,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T19:11:08.357534",
+      "dialogue": {
+        "topic": "Snack Break",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, take a break?",
+            "japanese": "マグさん、やすみますか？",
+            "romaji": "Magu-san, yasumimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little break.",
+            "japanese": "はい、すこし やすみます。",
+            "romaji": "Hai, sukoshi yasumimasu."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee smells good.",
+            "japanese": "コーヒー、いい においです。",
+            "romaji": "Koohii, ii nioi desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Cupcake is sweet too.",
+            "japanese": "カップケーキも あまいです。",
+            "romaji": "Kappukeeki mo amai desu."
+          }
+        ]
+      }
     }
   ]
 }
