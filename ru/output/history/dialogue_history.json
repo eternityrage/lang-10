@@ -10839,6 +10839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T20:01:11.315355",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are the buns fresh today?",
+            "russian": "Здравствуйте, булочки сегодня свежие?",
+            "translit": "Zdravstvuyte, bulochki segodnya svezhiye?",
+            "japanese": "Здравствуйте, булочки сегодня свежие?",
+            "romaji": "Zdravstvuyte, bulochki segodnya svezhiye?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are very fresh!",
+            "russian": "Да, они очень свежие!",
+            "translit": "Da, oni ochen svezhiye!",
+            "japanese": "Да, они очень свежие!",
+            "romaji": "Da, oni ochen svezhiye!"
+          },
+          {
+            "speaker": "A",
+            "english": "Two buns, please.",
+            "russian": "Две булочки, пожалуйста.",
+            "translit": "Dve bulochki, pozhaluysta.",
+            "japanese": "Две булочки, пожалуйста.",
+            "romaji": "Dve bulochki, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here are your buns.",
+            "russian": "Конечно, вот ваши булочки.",
+            "translit": "Konechno, vot vashi bulochki.",
+            "japanese": "Конечно, вот ваши булочки.",
+            "romaji": "Konechno, vot vashi bulochki."
+          }
+        ]
+      }
     }
   ]
 }
