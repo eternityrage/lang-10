@@ -10799,6 +10799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T03:48:22.145642",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is it sunny today?",
+            "target_text": "היי, יש שמש היום?",
+            "transliteration": "Hey, yesh shemesh hayom?",
+            "japanese": "היי, יש שמש היום?",
+            "romaji": "Hey, yesh shemesh hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very sunny and nice!",
+            "target_text": "כן, שמש נעימה מאוד!",
+            "transliteration": "Ken, shemesh ne'ima me'od!",
+            "japanese": "כן, שמש נעימה מאוד!",
+            "romaji": "Ken, shemesh ne'ima me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can we sit in shade?",
+            "target_text": "אפשר לשבת בצל?",
+            "transliteration": "Efshar lashevet batzel?",
+            "japanese": "אפשר לשבת בצל?",
+            "romaji": "Efshar lashevet batzel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I have water.",
+            "target_text": "כן, יש לי מים.",
+            "transliteration": "Ken, yesh li mayim.",
+            "japanese": "כן, יש לי מים.",
+            "romaji": "Ken, yesh li mayim."
+          }
+        ]
+      }
     }
   ]
 }
