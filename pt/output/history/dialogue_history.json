@@ -9719,6 +9719,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-29T15:06:11.573095",
+      "dialogue": {
+        "topic": "Party & Samba Vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we samba?",
+            "target_text": "Oi, vamos sambar?",
+            "japanese": "Oi, vamos sambar?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I love samba.",
+            "target_text": "Vamos! Eu adoro samba.",
+            "japanese": "Vamos! Eu adoro samba.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the music good?",
+            "target_text": "A música está boa?",
+            "japanese": "A música está boa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! What a beautiful party!",
+            "target_text": "Está! Que festa linda!",
+            "japanese": "Está! Que festa linda!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
