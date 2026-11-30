@@ -8831,6 +8831,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:10:31.273286",
+      "dialogue": {
+        "topic": "Buying a snack at the convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "japanese": "これ、いくらですか？",
+            "romaji": "Kore, ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is 120 yen.",
+            "japanese": "ひゃくにじゅうえんです。",
+            "romaji": "Hyaku nijuu en desu."
+          },
+          {
+            "speaker": "A",
+            "english": "This, please.",
+            "japanese": "これ、ください。",
+            "romaji": "Kore, kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, douzo."
+          }
+        ]
+      }
     }
   ]
 }
