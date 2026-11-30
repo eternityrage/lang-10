@@ -9935,6 +9935,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:36:03.292930",
+      "dialogue": {
+        "topic": "Berlin Wall photo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is that the Wall?",
+            "target_text": "Hallo, ist das die Mauer?",
+            "japanese": "Hallo, ist das die Mauer?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cool!",
+            "target_text": "Ja, sehr cool!",
+            "japanese": "Ja, sehr cool!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "May I take a photo?",
+            "target_text": "Darf ich ein Foto machen?",
+            "japanese": "Darf ich ein Foto machen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, have fun!",
+            "target_text": "Klar, viel Spaß!",
+            "japanese": "Klar, viel Spaß!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
