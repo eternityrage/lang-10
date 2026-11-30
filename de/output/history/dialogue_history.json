@@ -9971,6 +9971,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T17:27:15.655541",
+      "dialogue": {
+        "topic": "Biergarten drink",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, what are you drinking?",
+            "target_text": "Hallo, was trinkst du?",
+            "japanese": "Hallo, was trinkst du?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "A shandy, very tasty!",
+            "target_text": "Ein Radler, sehr lecker!",
+            "japanese": "Ein Radler, sehr lecker!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you like beer?",
+            "target_text": "Magst du Bier?",
+            "japanese": "Magst du Bier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, beer is great.",
+            "target_text": "Ja, Bier ist super.",
+            "japanese": "Ja, Bier ist super.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
