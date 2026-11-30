@@ -10959,6 +10959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:49:00.700976",
+      "dialogue": {
+        "topic": "Cute K-Drama: I Missed You",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you miss me?",
+            "korean": "나 보고 싶었어?",
+            "romaja": "Na bogo sipeosseo?",
+            "japanese": "나 보고 싶었어?",
+            "romaji": "Na bogo sipeosseo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I missed you a lot!",
+            "korean": "응, 많이 보고 싶었어!",
+            "romaja": "Eung, mani bogo sipeosseo!",
+            "japanese": "응, 많이 보고 싶었어!",
+            "romaji": "Eung, mani bogo sipeosseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "I missed you too.",
+            "korean": "나도 정말 보고 싶었어.",
+            "romaja": "Nado jeongmal bogo sipeosseo.",
+            "japanese": "나도 정말 보고 싶었어.",
+            "romaji": "Nado jeongmal bogo sipeosseo."
+          },
+          {
+            "speaker": "B",
+            "english": "Now let's hold hands.",
+            "korean": "이제 같이 손잡자.",
+            "romaja": "Ije gachi sonjapja.",
+            "japanese": "이제 같이 손잡자.",
+            "romaji": "Ije gachi sonjapja."
+          }
+        ]
+      }
     }
   ]
 }
