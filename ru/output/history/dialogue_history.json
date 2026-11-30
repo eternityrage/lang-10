@@ -10959,6 +10959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T17:56:03.655850",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello! Tea with lemon?",
+            "russian": "Здравствуйте! Чай с лимоном?",
+            "translit": "Zdravstvuyte! Chay s limonom?",
+            "japanese": "Здравствуйте! Чай с лимоном?",
+            "romaji": "Zdravstvuyte! Chay s limonom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course! Very tasty.",
+            "russian": "Да, конечно! Очень вкусный.",
+            "translit": "Da, konechno! Ochen vkusnyy.",
+            "japanese": "Да, конечно! Очень вкусный.",
+            "romaji": "Da, konechno! Ochen vkusnyy."
+          },
+          {
+            "speaker": "A",
+            "english": "One cup, please.",
+            "russian": "Одну чашку, пожалуйста.",
+            "translit": "Odnu chashku, pozhaluysta.",
+            "japanese": "Одну чашку, пожалуйста.",
+            "romaji": "Odnu chashku, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Here is your tea. Enjoy!",
+            "russian": "Вот ваш чай. Приятного!",
+            "translit": "Vot vash chay. Priyatnogo!",
+            "japanese": "Вот ваш чай. Приятного!",
+            "romaji": "Vot vash chay. Priyatnogo!"
+          }
+        ]
+      }
     }
   ]
 }
