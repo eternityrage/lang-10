@@ -9863,6 +9863,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T18:02:32.878962",
+      "dialogue": {
+        "topic": "Beach plans with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we go to the beach?",
+            "target_text": "Oi, vamos à praia?",
+            "japanese": "Oi, vamos à praia?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, beautiful day!",
+            "target_text": "Claro, dia lindo!",
+            "japanese": "Claro, dia lindo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you bringing sunscreen?",
+            "target_text": "Você leva protetor?",
+            "japanese": "Você leva protetor?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I am, let’s go now!",
+            "target_text": "Levo, partiu agora!",
+            "japanese": "Levo, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
