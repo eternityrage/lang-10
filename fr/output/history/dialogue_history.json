@@ -9971,6 +9971,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:29:49.934927",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where are you going?",
+            "target_text": "Bonjour, tu vas où ?",
+            "japanese": "Bonjour, tu vas où ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I’m going to the café.",
+            "target_text": "Je vais au café.",
+            "japanese": "Je vais au café.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you coming with me?",
+            "target_text": "Tu viens avec moi ?",
+            "japanese": "Tu viens avec moi ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
