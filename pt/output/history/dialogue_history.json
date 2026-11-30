@@ -9827,6 +9827,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T05:08:13.878722",
+      "dialogue": {
+        "topic": "New haircut",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, new hair?",
+            "target_text": "Oi, cabelo novo?",
+            "japanese": "Oi, cabelo novo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it looks great!",
+            "target_text": "Sim, ficou lindo!",
+            "japanese": "Sim, ficou lindo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It suits you!",
+            "target_text": "Combina com você!",
+            "japanese": "Combina com você!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, my friend!",
+            "target_text": "Valeu, meu amigo!",
+            "japanese": "Valeu, meu amigo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
