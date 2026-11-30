@@ -10959,6 +10959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:16:43.290624",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, to Dan Hotel, please?",
+            "target_text": "שלום, למלון דן בבקשה?",
+            "transliteration": "Shalom, le-malon Dan bevakasha?",
+            "japanese": "שלום, למלון דן בבקשה?",
+            "romaji": "Shalom, le-malon Dan bevakasha?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly, get in.",
+            "target_text": "כן, בשמחה, תעלה.",
+            "transliteration": "Ken, besimcha, ta'ale.",
+            "japanese": "כן, בשמחה, תעלה.",
+            "romaji": "Ken, besimcha, ta'ale."
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "target_text": "כמה זה עולה?",
+            "transliteration": "Kama ze ole?",
+            "japanese": "כמה זה עולה?",
+            "romaji": "Kama ze ole?"
+          },
+          {
+            "speaker": "B",
+            "english": "Twenty shekels, please.",
+            "target_text": "עשרים שקל, בבקשה.",
+            "transliteration": "Esrim shekel, bevakasha.",
+            "japanese": "עשרים שקל, בבקשה.",
+            "romaji": "Esrim shekel, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
