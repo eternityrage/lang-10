@@ -10919,6 +10919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T05:01:46.814997",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, may I have hot tea?",
+            "russian": "Здравствуйте, можно горячий чай?",
+            "translit": "Zdravstvuyte, mozhno goryachiy chay?",
+            "japanese": "Здравствуйте, можно горячий чай?",
+            "romaji": "Zdravstvuyte, mozhno goryachiy chay?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, hot tea is ready!",
+            "russian": "Конечно, горячий чай готов!",
+            "translit": "Konechno, goryachiy chay gotov!",
+            "japanese": "Конечно, горячий чай готов!",
+            "romaji": "Konechno, goryachiy chay gotov!"
+          },
+          {
+            "speaker": "A",
+            "english": "May I have tea with honey?",
+            "russian": "Можно чай с мёдом?",
+            "translit": "Mozhno chay s myodom?",
+            "japanese": "Можно чай с мёдом?",
+            "romaji": "Mozhno chay s myodom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I will bring everything now.",
+            "russian": "Да, сейчас всё принесу.",
+            "translit": "Da, seychas vsyo prinesu.",
+            "japanese": "Да, сейчас всё принесу.",
+            "romaji": "Da, seychas vsyo prinesu."
+          }
+        ]
+      }
     }
   ]
 }
