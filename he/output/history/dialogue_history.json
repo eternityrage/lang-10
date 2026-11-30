@@ -10999,6 +10999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T16:56:29.875457",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what are you eating?",
+            "target_text": "שלום, מה אתה אוכל?",
+            "transliteration": "Shalom, ma ata okhel?",
+            "japanese": "שלום, מה אתה אוכל?",
+            "romaji": "Shalom, ma ata okhel?"
+          },
+          {
+            "speaker": "B",
+            "english": "I am eating tasty hummus!",
+            "target_text": "אני אוכל חומוס טעים!",
+            "transliteration": "Ani okhel khumus ta'im!",
+            "japanese": "אני אוכל חומוס טעים!",
+            "romaji": "Ani okhel khumus ta'im!"
+          },
+          {
+            "speaker": "A",
+            "english": "With what do you eat?",
+            "target_text": "עם מה אתה אוכל?",
+            "transliteration": "Im ma ata okhel?",
+            "japanese": "עם מה אתה אוכל?",
+            "romaji": "Im ma ata okhel?"
+          },
+          {
+            "speaker": "B",
+            "english": "With warm pita, yummy!",
+            "target_text": "עם פיתה חמה, יאמי!",
+            "transliteration": "Im pita khama, yami!",
+            "japanese": "עם פיתה חמה, יאמי!",
+            "romaji": "Im pita khama, yami!"
+          }
+        ]
+      }
     }
   ]
 }
