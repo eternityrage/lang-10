@@ -10999,6 +10999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T17:39:53.789025",
+      "dialogue": {
+        "topic": "Speaking Casually",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we speak casually?",
+            "korean": "우리 말 놓을까요?",
+            "romaja": "Uri mal noeulkkayo?",
+            "japanese": "우리 말 놓을까요?",
+            "romaji": "Uri mal noeulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, speak comfortably!",
+            "korean": "좋아요, 편하게 말해요!",
+            "romaja": "Joayo, pyeonhage malhaeyo!",
+            "japanese": "좋아요, 편하게 말해요!",
+            "romaji": "Joayo, pyeonhage malhaeyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then, we're friends?",
+            "korean": "그럼 우리 친구야?",
+            "romaja": "Geureom uri chinguya?",
+            "japanese": "그럼 우리 친구야?",
+            "romaji": "Geureom uri chinguya?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we're friends!",
+            "korean": "응, 우리 친구야!",
+            "romaja": "Eung, uri chinguya!",
+            "japanese": "응, 우리 친구야!",
+            "romaji": "Eung, uri chinguya!"
+          }
+        ]
+      }
     }
   ]
 }
