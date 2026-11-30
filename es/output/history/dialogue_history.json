@@ -9863,6 +9863,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:23:41.984660",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you look happy.",
+            "target_text": "Hola, te ves feliz.",
+            "japanese": "Hola, te ves feliz.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I am very happy.",
+            "target_text": "¡Gracias! Estoy muy feliz.",
+            "japanese": "¡Gracias! Estoy muy feliz.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Your smile is pretty.",
+            "target_text": "Tu sonrisa es bonita.",
+            "japanese": "Tu sonrisa es bonita.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "How kind! Thanks.",
+            "target_text": "¡Qué amable! Gracias.",
+            "japanese": "¡Qué amable! Gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
