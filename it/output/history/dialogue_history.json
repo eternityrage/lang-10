@@ -9899,6 +9899,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T04:42:54.068700",
+      "dialogue": {
+        "topic": "Espresso Bar & Cornetto",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you having an espresso?",
+            "target_text": "Ciao, prendi un espresso?",
+            "japanese": "Ciao, prendi un espresso?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Sì, con piacere!",
+            "japanese": "Sì, con piacere!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a warm cornetto?",
+            "target_text": "E un cornetto caldo?",
+            "japanese": "E un cornetto caldo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, thank you very much!",
+            "target_text": "Perfetto, grazie mille!",
+            "japanese": "Perfetto, grazie mille!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
