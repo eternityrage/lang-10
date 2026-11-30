@@ -8863,6 +8863,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T16:50:17.106142",
+      "dialogue": {
+        "topic": "Buying shoes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much are these shoes?",
+            "japanese": "この くつ、いくらですか？",
+            "romaji": "Kono kutsu, ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "They are three thousand yen.",
+            "japanese": "さんぜんえんです。",
+            "romaji": "Sanzen en desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Then, these please.",
+            "japanese": "じゃあ、これをください。",
+            "romaji": "Jaa, kore o kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          }
+        ]
+      }
     }
   ]
 }
