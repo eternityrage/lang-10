@@ -9899,6 +9899,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-11-30T17:13:25.077600",
+      "dialogue": {
+        "topic": "Buying bread at the market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, do you have bread?",
+            "target_text": "Buenos días, ¿tiene pan?",
+            "japanese": "Buenos días, ¿tiene pan?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very fresh!",
+            "target_text": "¡Sí, está muy fresco!",
+            "japanese": "¡Sí, está muy fresco!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much is the bread?",
+            "target_text": "¿Cuánto cuesta el pan?",
+            "japanese": "¿Cuánto cuesta el pan?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It is two euros, thanks.",
+            "target_text": "Son dos euros, gracias.",
+            "japanese": "Son dos euros, gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
