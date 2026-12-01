@@ -11079,6 +11079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T12:48:41.517717",
+      "dialogue": {
+        "topic": "Street Greetings & Friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "russian": "Привет, как дела?",
+            "translit": "Privet, kak dela?",
+            "japanese": "Привет, как дела?",
+            "romaji": "Privet, kak dela?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, and you?",
+            "russian": "Отлично, а у тебя?",
+            "translit": "Otlichno, a u tebya?",
+            "japanese": "Отлично, а у тебя?",
+            "romaji": "Otlichno, a u tebya?"
+          },
+          {
+            "speaker": "A",
+            "english": "Good too. Shall we walk?",
+            "russian": "Тоже хорошо. Пойдём гулять?",
+            "translit": "Tozhe khorosho. Poydyom gulyat?",
+            "japanese": "Тоже хорошо. Пойдём гулять?",
+            "romaji": "Tozhe khorosho. Poydyom gulyat?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "russian": "Да, пойдём!",
+            "translit": "Da, poydyom!",
+            "japanese": "Да, пойдём!",
+            "romaji": "Da, poydyom!"
+          }
+        ]
+      }
     }
   ]
 }
