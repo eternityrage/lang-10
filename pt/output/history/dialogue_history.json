@@ -9935,6 +9935,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T08:38:20.833884",
+      "dialogue": {
+        "topic": "Street Slang & Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all good?",
+            "target_text": "E aí, beleza?",
+            "japanese": "E aí, beleza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All good! And you?",
+            "target_text": "Beleza! E você?",
+            "japanese": "Beleza! E você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "All good over here.",
+            "target_text": "Tudo certo por aqui.",
+            "japanese": "Tudo certo por aqui.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great! See you soon.",
+            "target_text": "Show! Até já.",
+            "japanese": "Show! Até já.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
