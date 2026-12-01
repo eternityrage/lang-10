@@ -9971,6 +9971,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T07:52:06.130422",
+      "dialogue": {
+        "topic": "Baile y música",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Will you dance with me now?",
+            "target_text": "¿Bailas conmigo ahora?",
+            "japanese": "¿Bailas conmigo ahora?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love dancing!",
+            "target_text": "¡Sí, me encanta bailar!",
+            "japanese": "¡Sí, me encanta bailar!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the music good?",
+            "target_text": "¿La música está bien?",
+            "japanese": "¿La música está bien?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is great.",
+            "target_text": "Sí, está genial.",
+            "japanese": "Sí, está genial.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
