@@ -10079,6 +10079,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T12:09:54.968415",
+      "dialogue": {
+        "topic": "Morning greeting at home",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, are you awake?",
+            "target_text": "Guten Morgen, bist du wach?",
+            "japanese": "Guten Morgen, bist du wach?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am awake!",
+            "target_text": "Ja, ich bin wach!",
+            "japanese": "Ja, ich bin wach!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you coming to breakfast?",
+            "target_text": "Kommst du zum Frühstück?",
+            "japanese": "Kommst du zum Frühstück?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you soon!",
+            "target_text": "Ja, bis gleich!",
+            "japanese": "Ja, bis gleich!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
