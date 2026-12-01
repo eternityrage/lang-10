@@ -10043,6 +10043,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T23:56:38.915772",
+      "dialogue": {
+        "topic": "Travel & Metro",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Does this train go downtown?",
+            "target_text": "¿Este tren va al centro?",
+            "japanese": "¿Este tren va al centro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it goes directly!",
+            "target_text": "¡Sí, va directo!",
+            "japanese": "¡Sí, va directo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How long does the train take?",
+            "target_text": "¿Cuánto tarda el tren?",
+            "japanese": "¿Cuánto tarda el tren?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only ten minutes.",
+            "target_text": "Solo diez minutos.",
+            "japanese": "Solo diez minutos.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
