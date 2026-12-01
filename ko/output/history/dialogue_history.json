@@ -11119,6 +11119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T12:35:55.519137",
+      "dialogue": {
+        "topic": "Hongdae & Gangnam Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How is the Gangnam cafe?",
+            "korean": "강남 카페 어때요?",
+            "romaja": "Gangnam kape eottaeyo?",
+            "japanese": "강남 카페 어때요?",
+            "romaji": "Gangnam kape eottaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great! It is very big.",
+            "korean": "좋아요! 아주 커요.",
+            "romaja": "Joayo! Aju keoyo.",
+            "japanese": "좋아요! 아주 커요.",
+            "romaji": "Joayo! Aju keoyo."
+          },
+          {
+            "speaker": "A",
+            "english": "How about Hongdae cafes?",
+            "korean": "홍대 카페는 어때요?",
+            "romaja": "Hongdae kapeneun eottaeyo?",
+            "japanese": "홍대 카페는 어때요?",
+            "romaji": "Hongdae kapeneun eottaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Cute and very pretty.",
+            "korean": "작고 아주 예뻐요.",
+            "romaja": "Jakgo aju yeppeoyo.",
+            "japanese": "작고 아주 예뻐요.",
+            "romaji": "Jakgo aju yeppeoyo."
+          }
+        ]
+      }
     }
   ]
 }
