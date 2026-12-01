@@ -8991,6 +8991,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T23:44:12.813277",
+      "dialogue": {
+        "topic": "Asking for a bag at the convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you need a bag?",
+            "japanese": "ふくろ、いりますか？",
+            "romaji": "Fukuro, irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I need one.",
+            "japanese": "はい、いります。",
+            "romaji": "Hai, irimasu."
+          },
+          {
+            "speaker": "A",
+            "english": "Need chopsticks too?",
+            "japanese": "おはしも いりますか？",
+            "romaji": "Ohashi mo irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, I’m okay.",
+            "japanese": "いいえ、だいじょうぶです。",
+            "romaji": "Iie, daijoubu desu."
+          }
+        ]
+      }
     }
   ]
 }
