@@ -11199,6 +11199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T00:44:55.170775",
+      "dialogue": {
+        "topic": "Buying Fruit",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "chinese": "这个多少钱？",
+            "pinyin": "Zhège duōshao qián?",
+            "japanese": "这个多少钱？",
+            "romaji": "Zhège duōshao qián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten yuan!",
+            "chinese": "十块钱！",
+            "pinyin": "Shí kuài qián!",
+            "japanese": "十块钱！",
+            "romaji": "Shí kuài qián!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is seven okay?",
+            "chinese": "七块行吗？",
+            "pinyin": "Qī kuài xíng ma?",
+            "japanese": "七块行吗？",
+            "romaji": "Qī kuài xíng ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, seven!",
+            "chinese": "好，七块！",
+            "pinyin": "Hǎo, qī kuài!",
+            "japanese": "好，七块！",
+            "romaji": "Hǎo, qī kuài!"
+          }
+        ]
+      }
     }
   ]
 }
