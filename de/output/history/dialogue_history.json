@@ -10043,6 +10043,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T08:05:36.400053",
+      "dialogue": {
+        "topic": "Cafe: Eiskaffee bestellen",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there iced coffee?",
+            "target_text": "Hallo, gibt es Eiskaffee?",
+            "japanese": "Hallo, gibt es Eiskaffee?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is cold!",
+            "target_text": "Ja, er ist kalt!",
+            "japanese": "Ja, er ist kalt!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, one iced coffee please.",
+            "target_text": "Super, einen Eiskaffee bitte.",
+            "japanese": "Super, einen Eiskaffee bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, coming right away!",
+            "target_text": "Gern, kommt sofort!",
+            "japanese": "Gern, kommt sofort!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
