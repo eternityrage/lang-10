@@ -9971,6 +9971,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T00:32:28.219181",
+      "dialogue": {
+        "topic": "Mano a borsa: cosa vuoi?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what gesture is it?",
+            "target_text": "Ciao, che gesto è?",
+            "japanese": "Ciao, che gesto è?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It’s the pinched hand!",
+            "target_text": "È la mano a borsa!",
+            "japanese": "È la mano a borsa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "What does it mean?",
+            "target_text": "Che vuol dire?",
+            "japanese": "Che vuol dire?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: what do you want?",
+            "target_text": "Vuol dire: cosa vuoi?",
+            "japanese": "Vuol dire: cosa vuoi?",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
