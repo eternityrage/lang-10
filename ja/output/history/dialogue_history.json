@@ -8927,6 +8927,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T07:38:47.648892",
+      "dialogue": {
+        "topic": "Big cookie surprise",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, look at this!",
+            "japanese": "マグ、これ 見て！",
+            "romaji": "Magu, kore mite!"
+          },
+          {
+            "speaker": "B",
+            "english": "Whoa, seriously? It's big!",
+            "japanese": "わあ、まじ？大きいね！",
+            "romaji": "Waa, maji? Ookii ne!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want a little?",
+            "japanese": "これ、少し 食べる？",
+            "romaji": "Kore, sukoshi taberu?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, a little please!",
+            "japanese": "うん、少し ください！",
+            "romaji": "Un, sukoshi kudasai!"
+          }
+        ]
+      }
     }
   ]
 }
