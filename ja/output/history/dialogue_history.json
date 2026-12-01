@@ -8959,6 +8959,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T11:44:27.406914",
+      "dialogue": {
+        "topic": "Anime-style Courage",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you scared?",
+            "japanese": "マグさん、こわいですか？",
+            "romaji": "Magu-san, kowai desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, I am not scared!",
+            "japanese": "いいえ、こわくないです！",
+            "romaji": "Iie, kowakunai desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Wow! You are strong.",
+            "japanese": "すごい！つよいですね。",
+            "romaji": "Sugoi! Tsuyoi desu ne."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I will try hard!",
+            "japanese": "はい！がんばります！",
+            "romaji": "Hai! Ganbarimasu!"
+          }
+        ]
+      }
     }
   ]
 }
