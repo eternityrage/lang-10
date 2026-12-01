@@ -10007,6 +10007,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T08:12:13.481269",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you getting a pizza?",
+            "target_text": "Ciao, prendi una pizza?",
+            "japanese": "Ciao, prendi una pizza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a margherita!",
+            "target_text": "Sì, una margherita!",
+            "japanese": "Sì, una margherita!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’m getting pasta.",
+            "target_text": "Io prendo la pasta.",
+            "japanese": "Io prendo la pasta.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, let’s eat here!",
+            "target_text": "Perfetto, mangiamo qui!",
+            "japanese": "Perfetto, mangiamo qui!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
