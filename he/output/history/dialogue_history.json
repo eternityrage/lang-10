@@ -11039,6 +11039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T00:07:33.603479",
+      "dialogue": {
+        "topic": "Greeting and good day",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, all good?",
+            "target_text": "אהלן, הכול טוב?",
+            "transliteration": "Ahalan, hakol tov?",
+            "japanese": "אהלן, הכול טוב?",
+            "romaji": "Ahalan, hakol tov?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, all great!",
+            "target_text": "כן, הכול מעולה!",
+            "transliteration": "Ken, hakol me'ule!",
+            "japanese": "כן, הכול מעולה!",
+            "romaji": "Ken, hakol me'ule!"
+          },
+          {
+            "speaker": "A",
+            "english": "Nice, good day!",
+            "target_text": "יופי, יום טוב!",
+            "transliteration": "Yofi, yom tov!",
+            "japanese": "יופי, יום טוב!",
+            "romaji": "Yofi, yom tov!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you too!",
+            "target_text": "תודה, גם לך!",
+            "transliteration": "Toda, gam lecha!",
+            "japanese": "תודה, גם לך!",
+            "romaji": "Toda, gam lecha!"
+          }
+        ]
+      }
     }
   ]
 }
