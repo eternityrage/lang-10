@@ -11159,6 +11159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T23:50:26.680227",
+      "dialogue": {
+        "topic": "Buying a red dress",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there a red dress?",
+            "target_text": "שלום, יש שמלה אדומה?",
+            "transliteration": "Shalom, yesh simla aduma?",
+            "japanese": "שלום, יש שמלה אדומה?",
+            "romaji": "Shalom, yesh simla aduma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is a pretty dress!",
+            "target_text": "כן, יש שמלה יפה!",
+            "transliteration": "Ken, yesh simla yafa!",
+            "japanese": "כן, יש שמלה יפה!",
+            "romaji": "Ken, yesh simla yafa!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "target_text": "כמה היא עולה?",
+            "transliteration": "Kama hi ola?",
+            "japanese": "כמה היא עולה?",
+            "romaji": "Kama hi ola?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only one hundred shekels.",
+            "target_text": "רק מאה שקל.",
+            "transliteration": "Rak me'a shekel.",
+            "japanese": "רק מאה שקל.",
+            "romaji": "Rak me'a shekel."
+          }
+        ]
+      }
     }
   ]
 }
