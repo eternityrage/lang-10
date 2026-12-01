@@ -9899,6 +9899,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T00:58:32.114223",
+      "dialogue": {
+        "topic": "Party & Samba Vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there a party today?",
+            "target_text": "Oi, tem festa hoje?",
+            "japanese": "Oi, tem festa hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it will be lively!",
+            "target_text": "Sim, vai ser animada!",
+            "japanese": "Sim, vai ser animada!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Will there be samba too?",
+            "target_text": "Vai ter samba também?",
+            "japanese": "Vai ter samba também?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, dance with me!",
+            "target_text": "Claro, dança comigo!",
+            "japanese": "Claro, dança comigo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
