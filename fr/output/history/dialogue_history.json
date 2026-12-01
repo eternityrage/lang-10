@@ -10115,6 +10115,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T12:03:47.417188",
+      "dialogue": {
+        "topic": "Trying on clothes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, can I try it on?",
+            "target_text": "Bonjour, je peux l’essayer ?",
+            "japanese": "Bonjour, je peux l’essayer ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "What size is it?",
+            "target_text": "C’est quelle taille ?",
+            "japanese": "C’est quelle taille ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It is a size M.",
+            "target_text": "C’est une taille M.",
+            "japanese": "C’est une taille M.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
