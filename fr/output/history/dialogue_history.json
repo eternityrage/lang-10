@@ -10079,6 +10079,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T07:58:50.755104",
+      "dialogue": {
+        "topic": "Parisian cafe order",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one coffee, please?",
+            "target_text": "Bonjour, un café, s’il vous plaît ?",
+            "japanese": "Bonjour, un café, s’il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a pain au chocolat?",
+            "target_text": "Et un pain au chocolat ?",
+            "japanese": "Et un pain au chocolat ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, have a good day!",
+            "target_text": "Voilà, bonne journée !",
+            "japanese": "Voilà, bonne journée !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
