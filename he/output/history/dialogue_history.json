@@ -11119,6 +11119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T11:50:57.121517",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, is the taxi free now?",
+            "target_text": "סליחה, המונית פנויה עכשיו?",
+            "transliteration": "Slicha, ha-monit pnuya achshav?",
+            "japanese": "סליחה, המונית פנויה עכשיו?",
+            "romaji": "Slicha, ha-monit pnuya achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly, where to?",
+            "target_text": "כן, בשמחה, לאן נוסעים?",
+            "transliteration": "Ken, besimcha, le'an nos'im?",
+            "japanese": "כן, בשמחה, לאן נוסעים?",
+            "romaji": "Ken, besimcha, le'an nos'im?"
+          },
+          {
+            "speaker": "A",
+            "english": "To Azrieli Mall, please.",
+            "target_text": "לקניון עזריאלי, בבקשה.",
+            "transliteration": "Le-kanyon Azrieli, bevakasha.",
+            "japanese": "לקניון עזריאלי, בבקשה.",
+            "romaji": "Le-kanyon Azrieli, bevakasha."
+          },
+          {
+            "speaker": "B",
+            "english": "Great, we leave now.",
+            "target_text": "מעולה, נצא עכשיו.",
+            "transliteration": "Me'ule, netze achshav.",
+            "japanese": "מעולה, נצא עכשיו.",
+            "romaji": "Me'ule, netze achshav."
+          }
+        ]
+      }
     }
   ]
 }
