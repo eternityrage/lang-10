@@ -9935,6 +9935,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T00:13:40.049497",
+      "dialogue": {
+        "topic": "Greeting and compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you look great.",
+            "target_text": "Hola, te ves genial.",
+            "japanese": "Hola, te ves genial.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I feel very happy.",
+            "target_text": "¡Gracias! Estoy muy feliz.",
+            "japanese": "¡Gracias! Estoy muy feliz.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it a new shirt?",
+            "target_text": "¿Es una camisa nueva?",
+            "japanese": "¿Es una camisa nueva?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love it!",
+            "target_text": "Sí, ¡me encanta!",
+            "japanese": "Sí, ¡me encanta!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
