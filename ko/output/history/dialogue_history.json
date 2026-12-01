@@ -11039,6 +11039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-01T00:38:44.685378",
+      "dialogue": {
+        "topic": "Subway & Convenience Store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the convenience store?",
+            "korean": "저기, 편의점 어디예요?",
+            "romaja": "Jeogi, pyeonuijeom eodiyeyo?",
+            "japanese": "저기, 편의점 어디예요?",
+            "romaji": "Jeogi, pyeonuijeom eodiyeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Inside the subway station!",
+            "korean": "네, 역 안에 있어요!",
+            "romaja": "Ne, yeok ane isseoyo!",
+            "japanese": "네, 역 안에 있어요!",
+            "romaji": "Ne, yeok ane isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Top up transit card here?",
+            "korean": "교통카드 여기서 충전돼요?",
+            "romaja": "Gyotongkadeu yeogiseo chungjeondwaeyo?",
+            "japanese": "교통카드 여기서 충전돼요?",
+            "romaji": "Gyotongkadeu yeogiseo chungjeondwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right now!",
+            "korean": "네, 바로 돼요!",
+            "romaja": "Ne, baro dwaeyo!",
+            "japanese": "네, 바로 돼요!",
+            "romaji": "Ne, baro dwaeyo!"
+          }
+        ]
+      }
     }
   ]
 }
