@@ -9023,6 +9023,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T08:54:33.371864",
+      "dialogue": {
+        "topic": "Sweet smell reaction",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, nice smell?",
+            "japanese": "マグさん、いい においですか？",
+            "romaji": "Magu-san, ii nioi desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sweet smell!",
+            "japanese": "はい、あまい においです！",
+            "romaji": "Hai, amai nioi desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Wow, I am happy!",
+            "japanese": "わあ、うれしいです！",
+            "romaji": "Waa, ureshii desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Your face is red!",
+            "japanese": "かおが あかいです！",
+            "romaji": "Kao ga akai desu!"
+          }
+        ]
+      }
     }
   ]
 }
