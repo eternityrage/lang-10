@@ -11279,6 +11279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T18:28:06.007594",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, how’s it going?",
+            "target_text": "היי, מה נשמע?",
+            "transliteration": "Hey, ma nishma?",
+            "japanese": "היי, מה נשמע?",
+            "romaji": "Hey, ma nishma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, all good!",
+            "target_text": "סבבה, הכול טוב!",
+            "transliteration": "Sababa, hakol tov!",
+            "japanese": "סבבה, הכול טוב!",
+            "romaji": "Sababa, hakol tov!"
+          },
+          {
+            "speaker": "A",
+            "english": "Cool, see you tonight?",
+            "target_text": "מגניב, נתראה בערב?",
+            "transliteration": "Magniv, nit'ra'eh ba'erev?",
+            "japanese": "מגניב, נתראה בערב?",
+            "romaji": "Magniv, nit'ra'eh ba'erev?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, bye, have a nice day!",
+            "target_text": "כן, ביי, יום נעים!",
+            "transliteration": "Ken, bye, yom na'im!",
+            "japanese": "כן, ביי, יום נעים!",
+            "romaji": "Ken, bye, yom na'im!"
+          }
+        ]
+      }
     }
   ]
 }
