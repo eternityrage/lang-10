@@ -10187,6 +10187,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T15:21:27.053706",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, where is the subway?",
+            "target_text": "Hallo, wo ist die U-Bahn?",
+            "japanese": "Hallo, wo ist die U-Bahn?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right there, to the left!",
+            "target_text": "Gleich dort, links!",
+            "japanese": "Gleich dort, links!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far?",
+            "target_text": "Ist es weit?",
+            "japanese": "Ist es weit?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, two minutes.",
+            "target_text": "Nein, zwei Minuten.",
+            "japanese": "Nein, zwei Minuten.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
