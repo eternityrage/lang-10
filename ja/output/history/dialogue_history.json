@@ -9087,6 +9087,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T18:11:32.604965",
+      "dialogue": {
+        "topic": "Tiny hat",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, nice hat!",
+            "japanese": "マグさん、いい ぼうし！",
+            "romaji": "Magu-san, ii boushi!"
+          },
+          {
+            "speaker": "B",
+            "english": "Really? I'm happy!",
+            "japanese": "ほんとう？うれしいです！",
+            "romaji": "Hontou? Ureshii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Very cute!",
+            "japanese": "とても かわいいです！",
+            "romaji": "Totemo kawaii desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you!",
+            "japanese": "ありがとう！",
+            "romaji": "Arigatou!"
+          }
+        ]
+      }
     }
   ]
 }
