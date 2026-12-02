@@ -10115,6 +10115,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T00:09:00.557060",
+      "dialogue": {
+        "topic": "Polite Requests",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can you help me?",
+            "target_text": "Können Sie mir helfen?",
+            "japanese": "Können Sie mir helfen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Ja, natürlich gern!",
+            "japanese": "Ja, natürlich gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Please open the door.",
+            "target_text": "Bitte öffnen Sie die Tür.",
+            "japanese": "Bitte öffnen Sie die Tür.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, one moment!",
+            "target_text": "Gern, einen Moment!",
+            "japanese": "Gern, einen Moment!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
