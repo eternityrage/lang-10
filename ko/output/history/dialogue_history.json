@@ -11239,6 +11239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T15:33:52.981426",
+      "dialogue": {
+        "topic": "Nice weather outside",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the weather nice today?",
+            "korean": "오늘 날씨 좋아요?",
+            "romaja": "Oneul nalssi joayo?",
+            "japanese": "오늘 날씨 좋아요?",
+            "romaji": "Oneul nalssi joayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is really nice!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go outside?",
+            "korean": "밖에 갈까요?",
+            "romaja": "Bakke galkkayo?",
+            "japanese": "밖에 갈까요?",
+            "romaji": "Bakke galkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s go together!",
+            "korean": "좋아요, 같이 가요!",
+            "romaja": "Joayo, gachi gayo!",
+            "japanese": "좋아요, 같이 가요!",
+            "romaji": "Joayo, gachi gayo!"
+          }
+        ]
+      }
     }
   ]
 }
