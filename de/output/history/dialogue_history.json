@@ -10223,6 +10223,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T18:47:02.010398",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, are you new?",
+            "target_text": "Guten Morgen, bist du neu?",
+            "japanese": "Guten Morgen, bist du neu?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am Leo!",
+            "target_text": "Ja, ich bin Leo!",
+            "japanese": "Ja, ich bin Leo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Nice to meet you!",
+            "target_text": "Schön, dich kennenzulernen!",
+            "japanese": "Schön, dich kennenzulernen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, see you later!",
+            "target_text": "Danke, bis später!",
+            "japanese": "Danke, bis später!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
