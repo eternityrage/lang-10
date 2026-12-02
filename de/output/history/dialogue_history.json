@@ -10151,6 +10151,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T09:20:08.077855",
+      "dialogue": {
+        "topic": "Bakery & Bretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have pretzels?",
+            "target_text": "Hallo, haben Sie Brezeln?",
+            "japanese": "Hallo, haben Sie Brezeln?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we have pretzels!",
+            "target_text": "Ja, wir haben Brezeln!",
+            "japanese": "Ja, wir haben Brezeln!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One pretzel, please.",
+            "target_text": "Eine Brezel, bitte.",
+            "japanese": "Eine Brezel, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, here it is.",
+            "target_text": "Gern, hier ist sie.",
+            "japanese": "Gern, hier ist sie.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
