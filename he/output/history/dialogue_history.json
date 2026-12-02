@@ -11239,6 +11239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T14:52:08.014812",
+      "dialogue": {
+        "topic": "Walking to the Tel Aviv beach",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the beach close?",
+            "target_text": "היי, הים קרוב?",
+            "transliteration": "Hay, ha-yam karov?",
+            "japanese": "היי, הים קרוב?",
+            "romaji": "Hay, ha-yam karov?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very close!",
+            "target_text": "כן, ממש קרוב!",
+            "transliteration": "Ken, mamash karov!",
+            "japanese": "כן, ממש קרוב!",
+            "romaji": "Ken, mamash karov!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are we walking now?",
+            "target_text": "אנחנו הולכים עכשיו?",
+            "transliteration": "Anakhnu holkhim akhshav?",
+            "japanese": "אנחנו הולכים עכשיו?",
+            "romaji": "Anakhnu holkhim akhshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, going to the beach!",
+            "target_text": "כן, הולכים לים!",
+            "transliteration": "Ken, holkhim la-yam!",
+            "japanese": "כן, הולכים לים!",
+            "romaji": "Ken, holkhim la-yam!"
+          }
+        ]
+      }
     }
   ]
 }
