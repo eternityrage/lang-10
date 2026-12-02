@@ -10007,6 +10007,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T00:40:54.637582",
+      "dialogue": {
+        "topic": "Açaí Bowl & Smoothies",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have mango smoothie?",
+            "target_text": "Oi, tem smoothie de manga?",
+            "japanese": "Oi, tem smoothie de manga?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very cold!",
+            "target_text": "Tem, está bem gelado!",
+            "japanese": "Tem, está bem gelado!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one, please.",
+            "target_text": "Quero um, por favor.",
+            "japanese": "Quero um, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coming right up!",
+            "target_text": "Claro, sai já!",
+            "japanese": "Claro, sai já!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
