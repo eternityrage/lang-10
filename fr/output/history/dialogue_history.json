@@ -10151,6 +10151,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T00:02:53.755063",
+      "dialogue": {
+        "topic": "At a Parisian café",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, a coffee, please?",
+            "target_text": "Bonjour, un café, s'il vous plaît ?",
+            "japanese": "Bonjour, un café, s'il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a tart, thanks.",
+            "target_text": "Et une tarte, merci.",
+            "japanese": "Et une tarte, merci.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, enjoy!",
+            "target_text": "Voilà, bonne dégustation !",
+            "japanese": "Voilà, bonne dégustation !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
