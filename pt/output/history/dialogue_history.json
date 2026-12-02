@@ -10043,6 +10043,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T09:52:31.382929",
+      "dialogue": {
+        "topic": "Filme com amigo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, up for a movie?",
+            "target_text": "Oi, topa um filme?",
+            "japanese": "Oi, topa um filme?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I’m in, it’ll be great!",
+            "target_text": "Topo, vai ser ótimo!",
+            "japanese": "Topo, vai ser ótimo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Today, at eight?",
+            "target_text": "Hoje, às oito?",
+            "japanese": "Hoje, às oito?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Deal, see you there!",
+            "target_text": "Fechado, até lá!",
+            "japanese": "Fechado, até lá!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
