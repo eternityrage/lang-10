@@ -10115,6 +10115,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T09:26:43.878958",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what do you recommend?",
+            "target_text": "Ciao, cosa consigli?",
+            "japanese": "Ciao, cosa consigli?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "The margherita is excellent!",
+            "target_text": "La margherita è ottima!",
+            "japanese": "La margherita è ottima!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then I’ll take that.",
+            "target_text": "Allora prendo quella.",
+            "japanese": "Allora prendo quella.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, it’s coming right away!",
+            "target_text": "Perfetto, arriva subito!",
+            "japanese": "Perfetto, arriva subito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
