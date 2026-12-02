@@ -11239,6 +11239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T19:15:46.170141",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we walk in the snow?",
+            "russian": "Пойдём гулять по снегу?",
+            "translit": "Poydyom gulyat' po snegu?",
+            "japanese": "Пойдём гулять по снегу?",
+            "romaji": "Poydyom gulyat' po snegu?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the snow is so beautiful!",
+            "russian": "Да, снег такой красивый!",
+            "translit": "Da, sneg takoy krasivyy!",
+            "japanese": "Да, снег такой красивый!",
+            "romaji": "Da, sneg takoy krasivyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Put on a warm hat.",
+            "russian": "Надень тёплую шапку.",
+            "translit": "Naden' tyopluyu shapku.",
+            "japanese": "Надень тёплую шапку.",
+            "romaji": "Naden' tyopluyu shapku."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, I am ready!",
+            "russian": "Хорошо, я готов!",
+            "translit": "Khorosho, ya gotov!",
+            "japanese": "Хорошо, я готов!",
+            "romaji": "Khorosho, ya gotov!"
+          }
+        ]
+      }
     }
   ]
 }
