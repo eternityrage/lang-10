@@ -11199,6 +11199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T15:46:22.538780",
+      "dialogue": {
+        "topic": "Buying Water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have water?",
+            "russian": "Здравствуйте, есть вода?",
+            "translit": "Zdravstvuyte, yest' voda?",
+            "japanese": "Здравствуйте, есть вода?",
+            "romaji": "Zdravstvuyte, yest' voda?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here is cold water!",
+            "russian": "Да, вот холодная вода!",
+            "translit": "Da, vot kholodnaya voda!",
+            "japanese": "Да, вот холодная вода!",
+            "romaji": "Da, vot kholodnaya voda!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "russian": "Сколько она стоит?",
+            "translit": "Skol'ko ona stoit?",
+            "japanese": "Сколько она стоит?",
+            "romaji": "Skol'ko ona stoit?"
+          },
+          {
+            "speaker": "B",
+            "english": "Fifty rubles, please.",
+            "russian": "Пятьдесят рублей, пожалуйста.",
+            "translit": "Pyat'desyat rubley, pozhaluysta.",
+            "japanese": "Пятьдесят рублей, пожалуйста.",
+            "romaji": "Pyat'desyat rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
