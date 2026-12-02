@@ -10115,6 +10115,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T19:28:09.781852",
+      "dialogue": {
+        "topic": "Party & Samba Vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there a party today?",
+            "target_text": "Oi, tem festa hoje?",
+            "japanese": "Oi, tem festa hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, and with samba!",
+            "target_text": "Tem, e com samba!",
+            "japanese": "Tem, e com samba!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we dance together?",
+            "target_text": "Vamos dançar juntos?",
+            "japanese": "Vamos dançar juntos?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, it’ll be awesome!",
+            "target_text": "Claro, vai ser top!",
+            "japanese": "Claro, vai ser top!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
