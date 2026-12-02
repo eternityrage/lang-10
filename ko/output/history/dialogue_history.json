@@ -11279,6 +11279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T18:59:49.783226",
+      "dialogue": {
+        "topic": "Speaking casually and becoming friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I speak casually?",
+            "korean": "말 놓아도 돼요?",
+            "romaja": "Mal noado dwaeyo?",
+            "japanese": "말 놓아도 돼요?",
+            "romaji": "Mal noado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, speak comfortably!",
+            "korean": "네, 편하게 말해요!",
+            "romaja": "Ne, pyeonhage malhaeyo!",
+            "japanese": "네, 편하게 말해요!",
+            "romaji": "Ne, pyeonhage malhaeyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then are we friends?",
+            "korean": "그럼 우리 친구야?",
+            "romaja": "Geureom uri chinguya?",
+            "japanese": "그럼 우리 친구야?",
+            "romaji": "Geureom uri chinguya?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, now friends!",
+            "korean": "응, 이제 친구야!",
+            "romaja": "Eung, ije chinguya!",
+            "japanese": "응, 이제 친구야!",
+            "romaji": "Eung, ije chinguya!"
+          }
+        ]
+      }
     }
   ]
 }
