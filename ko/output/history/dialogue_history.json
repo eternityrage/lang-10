@@ -11159,6 +11159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T00:21:25.557374",
+      "dialogue": {
+        "topic": "Switching from polite to casual speech",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello. What's your name?",
+            "korean": "안녕하세요? 이름이 뭐예요?",
+            "romaja": "Annyeonghaseyo? Ireumi mwoyeyo?",
+            "japanese": "안녕하세요? 이름이 뭐예요?",
+            "romaji": "Annyeonghaseyo? Ireumi mwoyeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "I'm Minji! Nice to meet you.",
+            "korean": "저는 민지예요! 반가워요.",
+            "romaja": "Jeoneun Minjiyeyo! Bangawoyo.",
+            "japanese": "저는 민지예요! 반가워요.",
+            "romaji": "Jeoneun Minjiyeyo! Bangawoyo."
+          },
+          {
+            "speaker": "A",
+            "english": "Can we speak casually?",
+            "korean": "말 놓아도 돼요?",
+            "romaja": "Mal noado dwaeyo?",
+            "japanese": "말 놓아도 돼요?",
+            "romaji": "Mal noado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, great! Let's be friends.",
+            "korean": "응, 좋아! 친구 하자.",
+            "romaja": "Eung, joa! Chingu haja.",
+            "japanese": "응, 좋아! 친구 하자.",
+            "romaji": "Eung, joa! Chingu haja."
+          }
+        ]
+      }
     }
   ]
 }
