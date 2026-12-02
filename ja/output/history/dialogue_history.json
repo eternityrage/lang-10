@@ -9055,6 +9055,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T14:24:53.031156",
+      "dialogue": {
+        "topic": "Quiet music at work",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is music okay?",
+            "japanese": "マグさん、おんがくは いいですか？",
+            "romaji": "Magu-san, ongaku wa ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, quiet music please.",
+            "japanese": "はい、しずかな おんがくを おねがいします。",
+            "romaji": "Hai, shizuka na ongaku o onegai shimasu."
+          },
+          {
+            "speaker": "A",
+            "english": "This song is nice.",
+            "japanese": "このうた、いいですね。",
+            "romaji": "Kono uta, ii desu ne."
+          },
+          {
+            "speaker": "B",
+            "english": "Let's work slowly.",
+            "japanese": "ゆっくり しごとを しましょう。",
+            "romaji": "Yukkuri shigoto o shimashou."
+          }
+        ]
+      }
     }
   ]
 }
