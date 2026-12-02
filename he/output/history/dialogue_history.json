@@ -11199,6 +11199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T09:01:10.052323",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, nice to meet you!",
+            "target_text": "היי, נעים להכיר!",
+            "transliteration": "Hai, na'im lehakir!",
+            "japanese": "היי, נעים להכיר!",
+            "romaji": "Hai, na'im lehakir!"
+          },
+          {
+            "speaker": "B",
+            "english": "Me too, awesome!",
+            "target_text": "גם לי, סבבה!",
+            "transliteration": "Gam li, sababa!",
+            "japanese": "גם לי, סבבה!",
+            "romaji": "Gam li, sababa!"
+          },
+          {
+            "speaker": "A",
+            "english": "How is your day?",
+            "target_text": "איך היום שלך?",
+            "transliteration": "Eich hayom shelkha?",
+            "japanese": "איך היום שלך?",
+            "romaji": "Eich hayom shelkha?"
+          },
+          {
+            "speaker": "B",
+            "english": "Excellent, okay bye!",
+            "target_text": "מעולה, יאללה ביי!",
+            "transliteration": "Me'uleh, yalla bye!",
+            "japanese": "מעולה, יאללה ביי!",
+            "romaji": "Me'uleh, yalla bye!"
+          }
+        ]
+      }
     }
   ]
 }
