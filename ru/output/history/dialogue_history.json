@@ -11119,6 +11119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T00:34:42.330737",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have honey tea?",
+            "russian": "Есть чай с мёдом?",
+            "translit": "Yest chay s myodom?",
+            "japanese": "Есть чай с мёдом?",
+            "romaji": "Yest chay s myodom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hot and sweet!",
+            "russian": "Да, горячий и сладкий!",
+            "translit": "Da, goryachiy i sladkiy!",
+            "japanese": "Да, горячий и сладкий!",
+            "romaji": "Da, goryachiy i sladkiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then one, please.",
+            "russian": "Тогда один, пожалуйста.",
+            "translit": "Togda odin, pozhaluysta.",
+            "japanese": "Тогда один, пожалуйста.",
+            "romaji": "Togda odin, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is your tea!",
+            "russian": "Конечно, вот ваш чай!",
+            "translit": "Konechno, vot vash chay!",
+            "japanese": "Конечно, вот ваш чай!",
+            "romaji": "Konechno, vot vash chay!"
+          }
+        ]
+      }
     }
   ]
 }
