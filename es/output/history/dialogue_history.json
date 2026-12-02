@@ -10115,6 +10115,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-02T14:58:48.648636",
+      "dialogue": {
+        "topic": "Ordering a tortilla tapa",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there tortilla?",
+            "target_text": "Hola, ¿hay tortilla?",
+            "japanese": "Hola, ¿hay tortilla?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very tasty.",
+            "target_text": "Sí, está muy rica.",
+            "japanese": "Sí, está muy rica.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one tapa, please.",
+            "target_text": "Quiero una tapa, por favor.",
+            "japanese": "Quiero una tapa, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here you go.",
+            "target_text": "Claro, aquí tienes.",
+            "japanese": "Claro, aquí tienes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
