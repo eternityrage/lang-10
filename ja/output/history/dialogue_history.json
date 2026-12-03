@@ -9215,6 +9215,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T22:06:09.325852",
+      "dialogue": {
+        "topic": "Travel & Transit - Bus Stop",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the bus stop?",
+            "japanese": "バスていは どこですか？",
+            "romaji": "Basutei wa doko desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is over there.",
+            "japanese": "あそこです。",
+            "romaji": "Asoko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go together?",
+            "japanese": "いっしょに 行きますか？",
+            "romaji": "Issho ni ikimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go!",
+            "japanese": "はい、行きましょう！",
+            "romaji": "Hai, ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
