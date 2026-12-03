@@ -11399,6 +11399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T19:00:30.820855",
+      "dialogue": {
+        "topic": "Shopping & Boutiques",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, small size?",
+            "target_text": "שלום, יש מידה קטנה?",
+            "transliteration": "Shalom, yesh mida ktana?",
+            "japanese": "שלום, יש מידה קטנה?",
+            "romaji": "Shalom, yesh mida ktana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly, here.",
+            "target_text": "כן, בשמחה, יש כאן.",
+            "transliteration": "Ken, besimcha, yesh kan.",
+            "japanese": "כן, בשמחה, יש כאן.",
+            "romaji": "Ken, besimcha, yesh kan."
+          },
+          {
+            "speaker": "A",
+            "english": "Can I try it?",
+            "target_text": "אפשר למדוד אותה?",
+            "transliteration": "Efshar limdod ota?",
+            "japanese": "אפשר למדוד אותה?",
+            "romaji": "Efshar limdod ota?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, the fitting room is there.",
+            "target_text": "בטח, תא המדידה שם.",
+            "transliteration": "Betach, ta ha-medida sham.",
+            "japanese": "בטח, תא המדידה שם.",
+            "romaji": "Betach, ta ha-medida sham."
+          }
+        ]
+      }
     }
   ]
 }
