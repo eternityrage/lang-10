@@ -10223,6 +10223,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T05:23:32.456518",
+      "dialogue": {
+        "topic": "Train Station & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, one ticket to Rome?",
+            "target_text": "Buongiorno, un biglietto per Roma?",
+            "japanese": "Buongiorno, un biglietto per Roma?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, one way only?",
+            "target_text": "Certo, solo andata?",
+            "japanese": "Certo, solo andata?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, how much is it?",
+            "target_text": "Sì, quanto costa?",
+            "japanese": "Sì, quanto costa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It costs ten euros. Have a good trip!",
+            "target_text": "Costa dieci euro. Buon viaggio!",
+            "japanese": "Costa dieci euro. Buon viaggio!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
