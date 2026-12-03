@@ -9151,6 +9151,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T13:18:39.683347",
+      "dialogue": {
+        "topic": "Cute photo slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, photo okay?",
+            "japanese": "マグ、しゃしん いい？",
+            "romaji": "Magu, shashin ii?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure! Cheese!",
+            "japanese": "いいよ！チーズ！",
+            "romaji": "Ii yo! Chiizu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Am I cute?",
+            "japanese": "わたし、かわいい？",
+            "romaji": "Watashi, kawaii?"
+          },
+          {
+            "speaker": "B",
+            "english": "Super cute! Awesome!",
+            "japanese": "めちゃ かわいい！やばい！",
+            "romaji": "Mecha kawaii! Yabai!"
+          }
+        ]
+      }
     }
   ]
 }
