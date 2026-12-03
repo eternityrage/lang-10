@@ -11479,6 +11479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T05:36:12.102306",
+      "dialogue": {
+        "topic": "Hotpot Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hotpot tonight?",
+            "chinese": "今晚吃火锅吗？",
+            "pinyin": "Jīnwǎn chī huǒguō ma?",
+            "japanese": "今晚吃火锅吗？",
+            "romaji": "Jīnwǎn chī huǒguō ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I’m hungry.",
+            "chinese": "好啊，我饿了。",
+            "pinyin": "Hǎo a, wǒ è le.",
+            "japanese": "好啊，我饿了。",
+            "romaji": "Hǎo a, wǒ è le."
+          },
+          {
+            "speaker": "A",
+            "english": "Want vegetables?",
+            "chinese": "要菜吗？",
+            "pinyin": "Yào cài ma?",
+            "japanese": "要菜吗？",
+            "romaji": "Yào cài ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s eat!",
+            "chinese": "要，开吃！",
+            "pinyin": "Yào, kāi chī!",
+            "japanese": "要，开吃！",
+            "romaji": "Yào, kāi chī!"
+          }
+        ]
+      }
     }
   ]
 }
