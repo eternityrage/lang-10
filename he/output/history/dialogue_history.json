@@ -11359,6 +11359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T13:25:17.006052",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, hummus in pita?",
+            "target_text": "שלום, חומוס בפיתה?",
+            "transliteration": "Shalom, hummus be-pita?",
+            "japanese": "שלום, חומוס בפיתה?",
+            "romaji": "Shalom, hummus be-pita?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's very tasty!",
+            "target_text": "כן, זה טעים מאוד!",
+            "transliteration": "Ken, ze taim meod!",
+            "japanese": "כן, זה טעים מאוד!",
+            "romaji": "Ken, ze taim meod!"
+          },
+          {
+            "speaker": "A",
+            "english": "With spicy sauce or without?",
+            "target_text": "עם חריף או בלי?",
+            "transliteration": "Im charif o bli?",
+            "japanese": "עם חריף או בלי?",
+            "romaji": "Im charif o bli?"
+          },
+          {
+            "speaker": "B",
+            "english": "Without spicy sauce, thank you.",
+            "target_text": "בלי חריף, תודה רבה.",
+            "transliteration": "Bli charif, toda raba.",
+            "japanese": "בלי חריף, תודה רבה.",
+            "romaji": "Bli charif, toda raba."
+          }
+        ]
+      }
     }
   ]
 }
