@@ -11359,6 +11359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T20:51:16.285844",
+      "dialogue": {
+        "topic": "Street greeting with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "russian": "Привет, как дела?",
+            "translit": "Privet, kak dela?",
+            "japanese": "Привет, как дела?",
+            "romaji": "Privet, kak dela?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, glad to see you!",
+            "russian": "Отлично, рад тебя видеть!",
+            "translit": "Otlichno, rad tebya videt!",
+            "japanese": "Отлично, рад тебя видеть!",
+            "romaji": "Otlichno, rad tebya videt!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you free now?",
+            "russian": "Ты сейчас свободен?",
+            "translit": "Ty seychas svoboden?",
+            "japanese": "Ты сейчас свободен?",
+            "romaji": "Ty seychas svoboden?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s walk together!",
+            "russian": "Да, идём вместе!",
+            "translit": "Da, idyom vmeste!",
+            "japanese": "Да, идём вместе!",
+            "romaji": "Da, idyom vmeste!"
+          }
+        ]
+      }
     }
   ]
 }
