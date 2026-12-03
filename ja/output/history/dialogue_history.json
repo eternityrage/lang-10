@@ -9183,6 +9183,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T18:53:27.267323",
+      "dialogue": {
+        "topic": "Work & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is work hard?",
+            "japanese": "マグさん、しごとは たいへんですか？",
+            "romaji": "Magu-san, shigoto wa taihen desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "A little. I'm okay.",
+            "japanese": "すこし。だいじょうぶです。",
+            "romaji": "Sukoshi. Daijoubu desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Let's rest a little.",
+            "japanese": "すこし やすみましょう。",
+            "romaji": "Sukoshi yasumimashou."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's relax.",
+            "japanese": "はい、ゆっくりしましょう！",
+            "romaji": "Hai, yukkuri shimashou!"
+          }
+        ]
+      }
     }
   ]
 }
