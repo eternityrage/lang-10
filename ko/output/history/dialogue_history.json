@@ -11439,6 +11439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T23:37:46.933626",
+      "dialogue": {
+        "topic": "Cute K-Drama Smile",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Why are you smiling today?",
+            "korean": "오늘 왜 웃어?",
+            "romaja": "Oneul wae useo?",
+            "japanese": "오늘 왜 웃어?",
+            "romaji": "Oneul wae useo?"
+          },
+          {
+            "speaker": "B",
+            "english": "I’m happy seeing you!",
+            "korean": "너 봐서 좋아!",
+            "romaja": "Neo bwaseo joa!",
+            "japanese": "너 봐서 좋아!",
+            "romaji": "Neo bwaseo joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "My heart flutters too.",
+            "korean": "나도 진짜 설레.",
+            "romaja": "Nado jinjja seolle.",
+            "japanese": "나도 진짜 설레.",
+            "romaji": "Nado jinjja seolle."
+          },
+          {
+            "speaker": "B",
+            "english": "Today is our date.",
+            "korean": "우리 오늘 데이트야.",
+            "romaja": "Uri oneul deiteuya.",
+            "japanese": "우리 오늘 데이트야.",
+            "romaji": "Uri oneul deiteuya."
+          }
+        ]
+      }
     }
   ]
 }
