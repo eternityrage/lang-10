@@ -10259,6 +10259,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T05:17:04.573688",
+      "dialogue": {
+        "topic": "Bakery & Bretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one pretzel, please?",
+            "target_text": "Hallo, eine Brezel bitte?",
+            "japanese": "Hallo, eine Brezel bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, with lots of salt!",
+            "target_text": "Gern, mit viel Salz!",
+            "japanese": "Gern, mit viel Salz!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "target_text": "Was kostet sie?",
+            "japanese": "Was kostet sie?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two euros.",
+            "target_text": "Nur zwei Euro.",
+            "japanese": "Nur zwei Euro.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
