@@ -11319,6 +11319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T05:29:52.482260",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to go pocha?",
+            "korean": "우리 포차 갈래?",
+            "romaja": "Uri pocha gallae?",
+            "japanese": "우리 포차 갈래?",
+            "romaji": "Uri pocha gallae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds so good!",
+            "korean": "응, 완전 좋아!",
+            "romaja": "Eung, wanjeon joa!",
+            "japanese": "응, 완전 좋아!",
+            "romaji": "Eung, wanjeon joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want fish cake soup?",
+            "korean": "어묵 국물 먹을까?",
+            "romaja": "Eomuk gukmul meogeulkka?",
+            "japanese": "어묵 국물 먹을까?",
+            "romaji": "Eomuk gukmul meogeulkka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's eat warm.",
+            "korean": "좋아, 따뜻하게 먹자.",
+            "romaja": "Joa, ttatteutage meokja.",
+            "japanese": "좋아, 따뜻하게 먹자.",
+            "romaji": "Joa, ttatteutage meokja."
+          }
+        ]
+      }
     }
   ]
 }
