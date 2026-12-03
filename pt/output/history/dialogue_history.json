@@ -10223,6 +10223,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T20:57:37.810506",
+      "dialogue": {
+        "topic": "Jogos com amigos",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "target_text": "Oi, tudo bem?",
+            "japanese": "Oi, tudo bem?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm very well!",
+            "target_text": "Tô muito bem!",
+            "japanese": "Tô muito bem!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Want to play today?",
+            "target_text": "Quer jogar hoje?",
+            "japanese": "Quer jogar hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's play now!",
+            "target_text": "Sim, vamos jogar agora!",
+            "japanese": "Sim, vamos jogar agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
