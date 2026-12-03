@@ -10295,6 +10295,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T20:19:08.760284",
+      "dialogue": {
+        "topic": "Sweet Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, new dress?",
+            "target_text": "Ciao, vestito nuovo?",
+            "japanese": "Ciao, vestito nuovo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks, I love it!",
+            "target_text": "Sì, grazie, mi piace!",
+            "japanese": "Sì, grazie, mi piace!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It looks very good on you.",
+            "target_text": "Ti sta molto bene.",
+            "japanese": "Ti sta molto bene.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you are very kind!",
+            "target_text": "Grazie, sei molto gentile!",
+            "japanese": "Grazie, sei molto gentile!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
