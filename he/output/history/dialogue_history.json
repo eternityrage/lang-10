@@ -11319,6 +11319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T04:57:59.193523",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is it sunny today?",
+            "target_text": "שלום, יש שמש היום?",
+            "transliteration": "Shalom, yesh shemesh hayom?",
+            "japanese": "שלום, יש שמש היום?",
+            "romaji": "Shalom, yesh shemesh hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, wonderful sun!",
+            "target_text": "כן, שמש נפלאה!",
+            "transliteration": "Ken, shemesh nifla'ah!",
+            "japanese": "כן, שמש נפלאה!",
+            "romaji": "Ken, shemesh nifla'ah!"
+          },
+          {
+            "speaker": "A",
+            "english": "So, are we going to the beach?",
+            "target_text": "אז הולכים לים?",
+            "transliteration": "Az holkhim la-yam?",
+            "japanese": "אז הולכים לים?",
+            "romaji": "Az holkhim la-yam?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, bring sunscreen!",
+            "target_text": "כן, להביא קרם הגנה!",
+            "transliteration": "Ken, lehavi krem hagana!",
+            "japanese": "כן, להביא קרם הגנה!",
+            "romaji": "Ken, lehavi krem hagana!"
+          }
+        ]
+      }
     }
   ]
 }
