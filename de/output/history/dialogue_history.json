@@ -10295,6 +10295,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T13:45:20.169364",
+      "dialogue": {
+        "topic": "Morning greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, how are you?",
+            "target_text": "Guten Morgen, wie geht's?",
+            "japanese": "Guten Morgen, wie geht's?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I am doing great!",
+            "target_text": "Mir geht es super!",
+            "japanese": "Mir geht es super!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "What are you doing today?",
+            "target_text": "Was machst du heute?",
+            "japanese": "Was machst du heute?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I am meeting friends. See you later!",
+            "target_text": "Ich treffe Freunde. Bis später dann!",
+            "japanese": "Ich treffe Freunde. Bis später dann!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
