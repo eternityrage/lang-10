@@ -10295,6 +10295,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T05:10:45.519614",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, which platform is it?",
+            "target_text": "Bonjour, c'est quel quai ?",
+            "japanese": "Bonjour, c'est quel quai ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's platform two!",
+            "target_text": "C'est le quai deux !",
+            "japanese": "C'est le quai deux !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does the train arrive soon?",
+            "target_text": "Le train arrive bientôt ?",
+            "japanese": "Le train arrive bientôt ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in five minutes.",
+            "target_text": "Oui, dans cinq minutes.",
+            "japanese": "Oui, dans cinq minutes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
