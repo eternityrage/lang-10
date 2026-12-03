@@ -10151,6 +10151,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T05:49:09.627844",
+      "dialogue": {
+        "topic": "Movie night with friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, want to watch a movie?",
+            "target_text": "Ei, quer ver um filme?",
+            "japanese": "Ei, quer ver um filme?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, I love movies!",
+            "target_text": "Claro, adoro filme!",
+            "japanese": "Claro, adoro filme!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With popcorn too?",
+            "target_text": "Com pipoca também?",
+            "japanese": "Com pipoca também?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, perfect night!",
+            "target_text": "Sim, noite perfeita!",
+            "japanese": "Sim, noite perfeita!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
