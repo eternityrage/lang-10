@@ -10259,6 +10259,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T19:07:01.973643",
+      "dialogue": {
+        "topic": "Metro: train to Sol",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, does this train go to Sol?",
+            "target_text": "Hola, ¿este tren va a Sol?",
+            "japanese": "Hola, ¿este tren va a Sol?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it goes direct!",
+            "target_text": "¡Sí, va directo!",
+            "japanese": "¡Sí, va directo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How many stops left?",
+            "target_text": "¿Cuántas paradas faltan?",
+            "japanese": "¿Cuántas paradas faltan?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two stops.",
+            "target_text": "Solo dos paradas.",
+            "japanese": "Solo dos paradas.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
