@@ -10259,6 +10259,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T13:51:50.134930",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, may I order?",
+            "target_text": "Buonasera, posso ordinare?",
+            "japanese": "Buonasera, posso ordinare?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, go ahead!",
+            "target_text": "Certo, dimmi pure!",
+            "japanese": "Certo, dimmi pure!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A margherita, please.",
+            "target_text": "Una margherita, per favore.",
+            "japanese": "Una margherita, per favore.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, it comes hot!",
+            "target_text": "Subito, arriva calda!",
+            "japanese": "Subito, arriva calda!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
