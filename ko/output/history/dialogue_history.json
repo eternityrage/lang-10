@@ -11359,6 +11359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T13:58:23.548376",
+      "dialogue": {
+        "topic": "Buying hotteok",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have hotteok?",
+            "korean": "여기 호떡 있어요?",
+            "romaja": "Yeogi hotteok isseoyo?",
+            "japanese": "여기 호떡 있어요?",
+            "romaji": "Yeogi hotteok isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we have warm hotteok!",
+            "korean": "네, 따뜻한 호떡 있어요!",
+            "romaja": "Ne, ttatteuthan hotteok isseoyo!",
+            "japanese": "네, 따뜻한 호떡 있어요!",
+            "romaji": "Ne, ttatteuthan hotteok isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "One hotteok, please.",
+            "korean": "호떡 하나 주세요.",
+            "romaja": "Hotteok hana juseyo.",
+            "japanese": "호떡 하나 주세요.",
+            "romaji": "Hotteok hana juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, enjoy your snack!",
+            "korean": "네, 맛있게 드세요!",
+            "romaja": "Ne, masitge deuseyo!",
+            "japanese": "네, 맛있게 드세요!",
+            "romaji": "Ne, masitge deuseyo!"
+          }
+        ]
+      }
     }
   ]
 }
