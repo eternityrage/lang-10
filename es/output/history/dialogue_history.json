@@ -10223,6 +10223,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T13:31:51.783641",
+      "dialogue": {
+        "topic": "Fiesta & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, dance with me?",
+            "target_text": "Hola, ¿bailas conmigo?",
+            "japanese": "Hola, ¿bailas conmigo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love dancing!",
+            "target_text": "¡Sí, me encanta bailar!",
+            "japanese": "¡Sí, me encanta bailar!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want some water?",
+            "target_text": "¿Quieres algo de agua?",
+            "japanese": "¿Quieres algo de agua?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks, the party is great.",
+            "target_text": "Sí, gracias, la fiesta es genial.",
+            "japanese": "Sí, gracias, la fiesta es genial.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
