@@ -10331,6 +10331,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T19:20:06.252333",
+      "dialogue": {
+        "topic": "Asking for sugar politely",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have sugar?",
+            "target_text": "Entschuldigung, haben Sie Zucker?",
+            "japanese": "Entschuldigung, haben Sie Zucker?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Some sugar, please.",
+            "target_text": "Etwas Zucker, bitte.",
+            "japanese": "Etwas Zucker, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go.",
+            "target_text": "Hier, bitte schön.",
+            "japanese": "Hier, bitte schön.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
