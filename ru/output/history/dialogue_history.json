@@ -11319,6 +11319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T14:11:27.129232",
+      "dialogue": {
+        "topic": "Moscow Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, where is the metro?",
+            "russian": "Здравствуйте, где метро?",
+            "translit": "Zdravstvuyte, gde metro?",
+            "japanese": "Здравствуйте, где метро?",
+            "romaji": "Zdravstvuyte, gde metro?"
+          },
+          {
+            "speaker": "B",
+            "english": "The metro is nearby, there!",
+            "russian": "Метро рядом, вот там!",
+            "translit": "Metro ryadom, vot tam!",
+            "japanese": "Метро рядом, вот там!",
+            "romaji": "Metro ryadom, vot tam!"
+          },
+          {
+            "speaker": "A",
+            "english": "And where is the taxi?",
+            "russian": "А где такси?",
+            "translit": "A gde taksi?",
+            "japanese": "А где такси?",
+            "romaji": "A gde taksi?"
+          },
+          {
+            "speaker": "B",
+            "english": "The taxi is by the exit.",
+            "russian": "Такси у выхода.",
+            "translit": "Taksi u vykhoda.",
+            "japanese": "Такси у выхода.",
+            "romaji": "Taksi u vykhoda."
+          }
+        ]
+      }
     }
   ]
 }
