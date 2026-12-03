@@ -10367,6 +10367,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-03T23:25:27.914804",
+      "dialogue": {
+        "topic": "Street art in Kreuzberg",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Wow, is that street art?",
+            "target_text": "Wow, ist das Streetart?",
+            "japanese": "Wow, ist das Streetart?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, really colorful!",
+            "target_text": "Ja, richtig bunt!",
+            "japanese": "Ja, richtig bunt!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you taking a photo?",
+            "target_text": "Machst du ein Foto?",
+            "japanese": "Machst du ein Foto?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, for Instagram!",
+            "target_text": "Ja, für Instagram!",
+            "japanese": "Ja, für Instagram!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
