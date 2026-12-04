@@ -10403,6 +10403,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T19:55:15.029450",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you want a tapa?",
+            "target_text": "¿Quieres una tapa?",
+            "japanese": "¿Quieres una tapa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a croquette, thanks!",
+            "target_text": "¡Sí, una croqueta, gracias!",
+            "japanese": "¡Sí, una croqueta, gracias!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And something to drink?",
+            "target_text": "¿Y algo de beber?",
+            "japanese": "¿Y algo de beber?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Water, please. Perfect!",
+            "target_text": "Agua, por favor. ¡Perfecto!",
+            "japanese": "Agua, por favor. ¡Perfecto!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
