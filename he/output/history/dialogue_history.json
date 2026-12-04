@@ -11599,6 +11599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T23:55:26.735754",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, to the train station, please?",
+            "target_text": "שלום, לתחנת הרכבת, בבקשה?",
+            "transliteration": "Shalom, le-takhanat ha-rakevet, bevakasha?",
+            "japanese": "שלום, לתחנת הרכבת, בבקשה?",
+            "romaji": "Shalom, le-takhanat ha-rakevet, bevakasha?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, happily, it is close.",
+            "target_text": "כן, בשמחה, זה קרוב.",
+            "transliteration": "Ken, be-simcha, ze karov.",
+            "japanese": "כן, בשמחה, זה קרוב.",
+            "romaji": "Ken, be-simcha, ze karov."
+          },
+          {
+            "speaker": "A",
+            "english": "How long does it take?",
+            "target_text": "כמה זמן זה לוקח?",
+            "transliteration": "Kama zman ze loke'ach?",
+            "japanese": "כמה זמן זה לוקח?",
+            "romaji": "Kama zman ze loke'ach?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only ten minutes, about.",
+            "target_text": "רק עשר דקות, בערך.",
+            "transliteration": "Rak eser dakot, be'erekh.",
+            "japanese": "רק עשר דקות, בערך.",
+            "romaji": "Rak eser dakot, be'erekh."
+          }
+        ]
+      }
     }
   ]
 }
