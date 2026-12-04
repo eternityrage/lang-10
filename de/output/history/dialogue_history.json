@@ -10403,6 +10403,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T06:17:32.359657",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, how are you?",
+            "target_text": "Guten Morgen, wie geht's?",
+            "japanese": "Guten Morgen, wie geht's?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very well, thanks!",
+            "target_text": "Sehr gut, danke!",
+            "japanese": "Sehr gut, danke!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I am good too.",
+            "target_text": "Mir geht's auch gut.",
+            "japanese": "Mir geht's auch gut.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, see you later!",
+            "target_text": "Schön, bis später!",
+            "japanese": "Schön, bis später!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
