@@ -11639,6 +11639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T06:36:54.450672",
+      "dialogue": {
+        "topic": "Hotpot Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is hotpot okay?",
+            "chinese": "火锅好吗？",
+            "pinyin": "Huǒguō hǎo ma?",
+            "japanese": "火锅好吗？",
+            "romaji": "Huǒguō hǎo ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very good!",
+            "chinese": "很好啊！",
+            "pinyin": "Hěn hǎo a!",
+            "japanese": "很好啊！",
+            "romaji": "Hěn hǎo a!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want beef?",
+            "chinese": "要牛肉吗？",
+            "pinyin": "Yào niúròu ma?",
+            "japanese": "要牛肉吗？",
+            "romaji": "Yào niúròu ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks!",
+            "chinese": "要，谢谢！",
+            "pinyin": "Yào, xièxie!",
+            "japanese": "要，谢谢！",
+            "romaji": "Yào, xièxie!"
+          }
+        ]
+      }
     }
   ]
 }
