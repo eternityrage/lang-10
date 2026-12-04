@@ -10331,6 +10331,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T06:04:46.211867",
+      "dialogue": {
+        "topic": "Madrid and Barcelona trip",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are we going to Madrid tomorrow?",
+            "target_text": "¿Vamos a Madrid mañana?",
+            "japanese": "¿Vamos a Madrid mañana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, what a great idea!",
+            "target_text": "¡Sí, qué buena idea!",
+            "japanese": "¡Sí, qué buena idea!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And Barcelona on Friday?",
+            "target_text": "¿Y Barcelona el viernes?",
+            "japanese": "¿Y Barcelona el viernes?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, two beautiful cities.",
+            "target_text": "Perfecto, dos ciudades bonitas.",
+            "japanese": "Perfecto, dos ciudades bonitas.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
