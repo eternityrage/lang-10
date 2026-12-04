@@ -9311,6 +9311,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T19:42:40.678928",
+      "dialogue": {
+        "topic": "After work chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Working now?",
+            "japanese": "いま、しごとですか？",
+            "romaji": "Ima, shigoto desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, writing email.",
+            "japanese": "はい、メールを かきます。",
+            "romaji": "Hai, meeru o kakimasu."
+          },
+          {
+            "speaker": "A",
+            "english": "Later, let’s relax.",
+            "japanese": "あとで、ゆっくりしましょう。",
+            "romaji": "Ato de, yukkuri shimashou."
+          },
+          {
+            "speaker": "B",
+            "english": "Sounds good. I’m happy.",
+            "japanese": "いいですね。うれしいです。",
+            "romaji": "Ii desu ne. Ureshii desu."
+          }
+        ]
+      }
     }
   ]
 }
