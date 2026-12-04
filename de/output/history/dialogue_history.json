@@ -10475,6 +10475,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T20:07:59.388060",
+      "dialogue": {
+        "topic": "Asking for water politely",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have water?",
+            "target_text": "Entschuldigung, haben Sie Wasser?",
+            "japanese": "Entschuldigung, haben Sie Wasser?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure.",
+            "target_text": "Ja, sehr gern.",
+            "japanese": "Ja, sehr gern.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have one, please?",
+            "target_text": "Kann ich bitte eins haben?",
+            "japanese": "Kann ich bitte eins haben?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here it is.",
+            "target_text": "Natürlich, hier ist es.",
+            "japanese": "Natürlich, hier ist es.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
