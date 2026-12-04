@@ -11559,6 +11559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T19:48:57.954393",
+      "dialogue": {
+        "topic": "Tel Aviv Bus Stop",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where’s the bus?",
+            "target_text": "סליחה, איפה האוטובוס?",
+            "transliteration": "Slicha, eifo ha-otobus?",
+            "japanese": "סליחה, איפה האוטובוס?",
+            "romaji": "Slicha, eifo ha-otobus?"
+          },
+          {
+            "speaker": "B",
+            "english": "There, at the blue stop.",
+            "target_text": "שם, בתחנה הכחולה.",
+            "transliteration": "Sham, ba-tachana ha-kchula.",
+            "japanese": "שם, בתחנה הכחולה.",
+            "romaji": "Sham, ba-tachana ha-kchula."
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go to the beach?",
+            "target_text": "הוא נוסע לים?",
+            "transliteration": "Hu nose'a la-yam?",
+            "japanese": "הוא נוסע לים?",
+            "romaji": "Hu nose'a la-yam?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in one minute.",
+            "target_text": "כן, עוד דקה.",
+            "transliteration": "Ken, od daka.",
+            "japanese": "כן, עוד דקה.",
+            "romaji": "Ken, od daka."
+          }
+        ]
+      }
     }
   ]
 }
