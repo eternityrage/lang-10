@@ -9343,6 +9343,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T23:49:09.668825",
+      "dialogue": {
+        "topic": "Anime Quotes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Am I a hero?",
+            "japanese": "ぼくは ヒーローですか？",
+            "romaji": "Boku wa hiiroo desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! You are strong.",
+            "japanese": "はい！つよいです。",
+            "romaji": "Hai! Tsuyoi desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go together?",
+            "japanese": "いっしょに いきますか？",
+            "romaji": "Issho ni ikimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go together!",
+            "japanese": "はい、いっしょに いきましょう！",
+            "romaji": "Hai, issho ni ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
