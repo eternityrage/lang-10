@@ -10475,6 +10475,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T11:50:32.052471",
+      "dialogue": {
+        "topic": "Buying a baguette in a Parisian bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have baguettes?",
+            "target_text": "Bonjour, vous avez des baguettes ?",
+            "japanese": "Bonjour, vous avez des baguettes ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are warm!",
+            "target_text": "Oui, elles sont chaudes !",
+            "japanese": "Oui, elles sont chaudes !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One baguette, please.",
+            "target_text": "Une baguette, s’il vous plaît.",
+            "japanese": "Une baguette, s’il vous plaît.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, good day!",
+            "target_text": "Voilà, bonne journée !",
+            "japanese": "Voilà, bonne journée !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
