@@ -11519,6 +11519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T11:38:30.774369",
+      "dialogue": {
+        "topic": "Buying pita at Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how much is a pita?",
+            "target_text": "שלום, כמה עולה פיתה?",
+            "transliteration": "Shalom, kama ola pita?",
+            "japanese": "שלום, כמה עולה פיתה?",
+            "romaji": "Shalom, kama ola pita?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only five shekels!",
+            "target_text": "רק חמישה שקלים!",
+            "transliteration": "Rak chamisha shkalim!",
+            "japanese": "רק חמישה שקלים!",
+            "romaji": "Rak chamisha shkalim!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have one, please?",
+            "target_text": "אפשר אחת, בבקשה?",
+            "transliteration": "Efshar achat, bevakasha?",
+            "japanese": "אפשר אחת, בבקשה?",
+            "romaji": "Efshar achat, bevakasha?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here, enjoy!",
+            "target_text": "בטח, הנה, בתיאבון!",
+            "transliteration": "Betach, hine, bete'avon!",
+            "japanese": "בטח, הנה, בתיאבון!",
+            "romaji": "Betach, hine, bete'avon!"
+          }
+        ]
+      }
     }
   ]
 }
