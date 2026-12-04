@@ -10439,6 +10439,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T11:56:46.501815",
+      "dialogue": {
+        "topic": "Apfelschorle im Biergarten",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have apple spritzer?",
+            "target_text": "Haben Sie Apfelschorle?",
+            "japanese": "Haben Sie Apfelschorle?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Ja, natürlich!",
+            "japanese": "Ja, natürlich!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then I’ll take one.",
+            "target_text": "Dann nehme ich eine.",
+            "japanese": "Dann nehme ich eine.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Coming right away, please.",
+            "target_text": "Kommt sofort, bitte schön.",
+            "japanese": "Kommt sofort, bitte schön.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
