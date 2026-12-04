@@ -10367,6 +10367,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T20:40:43.493774",
+      "dialogue": {
+        "topic": "Movie night with friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, movie today?",
+            "target_text": "Oi, filme hoje?",
+            "japanese": "Oi, filme hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it will be great!",
+            "target_text": "Sim, vai ser ótimo!",
+            "japanese": "Sim, vai ser ótimo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And pizza too?",
+            "target_text": "E pizza também?",
+            "japanese": "E pizza também?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, I’ll bring soda.",
+            "target_text": "Claro, eu levo refrigerante.",
+            "japanese": "Claro, eu levo refrigerante.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
