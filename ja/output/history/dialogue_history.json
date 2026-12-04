@@ -9279,6 +9279,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T11:32:00.582711",
+      "dialogue": {
+        "topic": "Buying a cute hat",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this hat cute?",
+            "japanese": "このぼうし、かわいいですか？",
+            "romaji": "Kono bōshi, kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cute.",
+            "japanese": "はい、とてもかわいいです。",
+            "romaji": "Hai, totemo kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "japanese": "いくらですか？",
+            "romaji": "Ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is 300 yen.",
+            "japanese": "さんびゃくえんです。",
+            "romaji": "Sanbyaku-en desu."
+          }
+        ]
+      }
     }
   ]
 }
