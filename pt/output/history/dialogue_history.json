@@ -10331,6 +10331,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T12:28:00.375850",
+      "dialogue": {
+        "topic": "Ordering Coxinha & Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good afternoon, any combo?",
+            "target_text": "Boa tarde, tem combo?",
+            "japanese": "Boa tarde, tem combo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, coxinha and coffee!",
+            "target_text": "Sim, coxinha e café!",
+            "japanese": "Sim, coxinha e café!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one, please.",
+            "target_text": "Quero um, por favor.",
+            "japanese": "Quero um, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coming right up!",
+            "target_text": "Claro, já sai!",
+            "japanese": "Claro, já sai!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
