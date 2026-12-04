@@ -11559,6 +11559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T20:21:33.464661",
+      "dialogue": {
+        "topic": "Heart-Fluttering Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want to walk together?",
+            "korean": "안녕, 같이 걸을래요?",
+            "romaja": "Annyeong, gachi georeullaeyo?",
+            "japanese": "안녕, 같이 걸을래요?",
+            "romaji": "Annyeong, gachi georeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like that!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I hold your hand?",
+            "korean": "손 잡아도 돼요?",
+            "romaja": "Son jabado dwaeyo?",
+            "japanese": "손 잡아도 돼요?",
+            "romaji": "Son jabado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, my heart flutters.",
+            "korean": "네, 정말 설레요.",
+            "romaja": "Ne, jeongmal seolleoyo.",
+            "japanese": "네, 정말 설레요.",
+            "romaji": "Ne, jeongmal seolleoyo."
+          }
+        ]
+      }
     }
   ]
 }
