@@ -11479,6 +11479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T06:30:18.359542",
+      "dialogue": {
+        "topic": "밥 먹었어요? / 먹었어!",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you eat?",
+            "korean": "밥 먹었어요?",
+            "romaja": "Bap meogeosseoyo?",
+            "japanese": "밥 먹었어요?",
+            "romaji": "Bap meogeosseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I ate gimbap!",
+            "korean": "응, 김밥 먹었어!",
+            "romaja": "Eung, gimbap meogeosseo!",
+            "japanese": "응, 김밥 먹었어!",
+            "romaji": "Eung, gimbap meogeosseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Was it good?",
+            "korean": "맛있었어요?",
+            "romaja": "Masisseosseoyo?",
+            "japanese": "맛있었어요?",
+            "romaji": "Masisseosseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, really good!",
+            "korean": "응, 진짜 맛있어!",
+            "romaja": "Eung, jinjja masisseo!",
+            "japanese": "응, 진짜 맛있어!",
+            "romaji": "Eung, jinjja masisseo!"
+          }
+        ]
+      }
     }
   ]
 }
