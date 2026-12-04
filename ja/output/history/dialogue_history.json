@@ -9247,6 +9247,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T05:52:26.009551",
+      "dialogue": {
+        "topic": "Anime-style courage",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, let's go!",
+            "japanese": "マグ、いきましょう！",
+            "romaji": "Magu, ikimashou!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I will try!",
+            "japanese": "はい！がんばります！",
+            "romaji": "Hai! Ganbarimasu!"
+          },
+          {
+            "speaker": "A",
+            "english": "I will not lose!",
+            "japanese": "わたしは まけません！",
+            "romaji": "Watashi wa makemasen!"
+          },
+          {
+            "speaker": "B",
+            "english": "You are strong!",
+            "japanese": "あなたは つよいです！",
+            "romaji": "Anata wa tsuyoi desu!"
+          }
+        ]
+      }
     }
   ]
 }
