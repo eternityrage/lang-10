@@ -11439,6 +11439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T06:43:15.802676",
+      "dialogue": {
+        "topic": "Buying gum at a convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have gum?",
+            "russian": "Здравствуйте, есть жвачка?",
+            "translit": "Zdravstvuyte, yest' zhvachka?",
+            "japanese": "Здравствуйте, есть жвачка?",
+            "romaji": "Zdravstvuyte, yest' zhvachka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here is gum!",
+            "russian": "Да, вот жвачка!",
+            "translit": "Da, vot zhvachka!",
+            "japanese": "Да, вот жвачка!",
+            "romaji": "Da, vot zhvachka!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "russian": "Сколько она стоит?",
+            "translit": "Skol'ko ona stoit?",
+            "japanese": "Сколько она стоит?",
+            "romaji": "Skol'ko ona stoit?"
+          },
+          {
+            "speaker": "B",
+            "english": "Fifty rubles, please.",
+            "russian": "Пятьдесят рублей, пожалуйста.",
+            "translit": "Pyat'desyat rubley, pozhaluysta.",
+            "japanese": "Пятьдесят рублей, пожалуйста.",
+            "romaji": "Pyat'desyat rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
