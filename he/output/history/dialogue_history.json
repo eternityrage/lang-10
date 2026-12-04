@@ -11479,6 +11479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T05:58:30.947905",
+      "dialogue": {
+        "topic": "Tel Aviv scooter ride",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, is the scooter free?",
+            "target_text": "סליחה, הקורקינט פנוי?",
+            "transliteration": "Slicha, ha-korkinet panui?",
+            "japanese": "סליחה, הקורקינט פנוי?",
+            "romaji": "Slicha, ha-korkinet panui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is free!",
+            "target_text": "כן, הוא פנוי!",
+            "transliteration": "Ken, hu panui!",
+            "japanese": "כן, הוא פנוי!",
+            "romaji": "Ken, hu panui!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, where are we going?",
+            "target_text": "יופי, לאן נוסעים?",
+            "transliteration": "Yofi, le'an nos'im?",
+            "japanese": "יופי, לאן נוסעים?",
+            "romaji": "Yofi, le'an nos'im?"
+          },
+          {
+            "speaker": "B",
+            "english": "To the beach, let's go!",
+            "target_text": "לים, קדימה, נוסעים!",
+            "transliteration": "La-yam, kadima, nos'im!",
+            "japanese": "לים, קדימה, נוסעים!",
+            "romaji": "La-yam, kadima, nos'im!"
+          }
+        ]
+      }
     }
   ]
 }
