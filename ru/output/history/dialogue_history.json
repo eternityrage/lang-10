@@ -11399,6 +11399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-04T00:40:49.463850",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the bread warm?",
+            "russian": "Здравствуйте, хлеб тёплый?",
+            "translit": "Zdravstvuyte, khleb tyoplyy?",
+            "japanese": "Здравствуйте, хлеб тёплый?",
+            "romaji": "Zdravstvuyte, khleb tyoplyy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, straight from the oven!",
+            "russian": "Да, прямо из печи!",
+            "translit": "Da, pryamo iz pechi!",
+            "japanese": "Да, прямо из печи!",
+            "romaji": "Da, pryamo iz pechi!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then one loaf.",
+            "russian": "Тогда один батон.",
+            "translit": "Togda odin baton.",
+            "japanese": "Тогда один батон.",
+            "romaji": "Togda odin baton."
+          },
+          {
+            "speaker": "B",
+            "english": "Here is your loaf!",
+            "russian": "Вот ваш батон!",
+            "translit": "Vot vash baton!",
+            "japanese": "Вот ваш батон!",
+            "romaji": "Vot vash baton!"
+          }
+        ]
+      }
     }
   ]
 }
