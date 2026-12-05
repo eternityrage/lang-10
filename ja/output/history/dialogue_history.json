@@ -9375,6 +9375,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T04:15:52.085898",
+      "dialogue": {
+        "topic": "Taking the bus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is it this bus?",
+            "japanese": "マグさん、このバスですか？",
+            "romaji": "Magu-san, kono basu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, this bus.",
+            "japanese": "はい、このバスです。",
+            "romaji": "Hai, kono basu desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have a ticket?",
+            "japanese": "きっぷはありますか？",
+            "romaji": "Kippu wa arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, douzo."
+          }
+        ]
+      }
     }
   ]
 }
