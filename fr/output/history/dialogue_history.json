@@ -10619,6 +10619,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T14:33:31.644360",
+      "dialogue": {
+        "topic": "Metro to Paris",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, which metro to Paris?",
+            "target_text": "Bonjour, quel métro pour Paris ?",
+            "japanese": "Bonjour, quel métro pour Paris ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Line two, it’s easy!",
+            "target_text": "Le deux, c’est facile !",
+            "japanese": "Le deux, c’est facile !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it leave soon?",
+            "target_text": "Il part bientôt ?",
+            "japanese": "Il part bientôt ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes!",
+            "target_text": "Oui, dans deux minutes !",
+            "japanese": "Oui, dans deux minutes !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
