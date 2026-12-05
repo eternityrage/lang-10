@@ -11759,6 +11759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:11:30.559704",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there hummus?",
+            "target_text": "שלום, יש חומוס?",
+            "transliteration": "Shalom, yesh hummus?",
+            "japanese": "שלום, יש חומוס?",
+            "romaji": "Shalom, yesh hummus?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is fresh hummus!",
+            "target_text": "כן, יש חומוס טרי!",
+            "transliteration": "Ken, yesh hummus tari!",
+            "japanese": "כן, יש חומוס טרי!",
+            "romaji": "Ken, yesh hummus tari!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have hummus with pita?",
+            "target_text": "אפשר חומוס עם פיתה?",
+            "transliteration": "Efshar hummus im pita?",
+            "japanese": "אפשר חומוס עם פיתה?",
+            "romaji": "Efshar hummus im pita?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is your hummus!",
+            "target_text": "בטח, הנה החומוס שלך!",
+            "transliteration": "Betach, hine ha-hummus shelcha!",
+            "japanese": "בטח, הנה החומוס שלך!",
+            "romaji": "Betach, hine ha-hummus shelcha!"
+          }
+        ]
+      }
     }
   ]
 }
