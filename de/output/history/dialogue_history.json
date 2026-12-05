@@ -10583,6 +10583,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T14:39:45.850113",
+      "dialogue": {
+        "topic": "Cafe & Biergarten",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this seat free?",
+            "target_text": "Ist der Platz frei?",
+            "japanese": "Ist der Platz frei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, sit down!",
+            "target_text": "Ja, gern, setz dich!",
+            "japanese": "Ja, gern, setz dich!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, I’ll have coffee.",
+            "target_text": "Danke, ich nehme Kaffee.",
+            "japanese": "Danke, ich nehme Kaffee.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, I’ll have tea.",
+            "target_text": "Prima, ich nehme Tee.",
+            "japanese": "Prima, ich nehme Tee.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
