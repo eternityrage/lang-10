@@ -10655,6 +10655,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:30:11.507153",
+      "dialogue": {
+        "topic": "Berlin flea market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the flea market open?",
+            "target_text": "Hallo, ist der Flohmarkt offen?",
+            "japanese": "Hallo, ist der Flohmarkt offen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is open!",
+            "target_text": "Ja, er ist offen!",
+            "japanese": "Ja, er ist offen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are there old cameras?",
+            "target_text": "Gibt es alte Kameras?",
+            "japanese": "Gibt es alte Kameras?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right up front!",
+            "target_text": "Ja, gleich vorne!",
+            "japanese": "Ja, gleich vorne!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
