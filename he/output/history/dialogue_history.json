@@ -11719,6 +11719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:20:01.156407",
+      "dialogue": {
+        "topic": "Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are there olives?",
+            "target_text": "שלום, יש זיתים?",
+            "transliteration": "Shalom, yesh zeitím?",
+            "japanese": "שלום, יש זיתים?",
+            "romaji": "Shalom, yesh zeitím?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh olives!",
+            "target_text": "כן, זיתים טריים!",
+            "transliteration": "Ken, zeitím triím!",
+            "japanese": "כן, זיתים טריים!",
+            "romaji": "Ken, zeitím triím!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I taste one?",
+            "target_text": "אפשר לטעום אחד?",
+            "transliteration": "Efshar lit'om echad?",
+            "japanese": "אפשר לטעום אחד?",
+            "romaji": "Efshar lit'om echad?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, take one!",
+            "target_text": "בטח, קח אחד!",
+            "transliteration": "Betach, kach echad!",
+            "japanese": "בטח, קח אחד!",
+            "romaji": "Betach, kach echad!"
+          }
+        ]
+      }
     }
   ]
 }
