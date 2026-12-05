@@ -10511,6 +10511,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T00:14:00.964047",
+      "dialogue": {
+        "topic": "Berlin Street Food: Currywurst",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is that currywurst?",
+            "target_text": "Hallo, ist das Currywurst?",
+            "japanese": "Hallo, ist das Currywurst?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is delicious!",
+            "target_text": "Ja, sie ist lecker!",
+            "japanese": "Ja, sie ist lecker!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it spicy?",
+            "target_text": "Ist sie scharf?",
+            "japanese": "Ist sie scharf?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "A little, but good!",
+            "target_text": "Ein bisschen, aber gut!",
+            "japanese": "Ein bisschen, aber gut!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
