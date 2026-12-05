@@ -11719,6 +11719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:55:08.280310",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there tea?",
+            "russian": "Здравствуйте, чай есть?",
+            "translit": "Zdravstvuyte, chay est'?",
+            "japanese": "Здравствуйте, чай есть?",
+            "romaji": "Zdravstvuyte, chay est'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh tea!",
+            "russian": "Да, чай свежий!",
+            "translit": "Da, chay svezhiy!",
+            "japanese": "Да, чай свежий!",
+            "romaji": "Da, chay svezhiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Tea with honey, please?",
+            "russian": "Можно чай с мёдом?",
+            "translit": "Mozhno chay s myodom?",
+            "japanese": "Можно чай с мёдом?",
+            "romaji": "Mozhno chay s myodom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, one minute!",
+            "russian": "Конечно, одну минуту!",
+            "translit": "Konechno, odnu minutu!",
+            "japanese": "Конечно, одну минуту!",
+            "romaji": "Konechno, odnu minutu!"
+          }
+        ]
+      }
     }
   ]
 }
