@@ -9407,6 +9407,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T14:14:57.967836",
+      "dialogue": {
+        "topic": "After-work coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is work over?",
+            "japanese": "しごと、おわりましたか？",
+            "romaji": "Shigoto, owarimashita ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is over.",
+            "japanese": "はい、おわりました。",
+            "romaji": "Hai, owarimashita."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee, please.",
+            "japanese": "コーヒーをください。",
+            "romaji": "Koohii o kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          }
+        ]
+      }
     }
   ]
 }
