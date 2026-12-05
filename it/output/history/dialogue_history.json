@@ -10511,6 +10511,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T04:46:41.526895",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, beautiful square, right?",
+            "target_text": "Ciao, bella piazza, vero?",
+            "japanese": "Ciao, bella piazza, vero?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is wonderful!",
+            "target_text": "Sì, è stupenda!",
+            "japanese": "Sì, è stupenda!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we take a walk?",
+            "target_text": "Facciamo due passi?",
+            "japanese": "Facciamo due passi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, let’s go together!",
+            "target_text": "Volentieri, andiamo insieme!",
+            "japanese": "Volentieri, andiamo insieme!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
