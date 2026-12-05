@@ -10691,6 +10691,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:24:05.073824",
+      "dialogue": {
+        "topic": "Romantic Flirting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, nice smile!",
+            "target_text": "Salut, joli sourire !",
+            "japanese": "Salut, joli sourire !",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, that is kind!",
+            "target_text": "Merci, c’est gentil !",
+            "japanese": "Merci, c’est gentil !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk together?",
+            "target_text": "On marche ensemble ?",
+            "japanese": "On marche ensemble ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
