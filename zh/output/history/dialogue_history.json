@@ -11919,6 +11919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:48:56.212417",
+      "dialogue": {
+        "topic": "Compliments & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "chinese": "你好吗？",
+            "pinyin": "Nǐ hǎo ma?",
+            "japanese": "你好吗？",
+            "romaji": "Nǐ hǎo ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very good!",
+            "chinese": "很好呀！",
+            "pinyin": "Hěn hǎo ya!",
+            "japanese": "很好呀！",
+            "romaji": "Hěn hǎo ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "You're so cool!",
+            "chinese": "你真酷！",
+            "pinyin": "Nǐ zhēn kù!",
+            "japanese": "你真酷！",
+            "romaji": "Nǐ zhēn kù!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you!",
+            "chinese": "谢谢你！",
+            "pinyin": "Xièxie nǐ!",
+            "japanese": "谢谢你！",
+            "romaji": "Xièxie nǐ!"
+          }
+        ]
+      }
     }
   ]
 }
