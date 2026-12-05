@@ -10583,6 +10583,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:45:05.495925",
+      "dialogue": {
+        "topic": "Sweet Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you are very kind.",
+            "target_text": "Ciao, sei molto gentile.",
+            "japanese": "Ciao, sei molto gentile.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, how sweet!",
+            "target_text": "Grazie, che dolce!",
+            "japanese": "Grazie, che dolce!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You have a nice smile.",
+            "target_text": "Hai un bel sorriso.",
+            "japanese": "Hai un bel sorriso.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you too!",
+            "target_text": "Grazie, anche tu!",
+            "japanese": "Grazie, anche tu!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
