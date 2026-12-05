@@ -10475,6 +10475,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T04:28:19.261746",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there coffee?",
+            "target_text": "Hola, ¿hay café?",
+            "japanese": "Hola, ¿hay café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very good!",
+            "target_text": "¡Sí, está muy rico!",
+            "japanese": "¡Sí, está muy rico!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a tapa?",
+            "target_text": "¿Y una tapa?",
+            "japanese": "¿Y una tapa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here you go!",
+            "target_text": "¡Claro, aquí tiene!",
+            "japanese": "¡Claro, aquí tiene!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
