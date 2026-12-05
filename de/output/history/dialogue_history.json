@@ -10619,6 +10619,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:38:54.267747",
+      "dialogue": {
+        "topic": "Free seat in the beer garden",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this seat free?",
+            "target_text": "Hallo, ist hier frei?",
+            "japanese": "Hallo, ist hier frei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please, sit down!",
+            "target_text": "Ja, bitte, setz dich!",
+            "japanese": "Ja, bitte, setz dich!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, that is nice.",
+            "target_text": "Danke, das ist nett.",
+            "japanese": "Danke, das ist nett.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Cheers, welcome to the beer garden!",
+            "target_text": "Prost, willkommen im Biergarten!",
+            "japanese": "Prost, willkommen im Biergarten!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
