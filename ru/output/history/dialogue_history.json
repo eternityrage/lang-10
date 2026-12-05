@@ -11599,6 +11599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T05:05:47.149339",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you look cute!",
+            "russian": "Привет, ты мило выглядишь!",
+            "translit": "Privet, ty milo vyglyadish!",
+            "japanese": "Привет, ты мило выглядишь!",
+            "romaji": "Privet, ty milo vyglyadish!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, how nice!",
+            "russian": "Спасибо, как приятно!",
+            "translit": "Spasibo, kak priyatno!",
+            "japanese": "Спасибо, как приятно!",
+            "romaji": "Spasibo, kak priyatno!"
+          },
+          {
+            "speaker": "A",
+            "english": "You have kind eyes.",
+            "russian": "У тебя добрые глаза.",
+            "translit": "U tebya dobrye glaza.",
+            "japanese": "У тебя добрые глаза.",
+            "romaji": "U tebya dobrye glaza."
+          },
+          {
+            "speaker": "B",
+            "english": "You too, friend!",
+            "russian": "Ты тоже, друг!",
+            "translit": "Ty tozhe, drug!",
+            "japanese": "Ты тоже, друг!",
+            "romaji": "Ty tozhe, drug!"
+          }
+        ]
+      }
     }
   ]
 }
