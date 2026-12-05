@@ -11759,6 +11759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T00:33:48.317145",
+      "dialogue": {
+        "topic": "Night Market Noodles",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Eat noodles?",
+            "chinese": "吃面吗？",
+            "pinyin": "Chī miàn ma?",
+            "japanese": "吃面吗？",
+            "romaji": "Chī miàn ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, tasty!",
+            "chinese": "吃，好吃！",
+            "pinyin": "Chī, hǎo chī!",
+            "japanese": "吃，好吃！",
+            "romaji": "Chī, hǎo chī!"
+          },
+          {
+            "speaker": "A",
+            "english": "I want one bowl.",
+            "chinese": "我要一碗。",
+            "pinyin": "Wǒ yào yì wǎn.",
+            "japanese": "我要一碗。",
+            "romaji": "Wǒ yào yì wǎn."
+          },
+          {
+            "speaker": "B",
+            "english": "Me too!",
+            "chinese": "我也要！",
+            "pinyin": "Wǒ yě yào!",
+            "japanese": "我也要！",
+            "romaji": "Wǒ yě yào!"
+          }
+        ]
+      }
     }
   ]
 }
