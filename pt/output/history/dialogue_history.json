@@ -10403,6 +10403,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T00:46:26.656679",
+      "dialogue": {
+        "topic": "Açaí Bowl & Smoothies",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want an açaí bowl?",
+            "target_text": "Oi, quer açaí na tigela?",
+            "japanese": "Oi, quer açaí na tigela?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love açaí!",
+            "target_text": "Sim, eu amo açaí!",
+            "japanese": "Sim, eu amo açaí!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With banana or granola?",
+            "target_text": "Com banana ou granola?",
+            "japanese": "Com banana ou granola?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With banana, it’s perfect!",
+            "target_text": "Com banana, fica perfeito!",
+            "japanese": "Com banana, fica perfeito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
