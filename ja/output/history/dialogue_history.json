@@ -9439,6 +9439,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:13:54.553043",
+      "dialogue": {
+        "topic": "Anime hero lines",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, let's go!",
+            "japanese": "マグさん、いきますよ！",
+            "romaji": "Magu-san, ikimasu yo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I am ready.",
+            "japanese": "はい！いいです！",
+            "romaji": "Hai! Ii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "I won't lose!",
+            "japanese": "まけません！",
+            "romaji": "Makemasen!"
+          },
+          {
+            "speaker": "B",
+            "english": "You are strong!",
+            "japanese": "あなたは つよいです！",
+            "romaji": "Anata wa tsuyoi desu!"
+          }
+        ]
+      }
     }
   ]
 }
