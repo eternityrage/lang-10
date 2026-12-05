@@ -9471,6 +9471,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:04:53.619733",
+      "dialogue": {
+        "topic": "cute sticker slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, want a sticker?",
+            "japanese": "マグ、シール いる？",
+            "romaji": "Magu, shiiru iru?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, I really want one!",
+            "japanese": "うん、めっちゃ ほしい！",
+            "romaji": "Un, meccha hoshii!"
+          },
+          {
+            "speaker": "A",
+            "english": "Here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow, super cute!",
+            "japanese": "わあ、ちょう かわいい！",
+            "romaji": "Waa, chou kawaii!"
+          }
+        ]
+      }
     }
   ]
 }
