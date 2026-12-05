@@ -10583,6 +10583,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:17:48.146600",
+      "dialogue": {
+        "topic": "Greeting and smile compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a pretty smile.",
+            "target_text": "Hola, qué sonrisa bonita.",
+            "japanese": "Hola, qué sonrisa bonita.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you are so kind.",
+            "target_text": "Gracias, qué amable eres.",
+            "japanese": "Gracias, qué amable eres.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’m happy to see you.",
+            "target_text": "Me alegra verte.",
+            "japanese": "Me alegra verte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Me too, see you later.",
+            "target_text": "Yo también, hasta luego.",
+            "japanese": "Yo también, hasta luego.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
