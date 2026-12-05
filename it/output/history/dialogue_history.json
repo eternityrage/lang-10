@@ -10619,6 +10619,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T23:36:33.327333",
+      "dialogue": {
+        "topic": "Rome & Florence Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, first Rome?",
+            "target_text": "Ciao, prima Roma?",
+            "japanese": "Ciao, prima Roma?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, then Florence!",
+            "target_text": "Sì, poi Firenze!",
+            "japanese": "Sì, poi Firenze!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk slowly?",
+            "target_text": "Camminiamo piano?",
+            "japanese": "Camminiamo piano?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, how beautiful!",
+            "target_text": "Certo, che bello!",
+            "japanese": "Certo, che bello!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
