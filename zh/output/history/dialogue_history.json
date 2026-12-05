@@ -11879,6 +11879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:57:33.342665",
+      "dialogue": {
+        "topic": "Hotpot Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you hungry?",
+            "chinese": "你饿吗？",
+            "pinyin": "Nǐ è ma?",
+            "japanese": "你饿吗？",
+            "romaji": "Nǐ è ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very hungry!",
+            "chinese": "我很饿！",
+            "pinyin": "Wǒ hěn è!",
+            "japanese": "我很饿！",
+            "romaji": "Wǒ hěn è!"
+          },
+          {
+            "speaker": "A",
+            "english": "Let's have hotpot.",
+            "chinese": "吃火锅吧。",
+            "pinyin": "Chī huǒguō ba.",
+            "japanese": "吃火锅吧。",
+            "romaji": "Chī huǒguō ba."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, let's go!",
+            "chinese": "好，走吧！",
+            "pinyin": "Hǎo, zǒu ba!",
+            "japanese": "好，走吧！",
+            "romaji": "Hǎo, zǒu ba!"
+          }
+        ]
+      }
     }
   ]
 }
