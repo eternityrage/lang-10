@@ -10655,6 +10655,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:32:24.000262",
+      "dialogue": {
+        "topic": "At a Parisian bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one baguette?",
+            "target_text": "Bonjour, une baguette ?",
+            "japanese": "Bonjour, une baguette ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it warm?",
+            "target_text": "Elle est chaude ?",
+            "japanese": "Elle est chaude ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very warm!",
+            "target_text": "Oui, très chaude !",
+            "japanese": "Oui, très chaude !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
