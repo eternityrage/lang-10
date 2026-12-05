@@ -10547,6 +10547,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:26:23.282532",
+      "dialogue": {
+        "topic": "Drinks at the party",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you want a drink?",
+            "target_text": "¿Quieres una bebida?",
+            "japanese": "¿Quieres una bebida?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "¡Sí, con mucho gusto!",
+            "japanese": "¡Sí, con mucho gusto!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Water or soda?",
+            "target_text": "¿Agua o refresco?",
+            "japanese": "¿Agua o refresco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Soda, please.",
+            "target_text": "Refresco, por favor.",
+            "japanese": "Refresco, por favor.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
