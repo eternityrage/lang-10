@@ -10583,6 +10583,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T04:34:22.765619",
+      "dialogue": {
+        "topic": "Buying a bag",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how much is this bag?",
+            "target_text": "Bonjour, combien coûte ce sac ?",
+            "japanese": "Bonjour, combien coûte ce sac ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It costs twenty euros!",
+            "target_text": "Il coûte vingt euros !",
+            "japanese": "Il coûte vingt euros !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I pay here?",
+            "target_text": "Je peux payer ici ?",
+            "japanese": "Je peux payer ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, at the register!",
+            "target_text": "Oui, à la caisse !",
+            "japanese": "Oui, à la caisse !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
