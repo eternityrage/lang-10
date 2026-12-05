@@ -10511,6 +10511,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T14:27:19.854373",
+      "dialogue": {
+        "topic": "Madrid & Barcelona plans",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we go to Retiro?",
+            "target_text": "¿Vamos al Retiro?",
+            "japanese": "¿Vamos al Retiro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very pretty!",
+            "target_text": "¡Sí, es muy bonito!",
+            "japanese": "¡Sí, es muy bonito!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And tomorrow, Barcelona?",
+            "target_text": "¿Y mañana, Barcelona?",
+            "japanese": "¿Y mañana, Barcelona?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, let’s go early!",
+            "target_text": "¡Perfecto, vamos temprano!",
+            "japanese": "¡Perfecto, vamos temprano!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
