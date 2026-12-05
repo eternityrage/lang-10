@@ -11719,6 +11719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T19:51:14.984602",
+      "dialogue": {
+        "topic": "Holding Hands",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I hold your hand?",
+            "korean": "손 잡아도 돼요?",
+            "romaja": "Son jabado dwaeyo?",
+            "japanese": "손 잡아도 돼요?",
+            "romaji": "Son jabado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like that!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "You look so pretty today.",
+            "korean": "오늘 너무 예뻐요.",
+            "romaja": "Oneul neomu yeppeoyo.",
+            "japanese": "오늘 너무 예뻐요.",
+            "romaji": "Oneul neomu yeppeoyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, my heart is pounding.",
+            "korean": "고마워요, 심장이 두근거려요.",
+            "romaja": "Gomawoyo, simjangi dugeungeoryeoyo.",
+            "japanese": "고마워요, 심장이 두근거려요.",
+            "romaji": "Gomawoyo, simjangi dugeungeoryeoyo."
+          }
+        ]
+      }
     }
   ]
 }
