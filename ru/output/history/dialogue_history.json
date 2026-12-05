@@ -11679,6 +11679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T20:03:44.760381",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there tea with honey?",
+            "russian": "Здравствуйте, чай с мёдом есть?",
+            "translit": "Zdravstvuyte, chay s myodom est'?",
+            "japanese": "Здравствуйте, чай с мёдом есть?",
+            "romaji": "Zdravstvuyte, chay s myodom est'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very tasty!",
+            "russian": "Да, он очень вкусный!",
+            "translit": "Da, on ochen' vkusnyy!",
+            "japanese": "Да, он очень вкусный!",
+            "romaji": "Da, on ochen' vkusnyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then one tea, please.",
+            "russian": "Тогда один чай, пожалуйста.",
+            "translit": "Togda odin chay, pozhaluysta.",
+            "japanese": "Тогда один чай, пожалуйста.",
+            "romaji": "Togda odin chay, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, one minute, please.",
+            "russian": "Хорошо, минуту, пожалуйста.",
+            "translit": "Khorosho, minutu, pozhaluysta.",
+            "japanese": "Хорошо, минуту, пожалуйста.",
+            "romaji": "Khorosho, minutu, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
