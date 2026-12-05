@@ -11599,6 +11599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T00:27:18.453233",
+      "dialogue": {
+        "topic": "Coffee Date Flutter",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you look pretty today.",
+            "korean": "안녕, 오늘도 예뻐요.",
+            "romaja": "Annyeong, oneuldo yeppeoyo.",
+            "japanese": "안녕, 오늘도 예뻐요.",
+            "romaji": "Annyeong, oneuldo yeppeoyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, I feel happy!",
+            "korean": "고마워요, 기분 좋아요!",
+            "romaja": "Gomawoyo, gibun joayo!",
+            "japanese": "고마워요, 기분 좋아요!",
+            "romaji": "Gomawoyo, gibun joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want to drink coffee with me?",
+            "korean": "나랑 커피 마실래요?",
+            "romaja": "Narang keopi masillaeyo?",
+            "japanese": "나랑 커피 마실래요?",
+            "romaji": "Narang keopi masillaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's go together!",
+            "korean": "좋아요, 같이 가요!",
+            "romaja": "Joayo, gachi gayo!",
+            "japanese": "좋아요, 같이 가요!",
+            "romaji": "Joayo, gachi gayo!"
+          }
+        ]
+      }
     }
   ]
 }
