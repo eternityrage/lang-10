@@ -11799,6 +11799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T04:59:42.474550",
+      "dialogue": {
+        "topic": "Night Market Dumplings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Eat dumplings?",
+            "chinese": "吃饺子吗？",
+            "pinyin": "Chī jiǎozi ma?",
+            "japanese": "吃饺子吗？",
+            "romaji": "Chī jiǎozi ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let’s eat!",
+            "chinese": "好呀，吃！",
+            "pinyin": "Hǎo ya, chī!",
+            "japanese": "好呀，吃！",
+            "romaji": "Hǎo ya, chī!"
+          },
+          {
+            "speaker": "A",
+            "english": "Two orders, please.",
+            "chinese": "来两份。",
+            "pinyin": "Lái liǎng fèn.",
+            "japanese": "来两份。",
+            "romaji": "Lái liǎng fèn."
+          },
+          {
+            "speaker": "B",
+            "english": "So tasty!",
+            "chinese": "真好吃！",
+            "pinyin": "Zhēn hǎochī!",
+            "japanese": "真好吃！",
+            "romaji": "Zhēn hǎochī!"
+          }
+        ]
+      }
     }
   ]
 }
