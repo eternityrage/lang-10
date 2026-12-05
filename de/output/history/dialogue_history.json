@@ -10547,6 +10547,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T04:40:29.790521",
+      "dialogue": {
+        "topic": "Daily Greetings: How are you?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how are you?",
+            "target_text": "Hallo, wie geht's dir?",
+            "japanese": "Hallo, wie geht's dir?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm great, thanks!",
+            "target_text": "Mir geht's super, danke!",
+            "japanese": "Mir geht's super, danke!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "That makes me very happy.",
+            "target_text": "Das freut mich sehr.",
+            "japanese": "Das freut mich sehr.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Have a nice day!",
+            "target_text": "Dir einen schönen Tag!",
+            "japanese": "Dir einen schönen Tag!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
