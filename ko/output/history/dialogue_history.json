@@ -11639,6 +11639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-05T04:53:27.518169",
+      "dialogue": {
+        "topic": "Coffee Date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want coffee today?",
+            "korean": "오늘 커피 마실래요?",
+            "romaja": "Oneul keopi masillaeyo?",
+            "japanese": "오늘 커피 마실래요?",
+            "romaji": "Oneul keopi masillaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, that sounds great!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Will you go with me?",
+            "korean": "저랑 같이 갈래요?",
+            "romaja": "Jeorang gachi gallaeyo?",
+            "japanese": "저랑 같이 갈래요?",
+            "romaji": "Jeorang gachi gallaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, my heart flutters.",
+            "korean": "네, 마음이 설레요.",
+            "romaja": "Ne, maeumi seolleoyo.",
+            "japanese": "네, 마음이 설레요.",
+            "romaji": "Ne, maeumi seolleoyo."
+          }
+        ]
+      }
     }
   ]
 }
