@@ -12039,6 +12039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T19:59:12.114101",
+      "dialogue": {
+        "topic": "Morning greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning!",
+            "chinese": "早上好！",
+            "pinyin": "Zǎoshang hǎo!",
+            "japanese": "早上好！",
+            "romaji": "Zǎoshang hǎo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Good morning! So happy!",
+            "chinese": "早上好！很开心！",
+            "pinyin": "Zǎoshang hǎo! Hěn kāixīn!",
+            "japanese": "早上好！很开心！",
+            "romaji": "Zǎoshang hǎo! Hěn kāixīn!"
+          },
+          {
+            "speaker": "A",
+            "english": "Going to school?",
+            "chinese": "去学校吗？",
+            "pinyin": "Qù xuéxiào ma?",
+            "japanese": "去学校吗？",
+            "romaji": "Qù xuéxiào ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go!",
+            "chinese": "对，走吧！",
+            "pinyin": "Duì, zǒu ba!",
+            "japanese": "对，走吧！",
+            "romaji": "Duì, zǒu ba!"
+          }
+        ]
+      }
     }
   ]
 }
