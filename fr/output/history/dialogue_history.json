@@ -10727,6 +10727,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T04:13:29.381364",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how much is it?",
+            "target_text": "Bonjour, c'est combien ?",
+            "japanese": "Bonjour, c'est combien ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only ten euros!",
+            "target_text": "Seulement dix euros !",
+            "japanese": "Seulement dix euros !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'll take the blue one.",
+            "target_text": "Je prends le bleu.",
+            "japanese": "Je prends le bleu.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, thank you very much!",
+            "target_text": "Parfait, merci beaucoup !",
+            "japanese": "Parfait, merci beaucoup !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
