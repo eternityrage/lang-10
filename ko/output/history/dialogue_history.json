@@ -11839,6 +11839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T14:57:30.449273",
+      "dialogue": {
+        "topic": "Charging a transit card at a convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I charge my card?",
+            "korean": "카드 충전 돼요?",
+            "romaja": "Kadeu chungjeon dwaeyo?",
+            "japanese": "카드 충전 돼요?",
+            "romaji": "Kadeu chungjeon dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, you can here!",
+            "korean": "네, 여기서 돼요!",
+            "romaja": "Ne, yeogiseo dwaeyo!",
+            "japanese": "네, 여기서 돼요!",
+            "romaji": "Ne, yeogiseo dwaeyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Please charge 1,000 won.",
+            "korean": "천 원만 충전해 주세요.",
+            "romaja": "Cheon wonman chungjeonhae juseyo.",
+            "japanese": "천 원만 충전해 주세요.",
+            "romaji": "Cheon wonman chungjeonhae juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, right away!",
+            "korean": "네, 바로 해드릴게요!",
+            "romaja": "Ne, baro haedeurilgeyo!",
+            "japanese": "네, 바로 해드릴게요!",
+            "romaji": "Ne, baro haedeurilgeyo!"
+          }
+        ]
+      }
     }
   ]
 }
