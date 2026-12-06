@@ -10799,6 +10799,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T23:40:05.758152",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Does the U2 go to Alex?",
+            "target_text": "Fährt die U2 zum Alex?",
+            "japanese": "Fährt die U2 zum Alex?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes!",
+            "target_text": "Ja, in zwei Minuten!",
+            "japanese": "Ja, in zwei Minuten!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Which platform, please?",
+            "target_text": "Welches Gleis, bitte?",
+            "japanese": "Welches Gleis, bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Platform two, right here.",
+            "target_text": "Gleis zwei, gleich hier.",
+            "japanese": "Gleis zwei, gleich hier.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
