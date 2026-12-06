@@ -11839,6 +11839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T20:05:15.454364",
+      "dialogue": {
+        "topic": "Street meeting with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you here?",
+            "russian": "Привет, ты здесь?",
+            "translit": "Privet, ty zdes'?",
+            "japanese": "Привет, ты здесь?",
+            "romaji": "Privet, ty zdes'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very happy!",
+            "russian": "Да, очень рад!",
+            "translit": "Da, ochen' rad!",
+            "japanese": "Да, очень рад!",
+            "romaji": "Da, ochen' rad!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go to the park?",
+            "russian": "Идём в парк?",
+            "translit": "Idyom v park?",
+            "japanese": "Идём в парк?",
+            "romaji": "Idyom v park?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go together!",
+            "russian": "Да, идём вместе!",
+            "translit": "Da, idyom vmeste!",
+            "japanese": "Да, идём вместе!",
+            "romaji": "Da, idyom vmeste!"
+          }
+        ]
+      }
     }
   ]
 }
