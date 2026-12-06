@@ -9567,6 +9567,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T19:14:54.114628",
+      "dialogue": {
+        "topic": "Waiting for the bus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the bus here yet?",
+            "japanese": "バスは まだですか？",
+            "romaji": "Basu wa mada desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, not yet.",
+            "japanese": "いいえ、まだです。",
+            "romaji": "Iie, mada desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is that our bus?",
+            "japanese": "あのバスですか？",
+            "romaji": "Ano basu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's get on!",
+            "japanese": "はい、のりましょう！",
+            "romaji": "Hai, norimashou!"
+          }
+        ]
+      }
     }
   ]
 }
