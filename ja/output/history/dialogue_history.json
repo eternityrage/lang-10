@@ -9535,6 +9535,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T14:20:03.862831",
+      "dialogue": {
+        "topic": "Work & Chill - Coffee Break",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is work done?",
+            "japanese": "しごと、おわりましたか？",
+            "romaji": "Shigoto, owarimashita ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, all done.",
+            "japanese": "はい、もう おわりました。",
+            "romaji": "Hai, mou owarimashita."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee now?",
+            "japanese": "いま、コーヒー のみますか？",
+            "romaji": "Ima, koohii nomimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s rest.",
+            "japanese": "はい、すこし やすみましょう。",
+            "romaji": "Hai, sukoshi yasumimashou."
+          }
+        ]
+      }
     }
   ]
 }
