@@ -10691,6 +10691,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T14:51:20.431424",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, a small gelato?",
+            "target_text": "Buongiorno, un gelato piccolo?",
+            "japanese": "Buongiorno, un gelato piccolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, what flavor?",
+            "target_text": "Certo, che gusto?",
+            "japanese": "Certo, che gusto?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Strawberry for me, please.",
+            "target_text": "Fragola per me, grazie.",
+            "japanese": "Fragola per me, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, good day!",
+            "target_text": "Ecco, buona giornata!",
+            "japanese": "Ecco, buona giornata!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
