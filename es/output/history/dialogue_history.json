@@ -10691,6 +10691,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T19:27:26.392314",
+      "dialogue": {
+        "topic": "Fiesta & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you want juice?",
+            "target_text": "Hola, ¿quieres jugo?",
+            "japanese": "Hola, ¿quieres jugo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I want juice!",
+            "target_text": "¡Sí, quiero jugo!",
+            "japanese": "¡Sí, quiero jugo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With ice or without?",
+            "target_text": "¿Con hielo o sin?",
+            "japanese": "¿Con hielo o sin?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With ice, perfect.",
+            "target_text": "Con hielo, perfecto.",
+            "japanese": "Con hielo, perfecto.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
