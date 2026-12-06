@@ -10763,6 +10763,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T19:40:03.284847",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, how are you?",
+            "target_text": "Guten Abend, wie geht's?",
+            "japanese": "Guten Abend, wie geht's?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Good, thanks, and you?",
+            "target_text": "Gut, danke, und dir?",
+            "japanese": "Gut, danke, und dir?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Where are you going today?",
+            "target_text": "Wohin gehst du heute?",
+            "japanese": "Wohin gehst du heute?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Then see you later!",
+            "target_text": "Dann bis später!",
+            "japanese": "Dann bis später!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
