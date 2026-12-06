@@ -9599,6 +9599,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T23:14:57.513039",
+      "dialogue": {
+        "topic": "anime hero moment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, shall we go?",
+            "japanese": "マグ、いきますか？",
+            "romaji": "Magu, ikimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Let's go!",
+            "japanese": "はい！いきましょう！",
+            "romaji": "Hai! Ikimashou!"
+          },
+          {
+            "speaker": "A",
+            "english": "I won't lose!",
+            "japanese": "まけません！",
+            "romaji": "Makemasen!"
+          },
+          {
+            "speaker": "B",
+            "english": "You are my hero!",
+            "japanese": "あなたは わたしの ヒーローです！",
+            "romaji": "Anata wa watashi no hīrō desu!"
+          }
+        ]
+      }
     }
   ]
 }
