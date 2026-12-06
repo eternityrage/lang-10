@@ -11919,6 +11919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T23:21:25.021830",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, shall we go to the beach?",
+            "target_text": "בוקר טוב, נלך לים?",
+            "transliteration": "Boker tov, nelekh la-yam?",
+            "japanese": "בוקר טוב, נלך לים?",
+            "romaji": "Boker tov, nelekh la-yam?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, perfect day!",
+            "target_text": "כן, יום מושלם!",
+            "transliteration": "Ken, yom mushlam!",
+            "japanese": "כן, יום מושלם!",
+            "romaji": "Ken, yom mushlam!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we bring water?",
+            "target_text": "נביא מים קרים?",
+            "transliteration": "Navi mayim karim?",
+            "japanese": "נביא מים קרים?",
+            "romaji": "Navi mayim karim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, and sunscreen too!",
+            "target_text": "בטח, וגם קרם הגנה!",
+            "transliteration": "Betakh, ve-gam krem hagana!",
+            "japanese": "בטח, וגם קרם הגנה!",
+            "romaji": "Betakh, ve-gam krem hagana!"
+          }
+        ]
+      }
     }
   ]
 }
