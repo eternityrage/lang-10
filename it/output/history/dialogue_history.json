@@ -10655,6 +10655,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T04:26:10.200326",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, a small cone?",
+            "target_text": "Buonasera, un cono piccolo?",
+            "japanese": "Buonasera, un cono piccolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure! Which flavor?",
+            "target_text": "Certo! Che gusto?",
+            "japanese": "Certo! Che gusto?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Chocolate, please.",
+            "target_text": "Cioccolato, per favore.",
+            "japanese": "Cioccolato, per favore.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, enjoy!",
+            "target_text": "Ecco, buon gelato!",
+            "japanese": "Ecco, buon gelato!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
