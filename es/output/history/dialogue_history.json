@@ -10655,6 +10655,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T14:32:50.495151",
+      "dialogue": {
+        "topic": "Metro to the museum",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what line is it?",
+            "target_text": "Hola, ¿qué línea es?",
+            "japanese": "Hola, ¿qué línea es?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It’s line two!",
+            "target_text": "¡Es la línea dos!",
+            "japanese": "¡Es la línea dos!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the museum far?",
+            "target_text": "¿Está lejos el museo?",
+            "japanese": "¿Está lejos el museo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, two stops.",
+            "target_text": "No, dos paradas.",
+            "japanese": "No, dos paradas.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
