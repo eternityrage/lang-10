@@ -9503,6 +9503,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T03:54:09.354653",
+      "dialogue": {
+        "topic": "Heating a bento at the convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "This bento, please.",
+            "japanese": "この おべんとう、ください。",
+            "romaji": "Kono obentou, kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Heat it?",
+            "japanese": "あたためますか？",
+            "romaji": "Atatamemasu ka?"
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, please.",
+            "japanese": "はい、おねがいします。",
+            "romaji": "Hai, onegai shimasu."
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          }
+        ]
+      }
     }
   ]
 }
