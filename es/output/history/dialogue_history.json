@@ -10619,6 +10619,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T04:07:10.196336",
+      "dialogue": {
+        "topic": "A nice smile",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! What a nice smile.",
+            "target_text": "¡Hola! Qué bonita sonrisa.",
+            "japanese": "¡Hola! Qué bonita sonrisa.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, I feel great.",
+            "target_text": "Gracias, me siento genial.",
+            "japanese": "Gracias, me siento genial.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it a special day?",
+            "target_text": "¿Es un día especial?",
+            "japanese": "¿Es un día especial?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's my birthday.",
+            "target_text": "Sí, es mi cumpleaños.",
+            "japanese": "Sí, es mi cumpleaños.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
