@@ -11879,6 +11879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T19:52:39.700496",
+      "dialogue": {
+        "topic": "Cute K-Drama Compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Why are you so cute?",
+            "korean": "왜 이렇게 귀여워요?",
+            "romaja": "Wae ireoke gwiyeowoyo?",
+            "japanese": "왜 이렇게 귀여워요?",
+            "romaji": "Wae ireoke gwiyeowoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Me? Thank you!",
+            "korean": "저요? 고마워요!",
+            "romaja": "Jeoyo? Gomawoyo!",
+            "japanese": "저요? 고마워요!",
+            "romaji": "Jeoyo? Gomawoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "My heart flutters today too.",
+            "korean": "오늘도 설레요.",
+            "romaja": "Oneuldo seolleyo.",
+            "japanese": "오늘도 설레요.",
+            "romaji": "Oneuldo seolleyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Mine too.",
+            "korean": "나도 설레요.",
+            "romaja": "Nado seolleyo.",
+            "japanese": "나도 설레요.",
+            "romaji": "Nado seolleyo."
+          }
+        ]
+      }
     }
   ]
 }
