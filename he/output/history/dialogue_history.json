@@ -11879,6 +11879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T19:21:14.901965",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what is there today?",
+            "target_text": "שלום, מה יש היום?",
+            "transliteration": "Shalom, ma yesh hayom?",
+            "japanese": "שלום, מה יש היום?",
+            "romaji": "Shalom, ma yesh hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "There is fresh hummus!",
+            "target_text": "יש חומוס טרי!",
+            "transliteration": "Yesh khumus tari!",
+            "japanese": "יש חומוס טרי!",
+            "romaji": "Yesh khumus tari!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have hummus with pita?",
+            "target_text": "אפשר חומוס עם פיתה?",
+            "transliteration": "Efshar khumus im pita?",
+            "japanese": "אפשר חומוס עם פיתה?",
+            "romaji": "Efshar khumus im pita?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, enjoy, it’s tasty!",
+            "target_text": "בטח, בתיאבון, זה טעים!",
+            "transliteration": "Betakh, beteavon, ze taim!",
+            "japanese": "בטח, בתיאבון, זה טעים!",
+            "romaji": "Betakh, beteavon, ze taim!"
+          }
+        ]
+      }
     }
   ]
 }
