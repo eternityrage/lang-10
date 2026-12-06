@@ -10547,6 +10547,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T00:01:20.422368",
+      "dialogue": {
+        "topic": "Pizza with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want pizza today?",
+            "target_text": "Oi, quer pizza hoje?",
+            "japanese": "Oi, quer pizza hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love pizza!",
+            "target_text": "Sim, eu amo pizza!",
+            "japanese": "Sim, eu amo pizza!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go at eight?",
+            "target_text": "Vamos às oito?",
+            "japanese": "Vamos às oito?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Deal, see you there!",
+            "target_text": "Fechado, até lá!",
+            "japanese": "Fechado, até lá!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
