@@ -11919,6 +11919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T23:52:31.726339",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "korean": "이거 얼마예요, 사장님?",
+            "romaja": "Igeo eolmayeyo, sajangnim?",
+            "japanese": "이거 얼마예요, 사장님?",
+            "romaji": "Igeo eolmayeyo, sajangnim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Just ten thousand won!",
+            "korean": "딱 만 원이에요!",
+            "romaja": "Ttak man wonieyo!",
+            "japanese": "딱 만 원이에요!",
+            "romaji": "Ttak man wonieyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I try it?",
+            "korean": "입어 봐도 돼요?",
+            "romaja": "Ibeo bwado dwaeyo?",
+            "japanese": "입어 봐도 돼요?",
+            "romaji": "Ibeo bwado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it looks great!",
+            "korean": "네, 잘 어울려요!",
+            "romaja": "Ne, jal eoullyeoyo!",
+            "japanese": "네, 잘 어울려요!",
+            "romaji": "Ne, jal eoullyeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
