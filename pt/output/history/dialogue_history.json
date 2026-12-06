@@ -10583,6 +10583,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T04:51:08.241892",
+      "dialogue": {
+        "topic": "Movie night with friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, movie today?",
+            "target_text": "Oi, filme hoje?",
+            "japanese": "Oi, filme hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds fun!",
+            "target_text": "Sim, parece divertido!",
+            "japanese": "Sim, parece divertido!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you bringing popcorn?",
+            "target_text": "Você traz pipoca?",
+            "japanese": "Você traz pipoca?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, see you soon!",
+            "target_text": "Claro, até já!",
+            "japanese": "Claro, até já!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
