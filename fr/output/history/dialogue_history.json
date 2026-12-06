@@ -10799,6 +10799,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-06T19:33:43.410291",
+      "dialogue": {
+        "topic": "Parisian Cafe & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one croissant, please?",
+            "target_text": "Bonjour, un croissant, s’il vous plaît ?",
+            "japanese": "Bonjour, un croissant, s’il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right away!",
+            "target_text": "Oui, tout de suite !",
+            "japanese": "Oui, tout de suite !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it fresh?",
+            "target_text": "Il est frais ?",
+            "japanese": "Il est frais ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very fresh, enjoy!",
+            "target_text": "Très frais, régalez-vous !",
+            "japanese": "Très frais, régalez-vous !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
