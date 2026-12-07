@@ -10691,6 +10691,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T00:11:46.834448",
+      "dialogue": {
+        "topic": "Street greeting: coffee on the corner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, shall we grab coffee?",
+            "target_text": "Fala, bora tomar café?",
+            "japanese": "Fala, bora tomar café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go, I'm in!",
+            "target_text": "Bora, tô dentro, sim!",
+            "japanese": "Bora, tô dentro, sim!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "At the corner now?",
+            "target_text": "Na esquina agora?",
+            "japanese": "Na esquina agora?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Deal, let's go!",
+            "target_text": "Fechou, vamos lá!",
+            "japanese": "Fechou, vamos lá!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
