@@ -10763,6 +10763,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T04:25:55.204152",
+      "dialogue": {
+        "topic": "Sagrada Familia in Barcelona",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we visit Sagrada Familia?",
+            "target_text": "¿Visitamos la Sagrada Familia?",
+            "japanese": "¿Visitamos la Sagrada Familia?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is beautiful!",
+            "target_text": "¡Sí, es muy bonita!",
+            "japanese": "¡Sí, es muy bonita!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then to the park?",
+            "target_text": "¿Luego al parque?",
+            "japanese": "¿Luego al parque?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, Barcelona is great!",
+            "target_text": "¡Claro, Barcelona es genial!",
+            "japanese": "¡Claro, Barcelona es genial!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
