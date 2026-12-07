@@ -11879,6 +11879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T00:05:25.264129",
+      "dialogue": {
+        "topic": "Meeting a Friend on the Street",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, glad to see you!",
+            "russian": "Привет, рад тебя видеть!",
+            "translit": "Privet, rad tebya videt'!",
+            "japanese": "Привет, рад тебя видеть!",
+            "romaji": "Privet, rad tebya videt'!"
+          },
+          {
+            "speaker": "B",
+            "english": "I’m very glad too!",
+            "russian": "Я тоже очень рад!",
+            "translit": "Ya tozhe ochen' rad!",
+            "japanese": "Я тоже очень рад!",
+            "romaji": "Ya tozhe ochen' rad!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you free today?",
+            "russian": "Ты сегодня свободен?",
+            "translit": "Ty segodnya svoboden?",
+            "japanese": "Ты сегодня свободен?",
+            "romaji": "Ty segodnya svoboden?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go together!",
+            "russian": "Да, пошли вместе!",
+            "translit": "Da, poshli vmeste!",
+            "japanese": "Да, пошли вместе!",
+            "romaji": "Da, poshli vmeste!"
+          }
+        ]
+      }
     }
   ]
 }
