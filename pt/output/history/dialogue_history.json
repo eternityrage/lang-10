@@ -10727,6 +10727,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T05:10:52.843841",
+      "dialogue": {
+        "topic": "Street Slang & Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all smooth?",
+            "target_text": "E aí, tudo suave?",
+            "japanese": "E aí, tudo suave?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Smooth, I’m good!",
+            "target_text": "Suave, tô de boa!",
+            "japanese": "Suave, tô de boa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Let’s go hang out?",
+            "target_text": "Bora dar um rolê?",
+            "japanese": "Bora dar um rolê?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go now!",
+            "target_text": "Bora, partiu agora!",
+            "japanese": "Bora, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
