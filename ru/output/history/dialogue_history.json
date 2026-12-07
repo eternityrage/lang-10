@@ -11959,6 +11959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T18:50:53.627670",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! What a cute scarf!",
+            "russian": "Привет! Какой милый шарф!",
+            "translit": "Privet! Kakoy milyy sharf!",
+            "japanese": "Привет! Какой милый шарф!",
+            "romaji": "Privet! Kakoy milyy sharf!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I am so happy!",
+            "russian": "Спасибо! Я так рада!",
+            "translit": "Spasibo! Ya tak rada!",
+            "japanese": "Спасибо! Я так рада!",
+            "romaji": "Spasibo! Ya tak rada!"
+          },
+          {
+            "speaker": "A",
+            "english": "It suits you very well.",
+            "russian": "Он тебе очень идёт.",
+            "translit": "On tebe ochen idyot.",
+            "japanese": "Он тебе очень идёт.",
+            "romaji": "On tebe ochen idyot."
+          },
+          {
+            "speaker": "B",
+            "english": "You have a kind heart.",
+            "russian": "У тебя доброе сердце.",
+            "translit": "U tebya dobroye serdtse.",
+            "japanese": "У тебя доброе сердце.",
+            "romaji": "U tebya dobroye serdtse."
+          }
+        ]
+      }
     }
   ]
 }
