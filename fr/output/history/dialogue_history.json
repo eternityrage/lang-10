@@ -10871,6 +10871,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T04:32:18.599545",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "target_text": "Salut, ça va ?",
+            "japanese": "Salut, ça va ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, great, thanks!",
+            "target_text": "Oui, super, merci !",
+            "japanese": "Oui, super, merci !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It's nice out, right?",
+            "target_text": "Il fait beau, non ?",
+            "japanese": "Il fait beau, non ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you soon!",
+            "target_text": "Oui, à bientôt !",
+            "japanese": "Oui, à bientôt !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
