@@ -10835,6 +10835,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T18:25:29.131594",
+      "dialogue": {
+        "topic": "Italian slang: dai",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what does “dai” mean?",
+            "target_text": "Ciao, che significa “dai”?",
+            "japanese": "Ciao, che significa “dai”?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: come on!",
+            "target_text": "Significa: forza!",
+            "japanese": "Significa: forza!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you use it often?",
+            "target_text": "Lo usi spesso?",
+            "japanese": "Lo usi spesso?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, come on, let’s go!",
+            "target_text": "Sì, dai, andiamo!",
+            "japanese": "Sì, dai, andiamo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
