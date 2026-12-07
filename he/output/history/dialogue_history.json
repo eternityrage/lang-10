@@ -11959,6 +11959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T04:19:41.970297",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the sea nice?",
+            "target_text": "היי, הים יפה?",
+            "transliteration": "Hey, ha-yam yafe?",
+            "japanese": "היי, הים יפה?",
+            "romaji": "Hey, ha-yam yafe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very nice!",
+            "target_text": "כן, מאוד יפה!",
+            "transliteration": "Ken, me'od yafe!",
+            "japanese": "כן, מאוד יפה!",
+            "romaji": "Ken, me'od yafe!"
+          },
+          {
+            "speaker": "A",
+            "english": "Sit a bit in the sun?",
+            "target_text": "נשב קצת בשמש?",
+            "transliteration": "Neshev ktzat ba-shemesh?",
+            "japanese": "נשב קצת בשמש?",
+            "romaji": "Neshev ktzat ba-shemesh?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's perfect!",
+            "target_text": "כן, זה מושלם!",
+            "transliteration": "Ken, ze mushlam!",
+            "japanese": "כן, זה מושלם!",
+            "romaji": "Ken, ze mushlam!"
+          }
+        ]
+      }
     }
   ]
 }
