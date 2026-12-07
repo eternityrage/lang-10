@@ -12119,6 +12119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T04:57:58.088965",
+      "dialogue": {
+        "topic": "Hotpot Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What's in the pot?",
+            "chinese": "锅里有什么？",
+            "pinyin": "Guō lǐ yǒu shénme?",
+            "japanese": "锅里有什么？",
+            "romaji": "Guō lǐ yǒu shénme?"
+          },
+          {
+            "speaker": "B",
+            "english": "Meat and veggies!",
+            "chinese": "有肉和菜！",
+            "pinyin": "Yǒu ròu hé cài!",
+            "japanese": "有肉和菜！",
+            "romaji": "Yǒu ròu hé cài!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is the soup spicy?",
+            "chinese": "汤辣吗？",
+            "pinyin": "Tāng là ma?",
+            "japanese": "汤辣吗？",
+            "romaji": "Tāng là ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not spicy—let's eat!",
+            "chinese": "不辣，吃吧！",
+            "pinyin": "Bú là, chī ba!",
+            "japanese": "不辣，吃吧！",
+            "romaji": "Bú là, chī ba!"
+          }
+        ]
+      }
     }
   ]
 }
