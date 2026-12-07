@@ -11999,6 +11999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T17:10:38.407241",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what's new?",
+            "target_text": "היי, מה חדש?",
+            "transliteration": "Hai, ma chadash?",
+            "japanese": "היי, מה חדש?",
+            "romaji": "Hai, ma chadash?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, I'm happy!",
+            "target_text": "סבבה, אני שמח!",
+            "transliteration": "Sababa, ani sameach!",
+            "japanese": "סבבה, אני שמח!",
+            "romaji": "Sababa, ani sameach!"
+          },
+          {
+            "speaker": "A",
+            "english": "So, meet today?",
+            "target_text": "אז ניפגש היום?",
+            "transliteration": "Az nifgash hayom?",
+            "japanese": "אז ניפגש היום?",
+            "romaji": "Az nifgash hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go, bye!",
+            "target_text": "כן, יאללה, ביי!",
+            "transliteration": "Ken, yalla, bye!",
+            "japanese": "כן, יאללה, ביי!",
+            "romaji": "Ken, yalla, bye!"
+          }
+        ]
+      }
     }
   ]
 }
