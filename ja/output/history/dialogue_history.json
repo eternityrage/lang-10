@@ -9631,6 +9631,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T04:13:28.203147",
+      "dialogue": {
+        "topic": "Shopping for a cute shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this shirt cute?",
+            "japanese": "マグさん、このシャツ、かわいいですか？",
+            "romaji": "Magu-san, kono shatsu, kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! It is very cute.",
+            "japanese": "はい！とても かわいいです。",
+            "romaji": "Hai! Totemo kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "I want pink.",
+            "japanese": "ピンクが ほしいです。",
+            "romaji": "Pinku ga hoshii desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, douzo."
+          }
+        ]
+      }
     }
   ]
 }
