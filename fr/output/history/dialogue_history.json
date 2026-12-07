@@ -10907,6 +10907,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T17:28:59.740618",
+      "dialogue": {
+        "topic": "Daily Life - Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you hungry?",
+            "target_text": "Salut, tu as faim ?",
+            "japanese": "Salut, tu as faim ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hungry!",
+            "target_text": "Oui, très faim !",
+            "japanese": "Oui, très faim !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we eat now?",
+            "target_text": "On mange maintenant ?",
+            "japanese": "On mange maintenant ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, to the table!",
+            "target_text": "Oui, à table !",
+            "japanese": "Oui, à table !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
