@@ -9663,6 +9663,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T16:54:07.858348",
+      "dialogue": {
+        "topic": "Anime-style encouragement",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, I won't lose!",
+            "japanese": "マグ、まけません！",
+            "romaji": "Magu, makemasen!"
+          },
+          {
+            "speaker": "B",
+            "english": "Cupcake, do your best!",
+            "japanese": "カップケーキ、がんばって！",
+            "romaji": "Kappukeeki, ganbatte!"
+          },
+          {
+            "speaker": "A",
+            "english": "I can do it!",
+            "japanese": "できます！",
+            "romaji": "Dekimasu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, you are strong!",
+            "japanese": "はい、つよいです！",
+            "romaji": "Hai, tsuyoi desu!"
+          }
+        ]
+      }
     }
   ]
 }
