@@ -11999,6 +11999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T18:31:46.362653",
+      "dialogue": {
+        "topic": "Lunch and coffee: polite vs casual",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you eat lunch?",
+            "korean": "점심 먹었어요?",
+            "romaja": "Jeomsim meogeosseoyo?",
+            "japanese": "점심 먹었어요?",
+            "romaji": "Jeomsim meogeosseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I ate!",
+            "korean": "응, 먹었어!",
+            "romaja": "Eung, meogeosseo!",
+            "japanese": "응, 먹었어!",
+            "romaji": "Eung, meogeosseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want coffee?",
+            "korean": "커피 마실래요?",
+            "romaja": "Keopi masillaeyo?",
+            "japanese": "커피 마실래요?",
+            "romaji": "Keopi masillaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s go!",
+            "korean": "좋아, 가자!",
+            "romaja": "Joa, gaja!",
+            "japanese": "좋아, 가자!",
+            "romaji": "Joa, gaja!"
+          }
+        ]
+      }
     }
   ]
 }
