@@ -11959,6 +11959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T04:51:28.457446",
+      "dialogue": {
+        "topic": "A Sweet Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to walk with me?",
+            "korean": "저랑 같이 걸을래요?",
+            "romaja": "Jeorang gachi georeullaeyo?",
+            "japanese": "저랑 같이 걸을래요?",
+            "romaji": "Jeorang gachi georeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like it!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I hold your hand?",
+            "korean": "손 잡아도 돼요?",
+            "romaja": "Son jabado dwaeyo?",
+            "japanese": "손 잡아도 돼요?",
+            "romaji": "Son jabado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, my heart flutters.",
+            "korean": "네, 너무 설레요.",
+            "romaja": "Ne, neomu seolleoyo.",
+            "japanese": "네, 너무 설레요.",
+            "romaji": "Ne, neomu seolleoyo."
+          }
+        ]
+      }
     }
   ]
 }
