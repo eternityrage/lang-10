@@ -11919,6 +11919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T05:04:28.841988",
+      "dialogue": {
+        "topic": "Moscow Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this taxi free?",
+            "russian": "Здравствуйте, такси свободно?",
+            "translit": "Zdravstvuyte, taksi svobodno?",
+            "japanese": "Здравствуйте, такси свободно?",
+            "romaji": "Zdravstvuyte, taksi svobodno?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please get in!",
+            "russian": "Да, садитесь, пожалуйста!",
+            "translit": "Da, sadites', pozhaluysta!",
+            "japanese": "Да, садитесь, пожалуйста!",
+            "romaji": "Da, sadites', pozhaluysta!"
+          },
+          {
+            "speaker": "A",
+            "english": "To Kievskaya metro, please.",
+            "russian": "До метро Киевская, пожалуйста.",
+            "translit": "Do metro Kiyevskaya, pozhaluysta.",
+            "japanese": "До метро Киевская, пожалуйста.",
+            "romaji": "Do metro Kiyevskaya, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's go now!",
+            "russian": "Хорошо, сейчас поедем!",
+            "translit": "Khorosho, seychas poyedem!",
+            "japanese": "Хорошо, сейчас поедем!",
+            "romaji": "Khorosho, seychas poyedem!"
+          }
+        ]
+      }
     }
   ]
 }
