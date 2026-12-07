@@ -10871,6 +10871,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T18:14:37.467262",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, to the zoo?",
+            "target_text": "Entschuldigung, zum Zoo?",
+            "japanese": "Entschuldigung, zum Zoo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure! The U2 goes there.",
+            "target_text": "Ja, klar! Die U2 fährt dorthin.",
+            "japanese": "Ja, klar! Die U2 fährt dorthin.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How many stops?",
+            "target_text": "Wie viele Stationen?",
+            "japanese": "Wie viele Stationen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only three. Then get off.",
+            "target_text": "Nur drei. Dann steig aus.",
+            "japanese": "Nur drei. Dann steig aus.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
