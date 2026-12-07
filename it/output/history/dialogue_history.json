@@ -10799,6 +10799,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-07T04:45:06.765046",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, a table?",
+            "target_text": "Buonasera, c'è un tavolo?",
+            "japanese": "Buonasera, c'è un tavolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, please!",
+            "target_text": "Sì, certo, prego!",
+            "japanese": "Sì, certo, prego!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have margherita pizza?",
+            "target_text": "Avete pizza margherita?",
+            "japanese": "Avete pizza margherita?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, coming right up!",
+            "target_text": "Sì, arriva subito!",
+            "japanese": "Sì, arriva subito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
