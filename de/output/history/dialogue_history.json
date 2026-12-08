@@ -11015,6 +11015,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T18:12:03.693592",
+      "dialogue": {
+        "topic": "Free seat at the beer garden",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this free?",
+            "target_text": "Hallo, ist hier frei?",
+            "japanese": "Hallo, ist hier frei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please sit down!",
+            "target_text": "Ja, bitte, setz dich!",
+            "japanese": "Ja, bitte, setz dich!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, I’ll take water.",
+            "target_text": "Danke, ich nehme Wasser.",
+            "japanese": "Danke, ich nehme Wasser.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, I’ll get it.",
+            "target_text": "Super, ich hole es.",
+            "japanese": "Super, ich hole es.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
