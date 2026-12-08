@@ -10871,6 +10871,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T05:50:51.843226",
+      "dialogue": {
+        "topic": "Travel & Metro",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the metro?",
+            "target_text": "Hola, ¿dónde está el metro?",
+            "japanese": "Hola, ¿dónde está el metro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It is very close!",
+            "target_text": "¡Está muy cerca!",
+            "japanese": "¡Está muy cerca!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "To the right?",
+            "target_text": "¿A la derecha?",
+            "japanese": "¿A la derecha?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, go straight.",
+            "target_text": "Sí, sigue recto.",
+            "japanese": "Sí, sigue recto.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
