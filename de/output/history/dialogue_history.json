@@ -10907,6 +10907,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T00:56:12.394202",
+      "dialogue": {
+        "topic": "Street music at the square",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is someone playing here?",
+            "target_text": "Hallo, spielt hier jemand?",
+            "japanese": "Hallo, spielt hier jemand?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there at the square!",
+            "target_text": "Ja, dort am Platz!",
+            "japanese": "Ja, dort am Platz!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go there?",
+            "target_text": "Gehen wir hin?",
+            "japanese": "Gehen wir hin?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, that sounds good!",
+            "target_text": "Klar, das klingt gut!",
+            "japanese": "Klar, das klingt gut!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
