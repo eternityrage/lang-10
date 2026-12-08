@@ -9695,6 +9695,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T00:29:05.196744",
+      "dialogue": {
+        "topic": "Sleepy Mug",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, sleepy?",
+            "japanese": "マグ、ねむい？",
+            "romaji": "Magu, nemui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, a little sleepy.",
+            "japanese": "うん、ちょっと ねむい。",
+            "romaji": "Un, chotto nemui."
+          },
+          {
+            "speaker": "A",
+            "english": "Drink coffee?",
+            "japanese": "コーヒー、のむ？",
+            "romaji": "Koohii, nomu?"
+          },
+          {
+            "speaker": "B",
+            "english": "Seriously? I will!",
+            "japanese": "まじで？のむ！",
+            "romaji": "Maji de? Nomu!"
+          }
+        ]
+      }
     }
   ]
 }
