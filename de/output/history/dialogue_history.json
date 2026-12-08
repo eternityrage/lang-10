@@ -10943,6 +10943,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T06:04:04.509276",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, which line to the zoo?",
+            "target_text": "Hallo, welche Linie zum Zoo?",
+            "japanese": "Hallo, welche Linie zum Zoo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, take the U2!",
+            "target_text": "Klar, nimm die U2!",
+            "japanese": "Klar, nimm die U2!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Where is the platform?",
+            "target_text": "Wo ist der Bahnsteig?",
+            "japanese": "Wo ist der Bahnsteig?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right there, have a good trip!",
+            "target_text": "Gleich rechts, gute Fahrt!",
+            "japanese": "Gleich rechts, gute Fahrt!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
