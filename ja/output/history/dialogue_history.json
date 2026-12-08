@@ -9759,6 +9759,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T08:10:00.232147",
+      "dialogue": {
+        "topic": "Anime Quote: Let's Try Together",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you okay?",
+            "japanese": "マグさん、だいじょうぶですか？",
+            "romaji": "Magu-san, daijoubu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I will try!",
+            "japanese": "はい！がんばります！",
+            "romaji": "Hai! Ganbarimasu!"
+          },
+          {
+            "speaker": "A",
+            "english": "You are strong!",
+            "japanese": "あなたは つよいです！",
+            "romaji": "Anata wa tsuyoi desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Together, let's go!",
+            "japanese": "いっしょに いきましょう！",
+            "romaji": "Issho ni ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
