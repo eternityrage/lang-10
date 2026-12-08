@@ -11051,6 +11051,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T18:04:06.369735",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have bags?",
+            "target_text": "Bonjour, vous avez des sacs ?",
+            "japanese": "Bonjour, vous avez des sacs ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very pretty bags!",
+            "target_text": "Oui, de très jolis sacs !",
+            "japanese": "Oui, de très jolis sacs !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’ll take the blue one.",
+            "target_text": "Je prends le bleu.",
+            "japanese": "Je prends le bleu.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, it’s ten euros.",
+            "target_text": "Parfait, c’est dix euros.",
+            "japanese": "Parfait, c’est dix euros.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
