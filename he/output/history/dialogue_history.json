@@ -12159,6 +12159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T17:13:09.029133",
+      "dialogue": {
+        "topic": "Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are there fresh tomatoes?",
+            "target_text": "שלום, יש עגבניות טריות?",
+            "transliteration": "Shalom, yesh agvaniyot triyot?",
+            "japanese": "שלום, יש עגבניות טריות?",
+            "romaji": "Shalom, yesh agvaniyot triyot?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh today.",
+            "target_text": "כן, מאוד טריות היום.",
+            "transliteration": "Ken, me'od triyot hayom.",
+            "japanese": "כן, מאוד טריות היום.",
+            "romaji": "Ken, me'od triyot hayom."
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have one kilo?",
+            "target_text": "אפשר קילו אחד?",
+            "transliteration": "Efshar kilo echad?",
+            "japanese": "אפשר קילו אחד?",
+            "romaji": "Efshar kilo echad?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, one kilo, please!",
+            "target_text": "בטח, קילו אחד, בבקשה!",
+            "transliteration": "Betach, kilo echad, bevakasha!",
+            "japanese": "בטח, קילו אחד, בבקשה!",
+            "romaji": "Betach, kilo echad, bevakasha!"
+          }
+        ]
+      }
     }
   ]
 }
