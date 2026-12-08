@@ -9791,6 +9791,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T16:36:31.735743",
+      "dialogue": {
+        "topic": "Break time coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is it break time?",
+            "japanese": "マグさん、やすみじかんですか？",
+            "romaji": "Magu-san, yasumi jikan desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes. Let's relax.",
+            "japanese": "はい。のんびりしましょう。",
+            "romaji": "Hai. Nonbiri shimashou."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee, please.",
+            "japanese": "コーヒーを ください。",
+            "romaji": "Koohii o kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, douzo."
+          }
+        ]
+      }
     }
   ]
 }
