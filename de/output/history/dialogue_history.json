@@ -11051,6 +11051,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T22:47:42.065065",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, which subway to the center?",
+            "target_text": "Entschuldigung, welche U-Bahn zum Zentrum?",
+            "japanese": "Entschuldigung, welche U-Bahn zum Zentrum?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, take the U2.",
+            "target_text": "Klar, nimm die U2.",
+            "japanese": "Klar, nimm die U2.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far?",
+            "target_text": "Ist es weit?",
+            "japanese": "Ist es weit?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, only two stops.",
+            "target_text": "Nein, nur zwei Stationen.",
+            "japanese": "Nein, nur zwei Stationen.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
