@@ -10907,6 +10907,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T06:10:46.583638",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, a small gelato?",
+            "target_text": "Buongiorno, un gelato piccolo?",
+            "japanese": "Buongiorno, un gelato piccolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, cone or cup?",
+            "target_text": "Certo, cono o coppetta?",
+            "japanese": "Certo, cono o coppetta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Cone, lemon.",
+            "target_text": "Cono, al limone.",
+            "japanese": "Cono, al limone.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, here is the gelato!",
+            "target_text": "Perfetto, ecco il gelato!",
+            "japanese": "Perfetto, ecco il gelato!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
