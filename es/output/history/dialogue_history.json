@@ -10835,6 +10835,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T00:42:46.300472",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a nice shirt!",
+            "target_text": "¡Hola, qué bonita camisa!",
+            "japanese": "¡Hola, qué bonita camisa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you! It is my favorite.",
+            "target_text": "¡Gracias! Es mi favorita.",
+            "japanese": "¡Gracias! Es mi favorita.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It looks very good on you.",
+            "target_text": "Te queda muy bien.",
+            "japanese": "Te queda muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "How kind! Thank you.",
+            "target_text": "¡Qué amable! Gracias.",
+            "japanese": "¡Qué amable! Gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
