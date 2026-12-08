@@ -12039,6 +12039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T06:29:34.856344",
+      "dialogue": {
+        "topic": "Convenience Store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello! Do you have milk?",
+            "russian": "Здравствуйте! У вас есть молоко?",
+            "translit": "Zdravstvuyte! U vas yest' moloko?",
+            "japanese": "Здравствуйте! У вас есть молоко?",
+            "romaji": "Zdravstvuyte! U vas yest' moloko?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh milk is here.",
+            "russian": "Да, свежее молоко здесь.",
+            "translit": "Da, svezheye moloko zdes'.",
+            "japanese": "Да, свежее молоко здесь.",
+            "romaji": "Da, svezheye moloko zdes'."
+          },
+          {
+            "speaker": "A",
+            "english": "Great. One carton, please.",
+            "russian": "Отлично. Один пакет, пожалуйста.",
+            "translit": "Otlichno. Odin paket, pozhaluysta.",
+            "japanese": "Отлично. Один пакет, пожалуйста.",
+            "romaji": "Otlichno. Odin paket, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Of course. Here you go!",
+            "russian": "Конечно. Вот, пожалуйста!",
+            "translit": "Konechno. Vot, pozhaluysta!",
+            "japanese": "Конечно. Вот, пожалуйста!",
+            "romaji": "Konechno. Vot, pozhaluysta!"
+          }
+        ]
+      }
     }
   ]
 }
