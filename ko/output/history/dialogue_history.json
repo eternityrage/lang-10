@@ -12159,6 +12159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T18:35:57.781591",
+      "dialogue": {
+        "topic": "Holding Hands",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I hold your hand?",
+            "korean": "손 잡아도 돼요?",
+            "romaja": "Son jabado dwaeyo?",
+            "japanese": "손 잡아도 돼요?",
+            "romaji": "Son jabado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like it!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is my hand warm?",
+            "korean": "제 손 따뜻해요?",
+            "romaja": "Je son ttatteutaeyo?",
+            "japanese": "제 손 따뜻해요?",
+            "romaji": "Je son ttatteutaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, your heart is warm too!",
+            "korean": "네, 마음도 따뜻해요!",
+            "romaja": "Ne, maeumdo ttatteutaeyo!",
+            "japanese": "네, 마음도 따뜻해요!",
+            "romaji": "Ne, maeumdo ttatteutaeyo!"
+          }
+        ]
+      }
     }
   ]
 }
