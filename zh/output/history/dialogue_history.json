@@ -12199,6 +12199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T01:14:55.004172",
+      "dialogue": {
+        "topic": "Cool compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, so cool!",
+            "chinese": "嘿，真酷！",
+            "pinyin": "Hēi, zhēn kù!",
+            "japanese": "嘿，真酷！",
+            "romaji": "Hēi, zhēn kù!"
+          },
+          {
+            "speaker": "B",
+            "english": "Haha, thanks!",
+            "chinese": "哈哈，谢谢！",
+            "pinyin": "Hāhā, xièxie!",
+            "japanese": "哈哈，谢谢！",
+            "romaji": "Hāhā, xièxie!"
+          },
+          {
+            "speaker": "A",
+            "english": "So stylish!",
+            "chinese": "太帅了！",
+            "pinyin": "Tài shuài le!",
+            "japanese": "太帅了！",
+            "romaji": "Tài shuài le!"
+          },
+          {
+            "speaker": "B",
+            "english": "You’re cool too!",
+            "chinese": "你也酷！",
+            "pinyin": "Nǐ yě kù!",
+            "japanese": "你也酷！",
+            "romaji": "Nǐ yě kù!"
+          }
+        ]
+      }
     }
   ]
 }
