@@ -9727,6 +9727,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T05:37:55.421687",
+      "dialogue": {
+        "topic": "Warming food at the convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this cold?",
+            "japanese": "マグさん、これ つめたいですか？",
+            "romaji": "Magu-san, kore tsumetai desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is cold.",
+            "japanese": "はい、つめたいです。",
+            "romaji": "Hai, tsumetai desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Please warm it.",
+            "japanese": "あたためて ください。",
+            "romaji": "Atatamete kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, please wait.",
+            "japanese": "はい、すこし まってください。",
+            "romaji": "Hai, sukoshi matte kudasai."
+          }
+        ]
+      }
     }
   ]
 }
