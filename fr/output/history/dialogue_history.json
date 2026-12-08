@@ -10943,6 +10943,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T00:49:45.408215",
+      "dialogue": {
+        "topic": "Finding the metro",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the metro far?",
+            "target_text": "Bonjour, le métro est loin ?",
+            "japanese": "Bonjour, le métro est loin ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, it is very close!",
+            "target_text": "Non, c’est tout près !",
+            "japanese": "Non, c’est tout près !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I walk?",
+            "target_text": "Je peux marcher ?",
+            "japanese": "Je peux marcher ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, two minutes!",
+            "target_text": "Oui, deux minutes !",
+            "japanese": "Oui, deux minutes !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
