@@ -10979,6 +10979,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T18:18:20.070791",
+      "dialogue": {
+        "topic": "Trattoria table",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, a table for two?",
+            "target_text": "Ciao, un tavolo per due?",
+            "japanese": "Ciao, un tavolo per due?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, come with me!",
+            "target_text": "Certo, venite con me!",
+            "japanese": "Certo, venite con me!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can we eat outside?",
+            "target_text": "Possiamo mangiare fuori?",
+            "japanese": "Possiamo mangiare fuori?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the table is ready!",
+            "target_text": "Sì, il tavolo è pronto!",
+            "japanese": "Sì, il tavolo è pronto!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
