@@ -12119,6 +12119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T08:48:29.122784",
+      "dialogue": {
+        "topic": "Today is day one",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you like me?",
+            "korean": "나 좋아해요?",
+            "romaja": "Na joahaeyo?",
+            "japanese": "나 좋아해요?",
+            "romaji": "Na joahaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I like you a lot!",
+            "korean": "네, 많이 좋아해요!",
+            "romaja": "Ne, mani joahaeyo!",
+            "japanese": "네, 많이 좋아해요!",
+            "romaji": "Ne, mani joahaeyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really? Me too!",
+            "korean": "진짜요? 나도요!",
+            "romaja": "Jinjjayo? Nadoyo!",
+            "japanese": "진짜요? 나도요!",
+            "romaji": "Jinjjayo? Nadoyo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Then, day one today!",
+            "korean": "그럼 오늘부터 1일!",
+            "romaja": "Geureom oneulbuteo iril!",
+            "japanese": "그럼 오늘부터 1일!",
+            "romaji": "Geureom oneulbuteo iril!"
+          }
+        ]
+      }
     }
   ]
 }
