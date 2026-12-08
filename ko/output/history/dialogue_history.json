@@ -12199,6 +12199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T23:27:38.177416",
+      "dialogue": {
+        "topic": "Tteokbokki street snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you like this tteokbokki?",
+            "korean": "이 떡볶이 좋아해요?",
+            "romaja": "I tteokbokki joahaeyo?",
+            "japanese": "이 떡볶이 좋아해요?",
+            "romaji": "I tteokbokki joahaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is really tasty!",
+            "korean": "네, 정말 맛있어요!",
+            "romaja": "Ne, jeongmal masisseoyo!",
+            "japanese": "네, 정말 맛있어요!",
+            "romaji": "Ne, jeongmal masisseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it not too spicy?",
+            "korean": "너무 맵지 않아요?",
+            "romaja": "Neomu maepji anayo?",
+            "japanese": "너무 맵지 않아요?",
+            "romaji": "Neomu maepji anayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, it is perfect!",
+            "korean": "아니요, 딱 좋아요!",
+            "romaja": "Aniyo, ttak joayo!",
+            "japanese": "아니요, 딱 좋아요!",
+            "romaji": "Aniyo, ttak joayo!"
+          }
+        ]
+      }
     }
   ]
 }
