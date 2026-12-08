@@ -10871,6 +10871,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T09:08:37.936019",
+      "dialogue": {
+        "topic": "Samba dance invitation",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you dance samba?",
+            "target_text": "Oi, você dança samba?",
+            "japanese": "Oi, você dança samba?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love samba!",
+            "target_text": "Sim, eu amo samba!",
+            "japanese": "Sim, eu amo samba!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How cool! Shall we dance?",
+            "target_text": "Que legal! Vamos dançar?",
+            "japanese": "Que legal! Vamos dançar?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go! The music started!",
+            "target_text": "Vamos! A música começou!",
+            "japanese": "Vamos! A música começou!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
