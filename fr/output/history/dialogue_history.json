@@ -11015,6 +11015,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T08:29:19.350061",
+      "dialogue": {
+        "topic": "Parisian Cafe & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one croissant, please?",
+            "target_text": "Bonjour, un croissant, s'il vous plaît ?",
+            "japanese": "Bonjour, un croissant, s'il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, it is warm!",
+            "target_text": "Bien sûr, il est chaud !",
+            "japanese": "Bien sûr, il est chaud !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, how much is it?",
+            "target_text": "Super, c'est combien ?",
+            "japanese": "Super, c'est combien ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Two euros, thank you!",
+            "target_text": "Deux euros, merci !",
+            "japanese": "Deux euros, merci !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
