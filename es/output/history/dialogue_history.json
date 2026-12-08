@@ -10907,6 +10907,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T08:23:14.436632",
+      "dialogue": {
+        "topic": "Complimenting hair",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! What beautiful hair.",
+            "target_text": "¡Hola! Qué pelo tan bonito.",
+            "japanese": "¡Hola! Qué pelo tan bonito.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I am very happy.",
+            "target_text": "¡Gracias! Estoy muy feliz.",
+            "japanese": "¡Gracias! Estoy muy feliz.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It suits you very well.",
+            "target_text": "Te queda muy bien.",
+            "japanese": "Te queda muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You are so kind!",
+            "target_text": "¡Qué amable eres!",
+            "japanese": "¡Qué amable eres!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
