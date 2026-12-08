@@ -10979,6 +10979,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T08:35:51.270445",
+      "dialogue": {
+        "topic": "Evening Greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, all good?",
+            "target_text": "Guten Abend, alles gut?",
+            "japanese": "Guten Abend, alles gut?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks, very good!",
+            "target_text": "Ja, danke, sehr gut!",
+            "japanese": "Ja, danke, sehr gut!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Nice to see you.",
+            "target_text": "Schön, dich zu sehen.",
+            "japanese": "Schön, dich zu sehen.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You too, see you soon!",
+            "target_text": "Dich auch, bis bald!",
+            "japanese": "Dich auch, bis bald!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
