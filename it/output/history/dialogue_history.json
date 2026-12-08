@@ -10871,6 +10871,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T01:02:24.913026",
+      "dialogue": {
+        "topic": "Italian gesture: che vuoi?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what are you doing with your hand?",
+            "target_text": "Ciao, cosa fai con la mano?",
+            "japanese": "Ciao, cosa fai con la mano?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Haha, I’m saying: what do you want?",
+            "target_text": "Ahah, dico: che vuoi?",
+            "japanese": "Ahah, dico: che vuoi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Oh, an Italian gesture?",
+            "target_text": "Ah, un gesto italiano?",
+            "japanese": "Ah, un gesto italiano?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very Italian!",
+            "target_text": "Sì, molto italiano!",
+            "japanese": "Sì, molto italiano!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
