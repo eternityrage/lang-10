@@ -12279,6 +12279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T08:55:21.571638",
+      "dialogue": {
+        "topic": "Compliments & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Am I cool?",
+            "chinese": "我酷吗？",
+            "pinyin": "Wǒ kù ma?",
+            "japanese": "我酷吗？",
+            "romaji": "Wǒ kù ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Super cool!",
+            "chinese": "超酷呀！",
+            "pinyin": "Chāo kù ya!",
+            "japanese": "超酷呀！",
+            "romaji": "Chāo kù ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really?",
+            "chinese": "真的吗？",
+            "pinyin": "Zhēn de ma?",
+            "japanese": "真的吗？",
+            "romaji": "Zhēn de ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Really cool!",
+            "chinese": "真的酷！",
+            "pinyin": "Zhēn de kù!",
+            "japanese": "真的酷！",
+            "romaji": "Zhēn de kù!"
+          }
+        ]
+      }
     }
   ]
 }
