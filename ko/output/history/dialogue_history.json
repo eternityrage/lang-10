@@ -12079,6 +12079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T06:17:02.369206",
+      "dialogue": {
+        "topic": "Hongdae Cafe Coffee Choice",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Coffee in Hongdae?",
+            "korean": "홍대에서 커피 마실래요?",
+            "romaja": "Hongdae-eseo keopi masillaeyo?",
+            "japanese": "홍대에서 커피 마실래요?",
+            "romaji": "Hongdae-eseo keopi masillaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very nice!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Latte or Americano?",
+            "korean": "라테가 좋아요, 아메리카노가 좋아요?",
+            "romaja": "Rate-ga joayo, Amerikano-ga joayo?",
+            "japanese": "라테가 좋아요, 아메리카노가 좋아요?",
+            "romaji": "Rate-ga joayo, Amerikano-ga joayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Latte, please. Thanks!",
+            "korean": "라테 주세요, 고마워요!",
+            "romaja": "Rate juseyo, gomawoyo!",
+            "japanese": "라테 주세요, 고마워요!",
+            "romaji": "Rate juseyo, gomawoyo!"
+          }
+        ]
+      }
     }
   ]
 }
