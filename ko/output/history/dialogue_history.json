@@ -12039,6 +12039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T01:08:38.352864",
+      "dialogue": {
+        "topic": "Tteokbokki street snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you like tteokbokki?",
+            "korean": "떡볶이 좋아해요?",
+            "romaja": "Tteokbokki joahaeyo?",
+            "japanese": "떡볶이 좋아해요?",
+            "romaji": "Tteokbokki joahaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like it!",
+            "korean": "네, 정말 좋아해요!",
+            "romaja": "Ne, jeongmal joahaeyo!",
+            "japanese": "네, 정말 좋아해요!",
+            "romaji": "Ne, jeongmal joahaeyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is this too spicy?",
+            "korean": "이거 너무 매워요?",
+            "romaja": "Igeo neomu maewoyo?",
+            "japanese": "이거 너무 매워요?",
+            "romaji": "Igeo neomu maewoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "A little spicy, but delicious!",
+            "korean": "조금 맵지만 맛있어요!",
+            "romaja": "Jogeum maepjiman masisseoyo!",
+            "japanese": "조금 맵지만 맛있어요!",
+            "romaji": "Jogeum maepjiman masisseoyo!"
+          }
+        ]
+      }
     }
   ]
 }
