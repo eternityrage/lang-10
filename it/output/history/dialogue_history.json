@@ -11015,6 +11015,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T22:54:21.862389",
+      "dialogue": {
+        "topic": "Italian gesture: fare le corna",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you making horns?",
+            "target_text": "Ciao, fai le corna?",
+            "japanese": "Ciao, fai le corna?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it brings luck!",
+            "target_text": "Sì, porta fortuna!",
+            "japanese": "Sì, porta fortuna!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Really? How nice!",
+            "target_text": "Davvero? Che bello!",
+            "japanese": "Davvero? Che bello!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You try too!",
+            "target_text": "Prova anche tu!",
+            "japanese": "Prova anche tu!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
