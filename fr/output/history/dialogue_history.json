@@ -11087,6 +11087,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T22:41:23.703920",
+      "dialogue": {
+        "topic": "Parisian Cafe & Bakery - Croissants",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have croissants?",
+            "target_text": "Bonjour, vous avez des croissants ?",
+            "japanese": "Bonjour, vous avez des croissants ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are warm!",
+            "target_text": "Oui, ils sont chauds !",
+            "japanese": "Oui, ils sont chauds !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, I’ll take two.",
+            "target_text": "Super, j’en prends deux.",
+            "japanese": "Super, j’en prends deux.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, enjoy!",
+            "target_text": "Voilà, bonne dégustation !",
+            "japanese": "Voilà, bonne dégustation !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
