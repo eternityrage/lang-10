@@ -12119,6 +12119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T18:48:42.131562",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have baguettes?",
+            "russian": "Здравствуйте, есть багеты?",
+            "translit": "Zdravstvuyte, yest' bagety?",
+            "japanese": "Здравствуйте, есть багеты?",
+            "romaji": "Zdravstvuyte, yest' bagety?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh baguettes!",
+            "russian": "Да, свежие багеты!",
+            "translit": "Da, svezhiye bagety!",
+            "japanese": "Да, свежие багеты!",
+            "romaji": "Da, svezhiye bagety!"
+          },
+          {
+            "speaker": "A",
+            "english": "One baguette, please.",
+            "russian": "Один багет, пожалуйста.",
+            "translit": "Odin baget, pozhaluysta.",
+            "japanese": "Один багет, пожалуйста.",
+            "romaji": "Odin baget, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here you go.",
+            "russian": "Конечно, вот ваш багет.",
+            "translit": "Konechno, vot vash baget.",
+            "japanese": "Конечно, вот ваш багет.",
+            "romaji": "Konechno, vot vash baget."
+          }
+        ]
+      }
     }
   ]
 }
