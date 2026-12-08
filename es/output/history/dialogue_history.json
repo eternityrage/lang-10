@@ -10943,6 +10943,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T17:47:47.393639",
+      "dialogue": {
+        "topic": "Shopping & Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this apple?",
+            "target_text": "¿Cuánto cuesta esta manzana?",
+            "japanese": "¿Cuánto cuesta esta manzana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only one euro!",
+            "target_text": "¡Solo un euro!",
+            "japanese": "¡Solo un euro!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it fresh?",
+            "target_text": "¿Está fresca?",
+            "japanese": "¿Está fresca?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh!",
+            "target_text": "¡Sí, muy fresca!",
+            "japanese": "¡Sí, muy fresca!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
