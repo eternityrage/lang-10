@@ -12319,6 +12319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T18:42:22.030601",
+      "dialogue": {
+        "topic": "Compliments & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Wow, so cool!",
+            "chinese": "哇，真酷！",
+            "pinyin": "Wā, zhēn kù!",
+            "japanese": "哇，真酷！",
+            "romaji": "Wā, zhēn kù!"
+          },
+          {
+            "speaker": "B",
+            "english": "I'm so happy!",
+            "chinese": "我很开心！",
+            "pinyin": "Wǒ hěn kāixīn!",
+            "japanese": "我很开心！",
+            "romaji": "Wǒ hěn kāixīn!"
+          },
+          {
+            "speaker": "A",
+            "english": "You look great!",
+            "chinese": "你很好看！",
+            "pinyin": "Nǐ hěn hǎokàn!",
+            "japanese": "你很好看！",
+            "romaji": "Nǐ hěn hǎokàn!"
+          },
+          {
+            "speaker": "B",
+            "english": "You are cool too!",
+            "chinese": "你也很酷！",
+            "pinyin": "Nǐ yě hěn kù!",
+            "japanese": "你也很酷！",
+            "romaji": "Nǐ yě hěn kù!"
+          }
+        ]
+      }
     }
   ]
 }
