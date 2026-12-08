@@ -10799,6 +10799,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T01:27:16.394016",
+      "dialogue": {
+        "topic": "Uber to Paulista Avenue in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, to Paulista Avenue?",
+            "target_text": "Oi, é para a Paulista?",
+            "japanese": "Oi, é para a Paulista?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "target_text": "Sim, vamos agora!",
+            "japanese": "Sim, vamos agora!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is there much traffic?",
+            "target_text": "Tem muito trânsito?",
+            "japanese": "Tem muito trânsito?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "A little, we arrive soon.",
+            "target_text": "Pouco, chegamos logo.",
+            "japanese": "Pouco, chegamos logo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
