@@ -12039,6 +12039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T00:35:19.500101",
+      "dialogue": {
+        "topic": "Taxi to the airport",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, to the airport?",
+            "target_text": "סליחה, לשדה התעופה?",
+            "transliteration": "Slicha, le-sde ha-te'ufa?",
+            "japanese": "סליחה, לשדה התעופה?",
+            "romaji": "Slicha, le-sde ha-te'ufa?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly, get in!",
+            "target_text": "כן, בשמחה, תיכנס!",
+            "transliteration": "Ken, be-simcha, tikanes!",
+            "japanese": "כן, בשמחה, תיכנס!",
+            "romaji": "Ken, be-simcha, tikanes!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "target_text": "כמה זה עולה?",
+            "transliteration": "Kama ze oleh?",
+            "japanese": "כמה זה עולה?",
+            "romaji": "Kama ze oleh?"
+          },
+          {
+            "speaker": "B",
+            "english": "Eighty shekels, let's go!",
+            "target_text": "שמונים שקלים, נוסעים!",
+            "transliteration": "Shmonim shkalim, nos'im!",
+            "japanese": "שמונים שקלים, נוסעים!",
+            "romaji": "Shmonim shkalim, nos'im!"
+          }
+        ]
+      }
     }
   ]
 }
