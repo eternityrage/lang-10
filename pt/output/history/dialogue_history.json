@@ -10943,6 +10943,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T23:46:49.803120",
+      "dialogue": {
+        "topic": "Street greeting: going for a walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, shall we walk?",
+            "target_text": "E aí, bora caminhar?",
+            "japanese": "E aí, bora caminhar?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go, I'm excited!",
+            "target_text": "Bora, tô animado!",
+            "japanese": "Bora, tô animado!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Right now, then?",
+            "target_text": "Partiu agora mesmo?",
+            "japanese": "Partiu agora mesmo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Deal, let's go!",
+            "target_text": "Fechou, vamos nessa!",
+            "japanese": "Fechou, vamos nessa!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
