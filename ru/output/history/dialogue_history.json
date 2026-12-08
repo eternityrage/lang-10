@@ -11999,6 +11999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T01:21:04.462746",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you have a cute smile!",
+            "russian": "Привет, у тебя милая улыбка!",
+            "translit": "Privet, u tebya milaya ulybka!",
+            "japanese": "Привет, у тебя милая улыбка!",
+            "romaji": "Privet, u tebya milaya ulybka!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, that is very nice!",
+            "russian": "Спасибо, мне очень приятно!",
+            "translit": "Spasibo, mne ochen priyatno!",
+            "japanese": "Спасибо, мне очень приятно!",
+            "romaji": "Spasibo, mne ochen priyatno!"
+          },
+          {
+            "speaker": "A",
+            "english": "You have kind eyes.",
+            "russian": "У тебя добрые глаза.",
+            "translit": "U tebya dobrye glaza.",
+            "japanese": "У тебя добрые глаза.",
+            "romaji": "U tebya dobrye glaza."
+          },
+          {
+            "speaker": "B",
+            "english": "You have a kind heart too.",
+            "russian": "У тебя тоже доброе сердце.",
+            "translit": "U tebya tozhe dobroe serdtse.",
+            "japanese": "У тебя тоже доброе сердце.",
+            "romaji": "U tebya tozhe dobroe serdtse."
+          }
+        ]
+      }
     }
   ]
 }
