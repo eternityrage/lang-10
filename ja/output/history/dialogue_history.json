@@ -9823,6 +9823,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-08T22:21:35.189758",
+      "dialogue": {
+        "topic": "Trying on a red shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have red shirts?",
+            "japanese": "あかい シャツは ありますか？",
+            "romaji": "Akai shatsu wa arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we do.",
+            "japanese": "はい、あります。",
+            "romaji": "Hai, arimasu."
+          },
+          {
+            "speaker": "A",
+            "english": "Can I try this?",
+            "japanese": "これ、きて いいですか？",
+            "romaji": "Kore, kite ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, go ahead!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          }
+        ]
+      }
     }
   ]
 }
