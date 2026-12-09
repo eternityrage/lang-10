@@ -12239,6 +12239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T08:30:53.331415",
+      "dialogue": {
+        "topic": "Buying batteries at a convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have batteries?",
+            "russian": "Здравствуйте, есть батарейки?",
+            "translit": "Zdravstvuyte, yest' batareyki?",
+            "japanese": "Здравствуйте, есть батарейки?",
+            "romaji": "Zdravstvuyte, yest' batareyki?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here they are!",
+            "russian": "Да, вот они!",
+            "translit": "Da, vot oni!",
+            "japanese": "Да, вот они!",
+            "romaji": "Da, vot oni!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is a pack?",
+            "russian": "Сколько стоит пачка?",
+            "translit": "Skol'ko stoit pachka?",
+            "japanese": "Сколько стоит пачка?",
+            "romaji": "Skol'ko stoit pachka?"
+          },
+          {
+            "speaker": "B",
+            "english": "One hundred rubles, please.",
+            "russian": "Сто рублей, пожалуйста.",
+            "translit": "Sto rubley, pozhaluysta.",
+            "japanese": "Сто рублей, пожалуйста.",
+            "romaji": "Sto rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
