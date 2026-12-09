@@ -11051,6 +11051,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T19:58:21.125243",
+      "dialogue": {
+        "topic": "Rio Beach & Coconut Water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want coconut water?",
+            "target_text": "Oi, quer água de coco?",
+            "japanese": "Oi, quer água de coco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I do, please!",
+            "target_text": "Quero, por favor!",
+            "japanese": "Quero, por favor!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we sit on the sand?",
+            "target_text": "Vamos sentar na areia?",
+            "japanese": "Vamos sentar na areia?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, perfect day!",
+            "target_text": "Sim, dia perfeito!",
+            "japanese": "Sim, dia perfeito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
