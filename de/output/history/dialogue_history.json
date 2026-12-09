@@ -11087,6 +11087,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T02:55:32.819423",
+      "dialogue": {
+        "topic": "Taking the tram in Berlin",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Does the tram go to Alex?",
+            "target_text": "Fährt die Tram zum Alex?",
+            "japanese": "Fährt die Tram zum Alex?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it comes soon!",
+            "target_text": "Ja, sie kommt gleich!",
+            "japanese": "Ja, sie kommt gleich!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, I’ll get on.",
+            "target_text": "Super, ich steige ein.",
+            "japanese": "Super, ich steige ein.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Have fun in Berlin!",
+            "target_text": "Viel Spaß in Berlin!",
+            "japanese": "Viel Spaß in Berlin!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
