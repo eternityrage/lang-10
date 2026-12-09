@@ -12319,6 +12319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T19:38:28.296365",
+      "dialogue": {
+        "topic": "Buying a cute keychain",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this cute?",
+            "korean": "이거 귀여워?",
+            "romaja": "Igeo gwiyeowo?",
+            "japanese": "이거 귀여워?",
+            "romaji": "Igeo gwiyeowo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, so cute!",
+            "korean": "응, 너무 귀여워!",
+            "romaja": "Eung, neomu gwiyeowo!",
+            "japanese": "응, 너무 귀여워!",
+            "romaji": "Eung, neomu gwiyeowo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then, how much is it?",
+            "korean": "그럼, 얼마예요?",
+            "romaja": "Geureom, eolmayeyo?",
+            "japanese": "그럼, 얼마예요?",
+            "romaji": "Geureom, eolmayeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is three thousand won.",
+            "korean": "삼천 원이에요.",
+            "romaja": "Samcheon won-ieyo.",
+            "japanese": "삼천 원이에요.",
+            "romaji": "Samcheon won-ieyo."
+          }
+        ]
+      }
     }
   ]
 }
