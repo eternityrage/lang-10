@@ -9919,6 +9919,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T18:52:39.982497",
+      "dialogue": {
+        "topic": "Anime Quote: You Are Not Alone",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you alone?",
+            "japanese": "マグさん、ひとりですか？",
+            "romaji": "Magu-san, hitori desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No. You are here.",
+            "japanese": "いいえ。あなたが います。",
+            "romaji": "Iie. Anata ga imasu."
+          },
+          {
+            "speaker": "A",
+            "english": "I am here too!",
+            "japanese": "わたしも います！",
+            "romaji": "Watashi mo imasu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Then, it's okay!",
+            "japanese": "じゃあ、だいじょうぶです！",
+            "romaji": "Jaa, daijoubu desu!"
+          }
+        ]
+      }
     }
   ]
 }
