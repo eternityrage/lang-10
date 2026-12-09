@@ -11015,6 +11015,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T08:37:02.885290",
+      "dialogue": {
+        "topic": "Ordering Coxinha & Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have coxinha?",
+            "target_text": "Oi, tem coxinha?",
+            "japanese": "Oi, tem coxinha?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we do. Very warm!",
+            "target_text": "Tem sim, bem quentinha!",
+            "japanese": "Tem sim, bem quentinha!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a small coffee?",
+            "target_text": "E um café pequeno?",
+            "japanese": "E um café pequeno?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, coming right up!",
+            "target_text": "Claro, já vai!",
+            "japanese": "Claro, já vai!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
