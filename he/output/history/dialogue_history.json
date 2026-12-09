@@ -12279,6 +12279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T07:45:58.724444",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the sea calm?",
+            "target_text": "היי, הים רגוע?",
+            "transliteration": "Hai, ha-yam ragua?",
+            "japanese": "היי, הים רגוע?",
+            "romaji": "Hai, ha-yam ragua?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, really fun!",
+            "target_text": "כן, ממש כיף!",
+            "transliteration": "Ken, mamash kef!",
+            "japanese": "כן, ממש כיף!",
+            "romaji": "Ken, mamash kef!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we sit by the water?",
+            "target_text": "נשב ליד המים?",
+            "transliteration": "Neshev le-yad ha-mayim?",
+            "japanese": "נשב ליד המים?",
+            "romaji": "Neshev le-yad ha-mayim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in nice sun!",
+            "target_text": "כן, בשמש נעימה!",
+            "transliteration": "Ken, be-shemesh ne'ima!",
+            "japanese": "כן, בשמש נעימה!",
+            "romaji": "Ken, be-shemesh ne'ima!"
+          }
+        ]
+      }
     }
   ]
 }
