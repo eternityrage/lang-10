@@ -11159,6 +11159,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T19:23:43.237718",
+      "dialogue": {
+        "topic": "Bakery & Bretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good day, what smells so good?",
+            "target_text": "Guten Tag, was duftet so?",
+            "japanese": "Guten Tag, was duftet so?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Fresh pretzels, nice and warm!",
+            "target_text": "Frische Brezeln, ganz warm!",
+            "japanese": "Frische Brezeln, ganz warm!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’ll take two, please.",
+            "target_text": "Ich nehme zwei, bitte.",
+            "japanese": "Ich nehme zwei, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With pleasure, enjoy!",
+            "target_text": "Sehr gern, guten Appetit!",
+            "japanese": "Sehr gern, guten Appetit!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
