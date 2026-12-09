@@ -12279,6 +12279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T08:18:14.428578",
+      "dialogue": {
+        "topic": "Finding a seat at a Hongdae cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this seat free?",
+            "korean": "여기 자리 있어요?",
+            "romaja": "Yeogi jari isseoyo?",
+            "japanese": "여기 자리 있어요?",
+            "romaji": "Yeogi jari isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, sit here!",
+            "korean": "아니요, 여기 앉으세요!",
+            "romaja": "Aniyo, yeogi anjeuseyo!",
+            "japanese": "아니요, 여기 앉으세요!",
+            "romaji": "Aniyo, yeogi anjeuseyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "This Hongdae cafe is pretty.",
+            "korean": "홍대 카페 예쁘네요.",
+            "romaja": "Hongdae kape yeppeuneyo.",
+            "japanese": "홍대 카페 예쁘네요.",
+            "romaji": "Hongdae kape yeppeuneyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, take a photo!",
+            "korean": "네, 사진 찍어요!",
+            "romaja": "Ne, sajin jjigeoyo!",
+            "japanese": "네, 사진 찍어요!",
+            "romaji": "Ne, sajin jjigeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
