@@ -12279,6 +12279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T19:51:42.715698",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the tea hot?",
+            "russian": "Здравствуйте, чай горячий?",
+            "translit": "Zdravstvuyte, chay goryachiy?",
+            "japanese": "Здравствуйте, чай горячий?",
+            "romaji": "Zdravstvuyte, chay goryachiy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hot!",
+            "russian": "Да, очень горячий!",
+            "translit": "Da, ochen goryachiy!",
+            "japanese": "Да, очень горячий!",
+            "romaji": "Da, ochen goryachiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "May I have lemon tea?",
+            "russian": "Можно чай с лимоном?",
+            "translit": "Mozhno chay s limonom?",
+            "japanese": "Можно чай с лимоном?",
+            "romaji": "Mozhno chay s limonom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here is tea.",
+            "russian": "Конечно, вот ваш чай.",
+            "translit": "Konechno, vot vash chay.",
+            "japanese": "Конечно, вот ваш чай.",
+            "romaji": "Konechno, vot vash chay."
+          }
+        ]
+      }
     }
   ]
 }
