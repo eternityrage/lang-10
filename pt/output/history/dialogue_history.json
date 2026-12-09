@@ -10979,6 +10979,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:24.818873",
+      "dialogue": {
+        "topic": "Coffee with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we get coffee?",
+            "target_text": "Oi, bora tomar café?",
+            "japanese": "Oi, bora tomar café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I’m paying today.",
+            "target_text": "Bora! Eu pago hoje.",
+            "japanese": "Bora! Eu pago hoje.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Really? What a fancy friend!",
+            "target_text": "Sério? Que amigo chique!",
+            "japanese": "Sério? Que amigo chique!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course! You deserve it.",
+            "target_text": "Claro! Você merece.",
+            "japanese": "Claro! Você merece.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
