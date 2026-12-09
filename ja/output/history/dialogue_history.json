@@ -9887,6 +9887,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T07:39:30.696970",
+      "dialogue": {
+        "topic": "Shopping for a shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this shirt cute?",
+            "japanese": "このシャツ、かわいいですか？",
+            "romaji": "Kono shatsu, kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cute.",
+            "japanese": "はい、とても かわいいです。",
+            "romaji": "Hai, totemo kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "japanese": "いくらですか？",
+            "romaji": "Ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is five hundred yen.",
+            "japanese": "ごひゃくえんです。",
+            "romaji": "Gohyaku en desu."
+          }
+        ]
+      }
     }
   ]
 }
