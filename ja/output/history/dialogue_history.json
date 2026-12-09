@@ -9855,6 +9855,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T02:30:01.639108",
+      "dialogue": {
+        "topic": "Coffee break",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, break time?",
+            "japanese": "マグさん、やすみですか？",
+            "romaji": "Magu-san, yasumi desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, coffee time.",
+            "japanese": "はい、コーヒーのじかんです。",
+            "romaji": "Hai, koohii no jikan desu."
+          },
+          {
+            "speaker": "A",
+            "english": "I am tired.",
+            "japanese": "わたしは つかれました。",
+            "romaji": "Watashi wa tsukaremashita."
+          },
+          {
+            "speaker": "B",
+            "english": "Please rest here.",
+            "japanese": "ここで やすんでください。",
+            "romaji": "Koko de yasunde kudasai."
+          }
+        ]
+      }
     }
   ]
 }
