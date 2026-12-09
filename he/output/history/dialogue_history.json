@@ -12319,6 +12319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T18:59:14.244487",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there shade here?",
+            "target_text": "שלום, יש כאן צל?",
+            "transliteration": "Shalom, yesh kan tzel?",
+            "japanese": "שלום, יש כאן צל?",
+            "romaji": "Shalom, yesh kan tzel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, by the umbrella!",
+            "target_text": "כן, ליד השמשייה!",
+            "transliteration": "Ken, leyad ha-shimshiya!",
+            "japanese": "כן, ליד השמשייה!",
+            "romaji": "Ken, leyad ha-shimshiya!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want cold water?",
+            "target_text": "רוצה מים קרים?",
+            "transliteration": "Rotze mayim karim?",
+            "japanese": "רוצה מים קרים?",
+            "romaji": "Rotze mayim karim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks, it’s perfect!",
+            "target_text": "כן, תודה, זה מושלם!",
+            "transliteration": "Ken, toda, ze mushlam!",
+            "japanese": "כן, תודה, זה מושלם!",
+            "romaji": "Ken, toda, ze mushlam!"
+          }
+        ]
+      }
     }
   ]
 }
