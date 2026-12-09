@@ -11051,6 +11051,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T03:01:49.789737",
+      "dialogue": {
+        "topic": "Walking to Ponte Vecchio",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the bridge?",
+            "target_text": "Ciao, dov'è il ponte?",
+            "japanese": "Ciao, dov'è il ponte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's there, nearby.",
+            "target_text": "È lì, vicino.",
+            "japanese": "È lì, vicino.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it Ponte Vecchio?",
+            "target_text": "È il Ponte Vecchio?",
+            "japanese": "È il Ponte Vecchio?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go together!",
+            "target_text": "Sì, andiamo insieme!",
+            "japanese": "Sì, andiamo insieme!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
