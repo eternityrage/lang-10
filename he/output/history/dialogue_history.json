@@ -12239,6 +12239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T02:36:10.745443",
+      "dialogue": {
+        "topic": "Greetings & Slang - Coffee Invite",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, feel like coffee?",
+            "target_text": "היי, בא לך קפה?",
+            "transliteration": "Hai, ba lecha kafe?",
+            "japanese": "היי, בא לך קפה?",
+            "romaji": "Hai, ba lecha kafe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, awesome!",
+            "target_text": "כן, בטח, סבבה!",
+            "transliteration": "Ken, betach, sababa!",
+            "japanese": "כן, בטח, סבבה!",
+            "romaji": "Ken, betach, sababa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, meet now?",
+            "target_text": "מעולה, ניפגש עכשיו?",
+            "transliteration": "Me’ule, nipagesh achshav?",
+            "japanese": "מעולה, ניפגש עכשיו?",
+            "romaji": "Me’ule, nipagesh achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go, I’m coming!",
+            "target_text": "יאללה, אני בא!",
+            "transliteration": "Yalla, ani ba!",
+            "japanese": "יאללה, אני בא!",
+            "romaji": "Yalla, ani ba!"
+          }
+        ]
+      }
     }
   ]
 }
