@@ -11159,6 +11159,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T07:58:30.797665",
+      "dialogue": {
+        "topic": "Boutique Shopping - Scarf",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have scarves?",
+            "target_text": "Bonjour, vous avez des foulards ?",
+            "japanese": "Bonjour, vous avez des foulards ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, pretty colors!",
+            "target_text": "Oui, de jolies couleurs !",
+            "japanese": "Oui, de jolies couleurs !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’ll take the red one.",
+            "target_text": "Je prends le rouge.",
+            "japanese": "Je prends le rouge.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, here it is!",
+            "target_text": "Parfait, le voici !",
+            "japanese": "Parfait, le voici !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
