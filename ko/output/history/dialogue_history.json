@@ -12239,6 +12239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T03:08:00.686657",
+      "dialogue": {
+        "topic": "Cute K-Drama: Are You Okay?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you okay?",
+            "korean": "너 괜찮아?",
+            "romaja": "Neo gwaenchana?",
+            "japanese": "너 괜찮아?",
+            "romaji": "Neo gwaenchana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I’m okay!",
+            "korean": "응, 나 괜찮아!",
+            "romaja": "Eung, na gwaenchana!",
+            "japanese": "응, 나 괜찮아!",
+            "romaji": "Eung, na gwaenchana!"
+          },
+          {
+            "speaker": "A",
+            "english": "I was so worried.",
+            "korean": "나 진짜 걱정했어.",
+            "romaja": "Na jinjja geokjeonghaesseo.",
+            "japanese": "나 진짜 걱정했어.",
+            "romaji": "Na jinjja geokjeonghaesseo."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, my love.",
+            "korean": "고마워, 내 사랑.",
+            "romaja": "Gomawo, nae sarang.",
+            "japanese": "고마워, 내 사랑.",
+            "romaji": "Gomawo, nae sarang."
+          }
+        ]
+      }
     }
   ]
 }
