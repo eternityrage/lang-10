@@ -11123,6 +11123,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-09T02:49:04.690139",
+      "dialogue": {
+        "topic": "Romantic Flirting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you free?",
+            "target_text": "Salut, tu es libre ?",
+            "japanese": "Salut, tu es libre ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am free!",
+            "target_text": "Oui, je suis libre !",
+            "japanese": "Oui, je suis libre !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You are adorable.",
+            "target_text": "Tu es adorable.",
+            "japanese": "Tu es adorable.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you too!",
+            "target_text": "Merci, toi aussi !",
+            "japanese": "Merci, toi aussi !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
