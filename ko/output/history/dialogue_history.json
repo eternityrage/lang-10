@@ -12359,6 +12359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T02:05:22.301659",
+      "dialogue": {
+        "topic": "Hongdae & Gangnam Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How is the Gangnam cafe?",
+            "korean": "강남 카페 어때요?",
+            "romaja": "Gangnam kape eottaeyo?",
+            "japanese": "강남 카페 어때요?",
+            "romaji": "Gangnam kape eottaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Good, it is very pretty!",
+            "korean": "좋아요, 정말 예뻐요!",
+            "romaja": "Joayo, jeongmal yeppeoyo!",
+            "japanese": "좋아요, 정말 예뻐요!",
+            "romaji": "Joayo, jeongmal yeppeoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go to Hongdae too?",
+            "korean": "홍대도 같이 가요?",
+            "romaja": "Hongdaedo gachi gayo?",
+            "japanese": "홍대도 같이 가요?",
+            "romaji": "Hongdaedo gachi gayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go together!",
+            "korean": "네, 같이 가요!",
+            "romaja": "Ne, gachi gayo!",
+            "japanese": "네, 같이 가요!",
+            "romaji": "Ne, gachi gayo!"
+          }
+        ]
+      }
     }
   ]
 }
