@@ -12559,6 +12559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T07:30:50.177747",
+      "dialogue": {
+        "topic": "Night Market Street Food",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have skewers?",
+            "chinese": "有烤串吗？",
+            "pinyin": "Yǒu kǎochuàn ma?",
+            "japanese": "有烤串吗？",
+            "romaji": "Yǒu kǎochuàn ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very tasty!",
+            "chinese": "有，很好吃！",
+            "pinyin": "Yǒu, hěn hǎochī!",
+            "japanese": "有，很好吃！",
+            "romaji": "Yǒu, hěn hǎochī!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much?",
+            "chinese": "多少钱？",
+            "pinyin": "Duōshǎo qián?",
+            "japanese": "多少钱？",
+            "romaji": "Duōshǎo qián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Five yuan.",
+            "chinese": "五块钱。",
+            "pinyin": "Wǔ kuài qián.",
+            "japanese": "五块钱。",
+            "romaji": "Wǔ kuài qián."
+          }
+        ]
+      }
     }
   ]
 }
