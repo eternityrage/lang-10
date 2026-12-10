@@ -11303,6 +11303,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T11:35:32.045945",
+      "dialogue": {
+        "topic": "Dinner at home",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you hungry?",
+            "target_text": "Tu as faim ?",
+            "japanese": "Tu as faim ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hungry!",
+            "target_text": "Oui, très faim !",
+            "japanese": "Oui, très faim !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we eat now?",
+            "target_text": "On mange maintenant ?",
+            "japanese": "On mange maintenant ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, at the table!",
+            "target_text": "Oui, à table !",
+            "japanese": "Oui, à table !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
