@@ -12479,6 +12479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T20:56:02.544968",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What are you eating?",
+            "target_text": "מה אתה אוכל?",
+            "transliteration": "Ma ata okhel?",
+            "japanese": "מה אתה אוכל?",
+            "romaji": "Ma ata okhel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very tasty hummus!",
+            "target_text": "חומוס טעים מאוד!",
+            "transliteration": "Khumus ta'im me'od!",
+            "japanese": "חומוס טעים מאוד!",
+            "romaji": "Khumus ta'im me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I taste a little?",
+            "target_text": "אפשר לטעום קצת?",
+            "transliteration": "Efshar lit'om ktzat?",
+            "japanese": "אפשר לטעום קצת?",
+            "romaji": "Efshar lit'om ktzat?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, enjoy!",
+            "target_text": "כן, בטח, בתיאבון!",
+            "transliteration": "Ken, betakh, bete'avon!",
+            "japanese": "כן, בטח, בתיאבון!",
+            "romaji": "Ken, betakh, bete'avon!"
+          }
+        ]
+      }
     }
   ]
 }
