@@ -12399,6 +12399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T12:07:37.090795",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello! Is there fresh bread?",
+            "russian": "Здравствуйте! Есть свежий хлеб?",
+            "translit": "Zdravstvuyte! Yest' svezhiy khleb?",
+            "japanese": "Здравствуйте! Есть свежий хлеб?",
+            "romaji": "Zdravstvuyte! Yest' svezhiy khleb?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, straight from the oven!",
+            "russian": "Да, прямо из печи!",
+            "translit": "Da, pryamo iz pechi!",
+            "japanese": "Да, прямо из печи!",
+            "romaji": "Da, pryamo iz pechi!"
+          },
+          {
+            "speaker": "A",
+            "english": "One loaf, please.",
+            "russian": "Один батон, пожалуйста.",
+            "translit": "Odin baton, pozhaluysta.",
+            "japanese": "Один батон, пожалуйста.",
+            "romaji": "Odin baton, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Of course! Enjoy your meal!",
+            "russian": "Конечно! Приятного аппетита!",
+            "translit": "Konechno! Priyatnogo appetita!",
+            "japanese": "Конечно! Приятного аппетита!",
+            "romaji": "Konechno! Priyatnogo appetita!"
+          }
+        ]
+      }
     }
   ]
 }
