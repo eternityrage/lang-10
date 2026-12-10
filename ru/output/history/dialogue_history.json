@@ -12359,6 +12359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T07:36:55.871599",
+      "dialogue": {
+        "topic": "Moscow Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the taxi here?",
+            "russian": "Такси здесь?",
+            "translit": "Taksi zdes'?",
+            "japanese": "Такси здесь?",
+            "romaji": "Taksi zdes'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the taxi is here!",
+            "russian": "Да, такси уже здесь!",
+            "translit": "Da, taksi uzhe zdes'!",
+            "japanese": "Да, такси уже здесь!",
+            "romaji": "Da, taksi uzhe zdes'!"
+          },
+          {
+            "speaker": "A",
+            "english": "To the metro, please.",
+            "russian": "До метро, пожалуйста.",
+            "translit": "Do metro, pozhaluysta.",
+            "japanese": "До метро, пожалуйста.",
+            "romaji": "Do metro, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, let's go!",
+            "russian": "Хорошо, поехали!",
+            "translit": "Khorosho, poekhali!",
+            "japanese": "Хорошо, поехали!",
+            "romaji": "Khorosho, poekhali!"
+          }
+        ]
+      }
     }
   ]
 }
