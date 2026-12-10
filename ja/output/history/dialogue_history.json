@@ -9951,6 +9951,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T01:27:34.083705",
+      "dialogue": {
+        "topic": "A sweet date invitation",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you like me?",
+            "japanese": "わたしが すきですか？",
+            "romaji": "Watashi ga suki desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like you.",
+            "japanese": "はい、とても すきです。",
+            "romaji": "Hai, totemo suki desu."
+          },
+          {
+            "speaker": "A",
+            "english": "A date today?",
+            "japanese": "きょう、デート しませんか？",
+            "romaji": "Kyou, deeto shimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go together!",
+            "japanese": "はい、いっしょに いきましょう！",
+            "romaji": "Hai, issho ni ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
