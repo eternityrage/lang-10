@@ -12359,6 +12359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T01:34:05.046485",
+      "dialogue": {
+        "topic": "Buying tomatoes at Shuk Carmel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are there tomatoes?",
+            "target_text": "שלום, יש עגבניות?",
+            "transliteration": "Shalom, yesh agvaniyot?",
+            "japanese": "שלום, יש עגבניות?",
+            "romaji": "Shalom, yesh agvaniyot?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh tomatoes!",
+            "target_text": "כן, עגבניות טריות מאוד!",
+            "transliteration": "Ken, agvaniyot triyot me'od!",
+            "japanese": "כן, עגבניות טריות מאוד!",
+            "romaji": "Ken, agvaniyot triyot me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is a kilo?",
+            "target_text": "כמה עולה קילו?",
+            "transliteration": "Kama oleh kilo?",
+            "japanese": "כמה עולה קילו?",
+            "romaji": "Kama oleh kilo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten shekels, please.",
+            "target_text": "עשרה שקלים, בבקשה.",
+            "transliteration": "Asara shkalim, bevakasha.",
+            "japanese": "עשרה שקלים, בבקשה.",
+            "romaji": "Asara shkalim, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
