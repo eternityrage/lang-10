@@ -12399,6 +12399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T07:24:26.598971",
+      "dialogue": {
+        "topic": "I Missed You",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you miss me?",
+            "korean": "나 보고 싶었어?",
+            "romaja": "Na bogo sipeosseo?",
+            "japanese": "나 보고 싶었어?",
+            "romaji": "Na bogo sipeosseo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, so much!",
+            "korean": "응, 많이 보고 싶었어!",
+            "romaja": "Eung, mani bogo sipeosseo!",
+            "japanese": "응, 많이 보고 싶었어!",
+            "romaji": "Eung, mani bogo sipeosseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "I missed you too.",
+            "korean": "나도 보고 싶었어.",
+            "romaja": "Nado bogo sipeosseo.",
+            "japanese": "나도 보고 싶었어.",
+            "romaji": "Nado bogo sipeosseo."
+          },
+          {
+            "speaker": "B",
+            "english": "Stay with me now.",
+            "korean": "이제 나랑 있어.",
+            "romaja": "Ije narang isseo.",
+            "japanese": "이제 나랑 있어.",
+            "romaji": "Ije narang isseo."
+          }
+        ]
+      }
     }
   ]
 }
