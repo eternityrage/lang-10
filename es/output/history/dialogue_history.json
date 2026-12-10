@@ -11159,6 +11159,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T06:59:37.580210",
+      "dialogue": {
+        "topic": "Buying apples at the market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how much are the apples?",
+            "target_text": "Hola, ¿cuánto cuestan las manzanas?",
+            "japanese": "Hola, ¿cuánto cuestan las manzanas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Two euros per kilo.",
+            "target_text": "Dos euros el kilo.",
+            "japanese": "Dos euros el kilo.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one kilo, please.",
+            "target_text": "Quiero un kilo, por favor.",
+            "japanese": "Quiero un kilo, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go.",
+            "target_text": "Claro, aquí tiene.",
+            "japanese": "Claro, aquí tiene.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
