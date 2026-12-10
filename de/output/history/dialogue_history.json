@@ -11231,6 +11231,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T07:12:02.383813",
+      "dialogue": {
+        "topic": "Evening greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, are you here?",
+            "target_text": "Guten Abend, bist du da?",
+            "japanese": "Guten Abend, bist du da?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am here!",
+            "target_text": "Ja, ich bin hier!",
+            "japanese": "Ja, ich bin hier!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go in?",
+            "target_text": "Gehen wir rein?",
+            "japanese": "Gehen wir rein?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
