@@ -11159,6 +11159,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T01:58:59.921447",
+      "dialogue": {
+        "topic": "Sweet compliment: beautiful voice",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you well today?",
+            "target_text": "Ciao, stai bene oggi?",
+            "japanese": "Ciao, stai bene oggi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I feel great!",
+            "target_text": "Sì, sto benissimo!",
+            "japanese": "Sì, sto benissimo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You have a beautiful voice.",
+            "target_text": "Hai una bella voce.",
+            "japanese": "Hai una bella voce.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you are sweet!",
+            "target_text": "Grazie, sei dolce!",
+            "japanese": "Grazie, sei dolce!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
