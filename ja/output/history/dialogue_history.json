@@ -10047,6 +10047,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T20:49:40.185715",
+      "dialogue": {
+        "topic": "Coffee break",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, break now?",
+            "japanese": "マグさん、今 やすみますか？",
+            "romaji": "Magu-san, ima yasumimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, five minutes.",
+            "japanese": "はい、ごふん やすみます。",
+            "romaji": "Hai, gofun yasumimasu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is the coffee hot?",
+            "japanese": "コーヒー、あついですか？",
+            "romaji": "Koohii, atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes. Drink slowly.",
+            "japanese": "はい。ゆっくり のんでください。",
+            "romaji": "Hai. Yukkuri nonde kudasai."
+          }
+        ]
+      }
     }
   ]
 }
