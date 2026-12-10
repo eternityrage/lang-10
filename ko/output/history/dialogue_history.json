@@ -12439,6 +12439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T11:54:31.818347",
+      "dialogue": {
+        "topic": "Hongdae & Gangnam Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hongdae cafe today?",
+            "korean": "오늘 홍대 카페?",
+            "romaja": "Oneul Hongdae kape?",
+            "japanese": "오늘 홍대 카페?",
+            "romaji": "Oneul Hongdae kape?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, nice vibe!",
+            "korean": "좋아, 분위기 좋아!",
+            "romaja": "Joa, bunwigi joa!",
+            "japanese": "좋아, 분위기 좋아!",
+            "romaji": "Joa, bunwigi joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "How about Gangnam cafe?",
+            "korean": "강남 카페도 어때?",
+            "romaja": "Gangnam kapedo eottae?",
+            "japanese": "강남 카페도 어때?",
+            "romaji": "Gangnam kapedo eottae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s do both!",
+            "korean": "좋아, 둘 다 가자!",
+            "romaja": "Joa, dul da gaja!",
+            "japanese": "좋아, 둘 다 가자!",
+            "romaji": "Joa, dul da gaja!"
+          }
+        ]
+      }
     }
   ]
 }
