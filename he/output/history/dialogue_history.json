@@ -12399,6 +12399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T06:53:31.994423",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, what’s new?",
+            "target_text": "אהלן, מה חדש?",
+            "transliteration": "Ahlan, ma chadash?",
+            "japanese": "אהלן, מה חדש?",
+            "romaji": "Ahlan, ma chadash?"
+          },
+          {
+            "speaker": "B",
+            "english": "All sweet, thanks!",
+            "target_text": "הכל דבש, תודה!",
+            "transliteration": "Hakol dvash, toda!",
+            "japanese": "הכל דבש, תודה!",
+            "romaji": "Hakol dvash, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, same here.",
+            "target_text": "יופי, גם אצלי.",
+            "transliteration": "Yofi, gam etzli.",
+            "japanese": "יופי, גם אצלי.",
+            "romaji": "Yofi, gam etzli."
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, good day!",
+            "target_text": "יאללה, יום טוב!",
+            "transliteration": "Yalla, yom tov!",
+            "japanese": "יאללה, יום טוב!",
+            "romaji": "Yalla, yom tov!"
+          }
+        ]
+      }
     }
   ]
 }
