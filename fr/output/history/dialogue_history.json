@@ -11231,6 +11231,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T01:46:26.011293",
+      "dialogue": {
+        "topic": "Dinner at home",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is dinner ready?",
+            "target_text": "Salut, le dîner est prêt ?",
+            "japanese": "Salut, le dîner est prêt ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, almost ready!",
+            "target_text": "Oui, presque prêt !",
+            "japanese": "Oui, presque prêt !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do I set the table?",
+            "target_text": "Je mets la table ?",
+            "japanese": "Je mets la table ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thank you very much!",
+            "target_text": "Oui, merci beaucoup !",
+            "japanese": "Oui, merci beaucoup !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
