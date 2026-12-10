@@ -12639,6 +12639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T21:36:36.550684",
+      "dialogue": {
+        "topic": "Taxi to Beijing Station",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the taxi here?",
+            "chinese": "出租车来了吗？",
+            "pinyin": "Chū zū chē lái le ma?",
+            "japanese": "出租车来了吗？",
+            "romaji": "Chū zū chē lái le ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's here!",
+            "chinese": "来了！",
+            "pinyin": "Lái le!",
+            "japanese": "来了！",
+            "romaji": "Lái le!"
+          },
+          {
+            "speaker": "A",
+            "english": "To Beijing Station?",
+            "chinese": "去北京站吗？",
+            "pinyin": "Qù Běijīng Zhàn ma?",
+            "japanese": "去北京站吗？",
+            "romaji": "Qù Běijīng Zhàn ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, get in!",
+            "chinese": "可以，上车！",
+            "pinyin": "Kěyǐ, shàng chē!",
+            "japanese": "可以，上车！",
+            "romaji": "Kěyǐ, shàng chē!"
+          }
+        ]
+      }
     }
   ]
 }
