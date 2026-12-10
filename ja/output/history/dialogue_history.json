@@ -9983,6 +9983,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T06:47:15.418574",
+      "dialogue": {
+        "topic": "Hot Coffee and Sweet Cupcake",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the coffee hot?",
+            "japanese": "コーヒーは あついですか？",
+            "romaji": "Koohii wa atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's hot.",
+            "japanese": "はい、あついです。",
+            "romaji": "Hai, atsui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Have this too.",
+            "japanese": "これも どうぞ。",
+            "romaji": "Kore mo douzo."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! It's sweet.",
+            "japanese": "ありがとう！あまいです。",
+            "romaji": "Arigatou! Amai desu."
+          }
+        ]
+      }
     }
   ]
 }
