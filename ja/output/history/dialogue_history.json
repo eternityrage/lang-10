@@ -10015,6 +10015,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T11:16:06.125982",
+      "dialogue": {
+        "topic": "Work Break Snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, let’s rest.",
+            "japanese": "マグさん、やすみましょう。",
+            "romaji": "Magu-san, yasumimashou."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes. Coffee is hot.",
+            "japanese": "はい。コーヒーは あついです。",
+            "romaji": "Hai. Koohii wa atsui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "This is sweet.",
+            "japanese": "これは あまいです。",
+            "romaji": "Kore wa amai desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Nice. Let’s eat.",
+            "japanese": "いいですね。食べましょう。",
+            "romaji": "Ii desu ne. Tabemashou."
+          }
+        ]
+      }
     }
   ]
 }
