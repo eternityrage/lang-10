@@ -12479,6 +12479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T21:30:14.571690",
+      "dialogue": {
+        "topic": "Movie Date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to see a movie today?",
+            "korean": "오늘 영화 볼래요?",
+            "romaja": "Oneul yeonghwa bollaeyo?",
+            "japanese": "오늘 영화 볼래요?",
+            "romaji": "Oneul yeonghwa bollaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like that!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then, meet me tonight.",
+            "korean": "그럼, 저녁에 만나요.",
+            "romaja": "Geureom, jeonyeoge mannayo.",
+            "japanese": "그럼, 저녁에 만나요.",
+            "romaji": "Geureom, jeonyeoge mannayo."
+          },
+          {
+            "speaker": "B",
+            "english": "I feel so excited too!",
+            "korean": "저도 너무 설레요!",
+            "romaja": "Jeodo neomu seolleyo!",
+            "japanese": "저도 너무 설레요!",
+            "romaji": "Jeodo neomu seolleyo!"
+          }
+        ]
+      }
     }
   ]
 }
