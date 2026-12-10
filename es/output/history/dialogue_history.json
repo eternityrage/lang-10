@@ -11123,6 +11123,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T01:40:19.788339",
+      "dialogue": {
+        "topic": "Finding the metro line",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the metro?",
+            "target_text": "Hola, ¿dónde está el metro?",
+            "japanese": "Hola, ¿dónde está el metro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It is very close!",
+            "target_text": "¡Está muy cerca!",
+            "japanese": "¡Está muy cerca!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Which line do I need?",
+            "target_text": "¿Qué línea necesito?",
+            "japanese": "¿Qué línea necesito?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Line two.",
+            "target_text": "La línea dos.",
+            "japanese": "La línea dos.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
