@@ -11303,6 +11303,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T21:17:46.499928",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, does the U2 leave here?",
+            "target_text": "Entschuldigung, fährt die U2 hier?",
+            "japanese": "Entschuldigung, fährt die U2 hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, from platform two.",
+            "target_text": "Ja, gleich auf Gleis zwei.",
+            "japanese": "Ja, gleich auf Gleis zwei.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go downtown?",
+            "target_text": "Fährt sie zur Stadtmitte?",
+            "japanese": "Fährt sie zur Stadtmitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Exactly, only three stops.",
+            "target_text": "Genau, nur drei Stationen.",
+            "japanese": "Genau, nur drei Stationen.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
