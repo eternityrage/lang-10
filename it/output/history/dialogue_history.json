@@ -11195,6 +11195,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T07:18:12.718258",
+      "dialogue": {
+        "topic": "Pizza al taglio",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have pizza slices?",
+            "target_text": "Ciao, avete pizza al taglio?",
+            "japanese": "Ciao, avete pizza al taglio?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hot and delicious!",
+            "target_text": "Sì, calda e buonissima!",
+            "japanese": "Sì, calda e buonissima!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One slice, please.",
+            "target_text": "Una fetta, per favore.",
+            "japanese": "Una fetta, per favore.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, enjoy!",
+            "target_text": "Subito, buon appetito!",
+            "japanese": "Subito, buon appetito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
