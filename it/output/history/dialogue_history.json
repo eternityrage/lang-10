@@ -11267,6 +11267,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T21:23:59.726337",
+      "dialogue": {
+        "topic": "Train delay",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the train late?",
+            "target_text": "Ciao, il treno è in ritardo?",
+            "japanese": "Ciao, il treno è in ritardo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, only five minutes!",
+            "target_text": "Sì, solo cinque minuti!",
+            "japanese": "Sì, solo cinque minuti!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Perfect, thanks a lot.",
+            "target_text": "Perfetto, grazie mille.",
+            "japanese": "Perfetto, grazie mille.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You’re welcome, have a good trip!",
+            "target_text": "Prego, buon viaggio!",
+            "japanese": "Prego, buon viaggio!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
