@@ -11339,6 +11339,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T21:10:39.372847",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, where is the exit?",
+            "target_text": "Bonjour, où est la sortie ?",
+            "japanese": "Bonjour, où est la sortie ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It is right there!",
+            "target_text": "Elle est juste là !",
+            "japanese": "Elle est juste là !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, is it far?",
+            "target_text": "Merci, c'est loin ?",
+            "japanese": "Merci, c'est loin ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, two minutes on foot.",
+            "target_text": "Non, deux minutes à pied.",
+            "japanese": "Non, deux minutes à pied.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
