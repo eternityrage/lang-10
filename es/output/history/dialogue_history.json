@@ -11231,6 +11231,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T21:02:45.434606",
+      "dialogue": {
+        "topic": "Finding the elevator and exit in the metro",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there an elevator?",
+            "target_text": "Hola, ¿hay ascensor?",
+            "japanese": "Hola, ¿hay ascensor?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's over there.",
+            "target_text": "Sí, está allí.",
+            "japanese": "Sí, está allí.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And the exit?",
+            "target_text": "¿Y la salida?",
+            "japanese": "¿Y la salida?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's on the right.",
+            "target_text": "Está a la derecha.",
+            "japanese": "Está a la derecha.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
