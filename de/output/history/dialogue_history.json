@@ -11267,6 +11267,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-10T11:41:47.310260",
+      "dialogue": {
+        "topic": "Bakery & Bretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, fresh pretzels?",
+            "target_text": "Guten Morgen, frische Brezeln?",
+            "japanese": "Guten Morgen, frische Brezeln?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, warm and crispy!",
+            "target_text": "Ja, warm und knusprig!",
+            "japanese": "Ja, warm und knusprig!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, two please.",
+            "target_text": "Super, zwei bitte.",
+            "japanese": "Super, zwei bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, that is three euros.",
+            "target_text": "Gern, das macht drei Euro.",
+            "japanese": "Gern, das macht drei Euro.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
