@@ -10079,6 +10079,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T04:21:08.779341",
+      "dialogue": {
+        "topic": "Hot coffee slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you hot?",
+            "japanese": "マグ、あつい？",
+            "romaji": "Magu, atsui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, a little hot.",
+            "japanese": "うん、ちょっと あつい。",
+            "romaji": "Un, chotto atsui."
+          },
+          {
+            "speaker": "A",
+            "english": "Whoa, are you okay?",
+            "japanese": "やばい、だいじょうぶ？",
+            "romaji": "Yabai, daijoubu?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, I’m okay now!",
+            "japanese": "うん、もう だいじょうぶ！",
+            "romaji": "Un, mou daijoubu!"
+          }
+        ]
+      }
     }
   ]
 }
