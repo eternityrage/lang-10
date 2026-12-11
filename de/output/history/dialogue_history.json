@@ -11411,6 +11411,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T12:28:54.634362",
+      "dialogue": {
+        "topic": "Berlin tram stop",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the tram coming soon?",
+            "target_text": "Hallo, kommt die Tram bald?",
+            "japanese": "Hallo, kommt die Tram bald?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes!",
+            "target_text": "Ja, in zwei Minuten!",
+            "japanese": "Ja, in zwei Minuten!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, which line?",
+            "target_text": "Super, welche Linie?",
+            "japanese": "Super, welche Linie?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "The M10, perfect!",
+            "target_text": "Die M10, perfekt!",
+            "japanese": "Die M10, perfekt!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
