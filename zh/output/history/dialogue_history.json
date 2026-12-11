@@ -12759,6 +12759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T12:41:51.512055",
+      "dialogue": {
+        "topic": "Metro: Two Stops",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Go to the metro?",
+            "chinese": "去地铁吗？",
+            "pinyin": "Qù dìtiě ma?",
+            "japanese": "去地铁吗？",
+            "romaji": "Qù dìtiě ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go!",
+            "chinese": "去，走吧！",
+            "pinyin": "Qù, zǒu ba!",
+            "japanese": "去，走吧！",
+            "romaji": "Qù, zǒu ba!"
+          },
+          {
+            "speaker": "A",
+            "english": "How many stops?",
+            "chinese": "坐几站？",
+            "pinyin": "Zuò jǐ zhàn?",
+            "japanese": "坐几站？",
+            "romaji": "Zuò jǐ zhàn?"
+          },
+          {
+            "speaker": "B",
+            "english": "Two stops.",
+            "chinese": "两站到。",
+            "pinyin": "Liǎng zhàn dào.",
+            "japanese": "两站到。",
+            "romaji": "Liǎng zhàn dào."
+          }
+        ]
+      }
     }
   ]
 }
