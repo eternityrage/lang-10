@@ -11339,6 +11339,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T22:51:35.096153",
+      "dialogue": {
+        "topic": "Street slang greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all good?",
+            "target_text": "E aí, firmeza?",
+            "japanese": "E aí, firmeza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All good! And you?",
+            "target_text": "Firmeza! E você?",
+            "japanese": "Firmeza! E você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "All right. Let's walk?",
+            "target_text": "Tudo certo. Bora andar?",
+            "japanese": "Tudo certo. Bora andar?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go! To the square.",
+            "target_text": "Bora! Partiu pra praça.",
+            "japanese": "Bora! Partiu pra praça.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
