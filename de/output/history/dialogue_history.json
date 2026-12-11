@@ -11447,6 +11447,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T22:19:44.776575",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, platform three?",
+            "target_text": "Entschuldigung, Bahnsteig drei?",
+            "japanese": "Entschuldigung, Bahnsteig drei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, straight left!",
+            "target_text": "Ja, gleich links!",
+            "japanese": "Ja, gleich links!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does the U8 stop there?",
+            "target_text": "Fährt dort die U8?",
+            "japanese": "Fährt dort die U8?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, have a good trip!",
+            "target_text": "Ja, gute Fahrt!",
+            "japanese": "Ja, gute Fahrt!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
