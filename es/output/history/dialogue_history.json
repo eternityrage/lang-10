@@ -11303,6 +11303,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T08:40:29.534968",
+      "dialogue": {
+        "topic": "Música tranquila en la fiesta",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is there music at the party?",
+            "target_text": "¿Hay música en la fiesta?",
+            "japanese": "¿Hay música en la fiesta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good music!",
+            "target_text": "¡Sí, música muy buena!",
+            "japanese": "¡Sí, música muy buena!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we sit for a while?",
+            "target_text": "¿Nos sentamos un rato?",
+            "japanese": "¿Nos sentamos un rato?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, a chill party!",
+            "target_text": "¡Vale, fiesta tranquila!",
+            "japanese": "¡Vale, fiesta tranquila!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
