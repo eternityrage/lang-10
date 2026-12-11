@@ -11303,6 +11303,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T12:54:52.373848",
+      "dialogue": {
+        "topic": "Sorvete com amigo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want ice cream today?",
+            "target_text": "Oi, quer sorvete hoje?",
+            "japanese": "Oi, quer sorvete hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I do, so delicious!",
+            "target_text": "Quero sim, que delícia!",
+            "japanese": "Quero sim, que delícia!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Chocolate or strawberry?",
+            "target_text": "Chocolate ou morango?",
+            "japanese": "Chocolate ou morango?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Chocolate, my favorite!",
+            "target_text": "Chocolate, meu favorito!",
+            "japanese": "Chocolate, meu favorito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
