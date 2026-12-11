@@ -12479,6 +12479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T05:12:21.237587",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we walk?",
+            "russian": "Привет, пойдём гулять?",
+            "translit": "Privet, poydyom gulyat?",
+            "japanese": "Привет, пойдём гулять?",
+            "romaji": "Privet, poydyom gulyat?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is beautiful outside!",
+            "russian": "Да, на улице красиво!",
+            "translit": "Da, na ulitse krasivo!",
+            "japanese": "Да, на улице красиво!",
+            "romaji": "Da, na ulitse krasivo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Cold or okay?",
+            "russian": "Холодно или нормально?",
+            "translit": "Kholodno ili normalno?",
+            "japanese": "Холодно или нормально?",
+            "romaji": "Kholodno ili normalno?"
+          },
+          {
+            "speaker": "B",
+            "english": "Cold, but fun!",
+            "russian": "Холодно, но весело!",
+            "translit": "Kholodno, no veselo!",
+            "japanese": "Холодно, но весело!",
+            "romaji": "Kholodno, no veselo!"
+          }
+        ]
+      }
     }
   ]
 }
