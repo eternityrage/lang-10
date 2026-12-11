@@ -11231,6 +11231,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T05:18:55.308000",
+      "dialogue": {
+        "topic": "Street greeting with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, bro! All good?",
+            "target_text": "Fala, mano! Na paz?",
+            "japanese": "Fala, mano! Na paz?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All good! I’m chill.",
+            "target_text": "Na paz! Tô de boa.",
+            "japanese": "Na paz! Tô de boa.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Want to hang out?",
+            "target_text": "Bora dar um rolê?",
+            "japanese": "Bora dar um rolê?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go, right now!",
+            "target_text": "Bora, partiu agora!",
+            "japanese": "Bora, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
