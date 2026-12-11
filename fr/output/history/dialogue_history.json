@@ -11483,6 +11483,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T22:13:07.722425",
+      "dialogue": {
+        "topic": "Parisian Cafe & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one pain au chocolat?",
+            "target_text": "Bonjour, un pain au chocolat ?",
+            "japanese": "Bonjour, un pain au chocolat ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good choice!",
+            "target_text": "Oui, très bon choix !",
+            "japanese": "Oui, très bon choix !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it warm?",
+            "target_text": "Il est chaud ?",
+            "japanese": "Il est chaud ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh from the oven.",
+            "target_text": "Oui, juste sorti du four.",
+            "japanese": "Oui, juste sorti du four.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
