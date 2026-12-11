@@ -12639,6 +12639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T22:00:16.945607",
+      "dialogue": {
+        "topic": "Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are the strawberries sweet?",
+            "target_text": "היי, התותים מתוקים?",
+            "transliteration": "Hi, ha-tutim metukim?",
+            "japanese": "היי, התותים מתוקים?",
+            "romaji": "Hi, ha-tutim metukim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very sweet!",
+            "target_text": "כן, מאוד מתוקים!",
+            "transliteration": "Ken, me'od metukim!",
+            "japanese": "כן, מאוד מתוקים!",
+            "romaji": "Ken, me'od metukim!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is a box?",
+            "target_text": "כמה עולה קופסה?",
+            "transliteration": "Kama ola kufsa?",
+            "japanese": "כמה עולה קופסה?",
+            "romaji": "Kama ola kufsa?"
+          },
+          {
+            "speaker": "B",
+            "english": "Twenty shekels, please.",
+            "target_text": "עשרים שקל, בבקשה.",
+            "transliteration": "Esrim shekel, bevakasha.",
+            "japanese": "עשרים שקל, בבקשה.",
+            "romaji": "Esrim shekel, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
