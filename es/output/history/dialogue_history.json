@@ -11267,6 +11267,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T04:33:54.532807",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are there churros today?",
+            "target_text": "Hola, ¿hay churros hoy?",
+            "japanese": "Hola, ¿hay churros hoy?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are delicious!",
+            "target_text": "¡Sí, están muy ricos!",
+            "japanese": "¡Sí, están muy ricos!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want two, please.",
+            "target_text": "Quiero dos, por favor.",
+            "japanese": "Quiero dos, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, right now.",
+            "target_text": "Perfecto, ahora mismo.",
+            "japanese": "Perfecto, ahora mismo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
