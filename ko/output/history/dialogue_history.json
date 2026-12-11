@@ -12519,6 +12519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T04:59:36.562460",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we shop in Myeongdong?",
+            "korean": "명동 쇼핑 갈까요?",
+            "romaja": "Myeongdong syoping galkkayo?",
+            "japanese": "명동 쇼핑 갈까요?",
+            "romaji": "Myeongdong syoping galkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds great!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "How is this bag?",
+            "korean": "이 가방 어때요?",
+            "romaja": "I gabang eottaeyo?",
+            "japanese": "이 가방 어때요?",
+            "romaji": "I gabang eottaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow, so pretty!",
+            "korean": "와, 너무 예뻐요!",
+            "romaja": "Wa, neomu yeppeoyo!",
+            "japanese": "와, 너무 예뻐요!",
+            "romaji": "Wa, neomu yeppeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
