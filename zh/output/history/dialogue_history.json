@@ -12719,6 +12719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T09:11:37.476229",
+      "dialogue": {
+        "topic": "Night Market Street Food",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What is this?",
+            "chinese": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "japanese": "这是什么？",
+            "romaji": "Zhè shì shénme?"
+          },
+          {
+            "speaker": "B",
+            "english": "This is a meat skewer!",
+            "chinese": "这是肉串！",
+            "pinyin": "Zhè shì ròu chuàn!",
+            "japanese": "这是肉串！",
+            "romaji": "Zhè shì ròu chuàn!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want one?",
+            "chinese": "要一个吗？",
+            "pinyin": "Yào yí ge ma?",
+            "japanese": "要一个吗？",
+            "romaji": "Yào yí ge ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, so good!",
+            "chinese": "好，真香！",
+            "pinyin": "Hǎo, zhēn xiāng!",
+            "japanese": "好，真香！",
+            "romaji": "Hǎo, zhēn xiāng!"
+          }
+        ]
+      }
     }
   ]
 }
