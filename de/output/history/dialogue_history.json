@@ -11375,6 +11375,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T08:52:44.997423",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, nice to see you!",
+            "target_text": "Hallo, schön dich zu sehen!",
+            "japanese": "Hallo, schön dich zu sehen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Nice to see you too!",
+            "target_text": "Schön, dich auch zu sehen!",
+            "japanese": "Schön, dich auch zu sehen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go in together?",
+            "target_text": "Gehen wir zusammen rein?",
+            "japanese": "Gehen wir zusammen rein?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
