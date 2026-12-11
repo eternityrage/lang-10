@@ -12599,6 +12599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T22:45:11.695875",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we walk?",
+            "russian": "Привет, пойдём гулять?",
+            "translit": "Privet, poydyom gulyat'?",
+            "japanese": "Привет, пойдём гулять?",
+            "romaji": "Privet, poydyom gulyat'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the weather is nice!",
+            "russian": "Да, погода хорошая!",
+            "translit": "Da, pogoda khoroshaya!",
+            "japanese": "Да, погода хорошая!",
+            "romaji": "Da, pogoda khoroshaya!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you not cold?",
+            "russian": "Тебе не холодно?",
+            "translit": "Tebe ne kholodno?",
+            "japanese": "Тебе не холодно?",
+            "romaji": "Tebe ne kholodno?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, let's go to the park!",
+            "russian": "Нет, идём в парк!",
+            "translit": "Net, idyom v park!",
+            "japanese": "Нет, идём в парк!",
+            "romaji": "Net, idyom v park!"
+          }
+        ]
+      }
     }
   ]
 }
