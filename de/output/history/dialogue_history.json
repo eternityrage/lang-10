@@ -11339,6 +11339,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T04:46:14.762965",
+      "dialogue": {
+        "topic": "Berlin tram to Alexanderplatz",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the tram coming soon?",
+            "target_text": "Kommt die Tram bald?",
+            "japanese": "Kommt die Tram bald?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes!",
+            "target_text": "Ja, in zwei Minuten!",
+            "japanese": "Ja, in zwei Minuten!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, does it go to Alex?",
+            "target_text": "Super, fährt sie zum Alex?",
+            "japanese": "Super, fährt sie zum Alex?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hop on!",
+            "target_text": "Ja, steig ein!",
+            "japanese": "Ja, steig ein!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
