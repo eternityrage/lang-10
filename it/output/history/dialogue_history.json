@@ -11339,6 +11339,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T08:58:55.819474",
+      "dialogue": {
+        "topic": "Sweet Compliments - Sweet Voice",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you singing?",
+            "target_text": "Ciao, canti tu?",
+            "japanese": "Ciao, canti tu?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks! I like it.",
+            "target_text": "Sì, grazie! Mi piace.",
+            "japanese": "Sì, grazie! Mi piace.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You have a sweet voice.",
+            "target_text": "Hai una voce dolce.",
+            "japanese": "Hai una voce dolce.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, how nice!",
+            "target_text": "Grazie, che bello!",
+            "japanese": "Grazie, che bello!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
