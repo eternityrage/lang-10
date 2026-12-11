@@ -10143,6 +10143,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T12:00:25.478500",
+      "dialogue": {
+        "topic": "Quiet coffee break",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, break now?",
+            "japanese": "マグさん、いま やすみですか？",
+            "romaji": "Magu-san, ima yasumi desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes. Coffee, please.",
+            "japanese": "はい。コーヒーを どうぞ。",
+            "romaji": "Hai. Koohii o douzo."
+          },
+          {
+            "speaker": "A",
+            "english": "This desk is quiet.",
+            "japanese": "この つくえ、しずかです。",
+            "romaji": "Kono tsukue, shizuka desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Nice. Let's rest.",
+            "japanese": "いいですね。やすみましょう。",
+            "romaji": "Ii desu ne. Yasumimashou."
+          }
+        ]
+      }
     }
   ]
 }
