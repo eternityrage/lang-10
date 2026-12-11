@@ -10111,6 +10111,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T08:27:53.895494",
+      "dialogue": {
+        "topic": "Anime Quotes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, don't give up!",
+            "japanese": "マグ、あきらめないで！",
+            "romaji": "Magu, akiramenai de!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I am okay.",
+            "japanese": "はい！だいじょうぶです。",
+            "romaji": "Hai! Daijoubu desu."
+          },
+          {
+            "speaker": "A",
+            "english": "We are friends.",
+            "japanese": "わたしたちは ともだちです。",
+            "romaji": "Watashitachi wa tomodachi desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Let's win together!",
+            "japanese": "いっしょに かちましょう！",
+            "romaji": "Issho ni kachimashou!"
+          }
+        ]
+      }
     }
   ]
 }
