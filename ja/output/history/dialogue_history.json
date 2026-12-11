@@ -10175,6 +10175,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T21:53:56.811614",
+      "dialogue": {
+        "topic": "Cute confession",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, I like you.",
+            "japanese": "マグさん、すきです。",
+            "romaji": "Magu-san, suki desu."
+          },
+          {
+            "speaker": "B",
+            "english": "I like you too.",
+            "japanese": "ぼくも すきです。",
+            "romaji": "Boku mo suki desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we have a date?",
+            "japanese": "デート しませんか？",
+            "romaji": "Deeto shimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I'm happy!",
+            "japanese": "はい、うれしいです！",
+            "romaji": "Hai, ureshii desu!"
+          }
+        ]
+      }
     }
   ]
 }
