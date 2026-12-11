@@ -12599,6 +12599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T12:06:57.758234",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, what's up?",
+            "target_text": "היי, מה קורה?",
+            "transliteration": "Hai, ma kore?",
+            "japanese": "היי, מה קורה?",
+            "romaji": "Hai, ma kore?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, thanks, all good!",
+            "target_text": "מעולה, תודה, הכול סבבה!",
+            "transliteration": "Me'ule, toda, hakol sababa!",
+            "japanese": "מעולה, תודה, הכול סבבה!",
+            "romaji": "Me'ule, toda, hakol sababa!"
+          },
+          {
+            "speaker": "A",
+            "english": "So fun to see you!",
+            "target_text": "איזה כיף לראות אותך!",
+            "transliteration": "Eize kef lir'ot otkha!",
+            "japanese": "איזה כיף לראות אותך!",
+            "romaji": "Eize kef lir'ot otkha!"
+          },
+          {
+            "speaker": "B",
+            "english": "You too, bye!",
+            "target_text": "גם אותך, יאללה ביי!",
+            "transliteration": "Gam otkha, yalla bye!",
+            "japanese": "גם אותך, יאללה ביי!",
+            "romaji": "Gam otkha, yalla bye!"
+          }
+        ]
+      }
     }
   ]
 }
