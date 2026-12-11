@@ -12599,6 +12599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T22:32:31.864055",
+      "dialogue": {
+        "topic": "Subway & Convenience Store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the convenience store?",
+            "korean": "편의점은 어디에 있어요?",
+            "romaja": "Pyeonuijeomeun eodie isseoyo?",
+            "japanese": "편의점은 어디에 있어요?",
+            "romaji": "Pyeonuijeomeun eodie isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, inside the station!",
+            "korean": "네, 역 안에 있어요!",
+            "romaja": "Ne, yeok ane isseoyo!",
+            "japanese": "네, 역 안에 있어요!",
+            "romaji": "Ne, yeok ane isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do they sell water there?",
+            "korean": "거기 물도 팔아요?",
+            "romaja": "Geogi muldo parayo?",
+            "japanese": "거기 물도 팔아요?",
+            "romaji": "Geogi muldo parayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is right there!",
+            "korean": "네, 바로 저기예요!",
+            "romaja": "Ne, baro jeogiyeyo!",
+            "japanese": "네, 바로 저기예요!",
+            "romaji": "Ne, baro jeogiyeyo!"
+          }
+        ]
+      }
     }
   ]
 }
