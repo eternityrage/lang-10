@@ -12679,6 +12679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-11T05:05:57.541528",
+      "dialogue": {
+        "topic": "Night Market Street Food",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What is this?",
+            "chinese": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "japanese": "这是什么？",
+            "romaji": "Zhè shì shénme?"
+          },
+          {
+            "speaker": "B",
+            "english": "Grilled corn!",
+            "chinese": "烤玉米！",
+            "pinyin": "Kǎo yùmǐ!",
+            "japanese": "烤玉米！",
+            "romaji": "Kǎo yùmǐ!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it tasty?",
+            "chinese": "好吃吗？",
+            "pinyin": "Hǎochī ma?",
+            "japanese": "好吃吗？",
+            "romaji": "Hǎochī ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very tasty!",
+            "chinese": "很好吃！",
+            "pinyin": "Hěn hǎochī!",
+            "japanese": "很好吃！",
+            "romaji": "Hěn hǎochī!"
+          }
+        ]
+      }
     }
   ]
 }
