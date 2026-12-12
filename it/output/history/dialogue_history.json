@@ -11447,6 +11447,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:39:22.280603",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you make pizza?",
+            "target_text": "Ciao, fate la pizza?",
+            "japanese": "Ciao, fate la pizza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good!",
+            "target_text": "Sì, molto buona!",
+            "japanese": "Sì, molto buona!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One with mushrooms, please.",
+            "target_text": "Una ai funghi, grazie.",
+            "japanese": "Una ai funghi, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, with pleasure!",
+            "target_text": "Subito, con piacere!",
+            "japanese": "Subito, con piacere!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
