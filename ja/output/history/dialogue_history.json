@@ -10207,6 +10207,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:07:40.905978",
+      "dialogue": {
+        "topic": "Finding the Train Station",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, where is the station?",
+            "japanese": "マグさん、えきはどこですか？",
+            "romaji": "Magu-san, eki wa doko desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is over there.",
+            "japanese": "あそこです。",
+            "romaji": "Asoko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is the train soon?",
+            "japanese": "でんしゃはすぐですか？",
+            "romaji": "Densha wa sugu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in five minutes.",
+            "japanese": "はい、あとごふんです。",
+            "romaji": "Hai, ato go-fun desu."
+          }
+        ]
+      }
     }
   ]
 }
