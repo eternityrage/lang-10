@@ -12959,6 +12959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T21:23:36.215761",
+      "dialogue": {
+        "topic": "Night Market Skewers",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What is this?",
+            "chinese": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "japanese": "这是什么？",
+            "romaji": "Zhè shì shénme?"
+          },
+          {
+            "speaker": "B",
+            "english": "Skewers! Yummy!",
+            "chinese": "烤串！好吃！",
+            "pinyin": "Kǎochuàn! Hǎochī!",
+            "japanese": "烤串！好吃！",
+            "romaji": "Kǎochuàn! Hǎochī!"
+          },
+          {
+            "speaker": "A",
+            "english": "I want one.",
+            "chinese": "我要一个。",
+            "pinyin": "Wǒ yào yí ge.",
+            "japanese": "我要一个。",
+            "romaji": "Wǒ yào yí ge."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, here you go!",
+            "chinese": "好，给你！",
+            "pinyin": "Hǎo, gěi nǐ!",
+            "japanese": "好，给你！",
+            "romaji": "Hǎo, gěi nǐ!"
+          }
+        ]
+      }
     }
   ]
 }
