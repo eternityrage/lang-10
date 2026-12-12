@@ -12919,6 +12919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T13:01:48.315131",
+      "dialogue": {
+        "topic": "Morning Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Drink coffee?",
+            "chinese": "喝咖啡吗？",
+            "pinyin": "Hē kāfēi ma?",
+            "japanese": "喝咖啡吗？",
+            "romaji": "Hē kāfēi ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I’ll drink!",
+            "chinese": "好，我喝！",
+            "pinyin": "Hǎo, wǒ hē!",
+            "japanese": "好，我喝！",
+            "romaji": "Hǎo, wǒ hē!"
+          },
+          {
+            "speaker": "A",
+            "english": "Add sugar?",
+            "chinese": "加糖吗？",
+            "pinyin": "Jiā táng ma?",
+            "japanese": "加糖吗？",
+            "romaji": "Jiā táng ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "No sugar.",
+            "chinese": "不加糖。",
+            "pinyin": "Bù jiā táng.",
+            "japanese": "不加糖。",
+            "romaji": "Bù jiā táng."
+          }
+        ]
+      }
     }
   ]
 }
