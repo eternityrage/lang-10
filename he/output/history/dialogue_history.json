@@ -12799,6 +12799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T20:46:39.329025",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, can I have small hummus?",
+            "target_text": "שלום, אפשר חומוס קטן?",
+            "transliteration": "Shalom, efshar hummus katan?",
+            "japanese": "שלום, אפשר חומוס קטן?",
+            "romaji": "Shalom, efshar hummus katan?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly, of course!",
+            "target_text": "כן, בשמחה, כמובן!",
+            "transliteration": "Ken, besimcha, kamuvan!",
+            "japanese": "כן, בשמחה, כמובן!",
+            "romaji": "Ken, besimcha, kamuvan!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is there also warm pita?",
+            "target_text": "יש גם פיתה חמה?",
+            "transliteration": "Yesh gam pita chama?",
+            "japanese": "יש גם פיתה חמה?",
+            "romaji": "Yesh gam pita chama?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, enjoy, friend!",
+            "target_text": "כן, בתיאבון, חבר!",
+            "transliteration": "Ken, bete'avon, chaver!",
+            "japanese": "כן, בתיאבון, חבר!",
+            "romaji": "Ken, bete'avon, chaver!"
+          }
+        ]
+      }
     }
   ]
 }
