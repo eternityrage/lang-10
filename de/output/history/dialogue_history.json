@@ -11555,6 +11555,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T12:43:25.489864",
+      "dialogue": {
+        "topic": "Bier und Brezel bestellen",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one beer, please?",
+            "target_text": "Hallo, ein Bier bitte?",
+            "japanese": "Hallo, ein Bier bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, small or large?",
+            "target_text": "Gerne, klein oder groß?",
+            "japanese": "Gerne, klein oder groß?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Large, and a pretzel.",
+            "target_text": "Groß, und eine Brezel.",
+            "japanese": "Groß, und eine Brezel.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Coming right up, cheers!",
+            "target_text": "Kommt sofort, zum Wohl!",
+            "japanese": "Kommt sofort, zum Wohl!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
