@@ -12839,6 +12839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:51:47.695030",
+      "dialogue": {
+        "topic": "Ordering Milk Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have milk tea?",
+            "chinese": "有奶茶吗？",
+            "pinyin": "Yǒu nǎichá ma?",
+            "japanese": "有奶茶吗？",
+            "romaji": "Yǒu nǎichá ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes!",
+            "chinese": "有的呀！",
+            "pinyin": "Yǒu de ya!",
+            "japanese": "有的呀！",
+            "romaji": "Yǒu de ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "I want one cup.",
+            "chinese": "我要一杯。",
+            "pinyin": "Wǒ yào yì bēi.",
+            "japanese": "我要一杯。",
+            "romaji": "Wǒ yào yì bēi."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, thanks!",
+            "chinese": "好的，谢谢！",
+            "pinyin": "Hǎo de, xièxie!",
+            "japanese": "好的，谢谢！",
+            "romaji": "Hǎo de, xièxie!"
+          }
+        ]
+      }
     }
   ]
 }
