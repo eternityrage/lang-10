@@ -11519,6 +11519,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T09:07:09.031491",
+      "dialogue": {
+        "topic": "Morning Greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, Anna!",
+            "target_text": "Guten Morgen, Anna!",
+            "japanese": "Guten Morgen, Anna!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Good morning! Nice to see you!",
+            "target_text": "Guten Morgen! Schön, dich zu sehen!",
+            "japanese": "Guten Morgen! Schön, dich zu sehen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Did you sleep well?",
+            "target_text": "Hast du gut geschlafen?",
+            "japanese": "Hast du gut geschlafen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks. See you later!",
+            "target_text": "Ja, danke. Bis später!",
+            "japanese": "Ja, danke. Bis später!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
