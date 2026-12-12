@@ -12639,6 +12639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:45:26.034796",
+      "dialogue": {
+        "topic": "Spicy Tteokbokki",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you like spicy tteokbokki?",
+            "korean": "매운 떡볶이 좋아해요?",
+            "romaja": "Maeun tteokbokki joahaeyo?",
+            "japanese": "매운 떡볶이 좋아해요?",
+            "romaji": "Maeun tteokbokki joahaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really love it!",
+            "korean": "네, 떡볶이 정말 좋아해요!",
+            "romaja": "Ne, tteokbokki jeongmal joahaeyo!",
+            "japanese": "네, 떡볶이 정말 좋아해요!",
+            "romaji": "Ne, tteokbokki jeongmal joahaeyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then let’s buy some.",
+            "korean": "그럼 같이 사요.",
+            "romaja": "Geureom gachi sayo.",
+            "japanese": "그럼 같이 사요.",
+            "romaji": "Geureom gachi sayo."
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s eat now!",
+            "korean": "좋아요, 지금 먹어요!",
+            "romaja": "Joayo, jigeum meogeoyo!",
+            "japanese": "좋아요, 지금 먹어요!",
+            "romaji": "Joayo, jigeum meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
