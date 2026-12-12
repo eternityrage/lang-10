@@ -11591,6 +11591,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T21:05:12.689117",
+      "dialogue": {
+        "topic": "Asking for water politely",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have water?",
+            "target_text": "Entschuldigung, haben Sie Wasser?",
+            "japanese": "Entschuldigung, haben Sie Wasser?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course. Here you go.",
+            "target_text": "Ja, natürlich, bitte sehr.",
+            "japanese": "Ja, natürlich, bitte sehr.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much does the water cost?",
+            "target_text": "Was kostet das Wasser?",
+            "japanese": "Was kostet das Wasser?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "That costs two euros.",
+            "target_text": "Das kostet zwei Euro.",
+            "japanese": "Das kostet zwei Euro.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
