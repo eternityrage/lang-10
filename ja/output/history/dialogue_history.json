@@ -10303,6 +10303,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T20:40:16.036987",
+      "dialogue": {
+        "topic": "Quiet Desk Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this seat okay?",
+            "japanese": "マグ、この せき、いいですか？",
+            "romaji": "Magu, kono seki, ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is quiet.",
+            "japanese": "はい、しずかです。",
+            "romaji": "Hai, shizuka desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Let’s work slowly.",
+            "japanese": "ゆっくり はたらきましょう。",
+            "romaji": "Yukkuri hatarakimashou."
+          },
+          {
+            "speaker": "B",
+            "english": "And drink coffee.",
+            "japanese": "そして、コーヒーを のみましょう。",
+            "romaji": "Soshite, koohii o nomimashou."
+          }
+        ]
+      }
     }
   ]
 }
