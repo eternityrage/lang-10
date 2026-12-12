@@ -10239,6 +10239,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T08:42:04.300852",
+      "dialogue": {
+        "topic": "Tiny star sprinkles",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, look!",
+            "japanese": "マグ、見て！",
+            "romaji": "Magu, mite!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow, so cute!",
+            "japanese": "わあ、とても かわいい！",
+            "romaji": "Waa, totemo kawaii!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are these stars?",
+            "japanese": "これ、ほしですか？",
+            "romaji": "Kore, hoshi desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, tiny stars!",
+            "japanese": "はい、小さい ほしです！",
+            "romaji": "Hai, chiisai hoshi desu!"
+          }
+        ]
+      }
     }
   ]
 }
