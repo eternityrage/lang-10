@@ -11555,6 +11555,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T21:11:15.812255",
+      "dialogue": {
+        "topic": "Sweet Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you look great today!",
+            "target_text": "Ciao, stai benissimo oggi!",
+            "japanese": "Ciao, stai benissimo oggi!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, I’m happy!",
+            "target_text": "Grazie, sono felice!",
+            "japanese": "Grazie, sono felice!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Blue looks good on you.",
+            "target_text": "Il blu ti sta bene.",
+            "japanese": "Il blu ti sta bene.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You are very sweet!",
+            "target_text": "Sei molto dolce!",
+            "japanese": "Sei molto dolce!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
