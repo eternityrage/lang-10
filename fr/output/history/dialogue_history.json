@@ -11555,6 +11555,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T09:00:39.626815",
+      "dialogue": {
+        "topic": "Greeting a neighbor",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you live here?",
+            "target_text": "Bonjour, vous habitez ici ?",
+            "japanese": "Bonjour, vous habitez ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right there!",
+            "target_text": "Oui, juste là !",
+            "japanese": "Oui, juste là !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Me too, nice to meet you!",
+            "target_text": "Moi aussi, enchanté !",
+            "japanese": "Moi aussi, enchanté !",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, see you soon!",
+            "target_text": "Super, à bientôt !",
+            "japanese": "Super, à bientôt !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
