@@ -11519,6 +11519,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:26:33.533236",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are you looking for the station?",
+            "target_text": "Bonjour, vous cherchez la gare ?",
+            "japanese": "Bonjour, vous cherchez la gare ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thank you very much!",
+            "target_text": "Oui, merci beaucoup !",
+            "japanese": "Oui, merci beaucoup !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It’s straight ahead.",
+            "target_text": "C’est tout droit.",
+            "japanese": "C’est tout droit.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, have a nice day!",
+            "target_text": "Super, bonne journée !",
+            "japanese": "Super, bonne journée !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
