@@ -12719,6 +12719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T13:07:58.170737",
+      "dialogue": {
+        "topic": "Buying water at a convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have water?",
+            "russian": "У вас есть вода?",
+            "translit": "U vas yest' voda?",
+            "japanese": "У вас есть вода?",
+            "romaji": "U vas yest' voda?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, water is here!",
+            "russian": "Да, вода вот здесь!",
+            "translit": "Da, voda vot zdes'!",
+            "japanese": "Да, вода вот здесь!",
+            "romaji": "Da, voda vot zdes'!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is one bottle?",
+            "russian": "Сколько стоит одна бутылка?",
+            "translit": "Skol'ko stoit odna butylka?",
+            "japanese": "Сколько стоит одна бутылка?",
+            "romaji": "Skol'ko stoit odna butylka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only fifty rubles.",
+            "russian": "Всего пятьдесят рублей.",
+            "translit": "Vsego pyat'desyat rubley.",
+            "japanese": "Всего пятьдесят рублей.",
+            "romaji": "Vsego pyat'desyat rubley."
+          }
+        ]
+      }
     }
   ]
 }
