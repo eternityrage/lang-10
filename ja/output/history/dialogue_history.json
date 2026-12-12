@@ -10271,6 +10271,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T12:18:39.000802",
+      "dialogue": {
+        "topic": "Coffee break",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, break time?",
+            "japanese": "マグさん、やすみですか？",
+            "romaji": "Magu-san, yasumi desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, break time.",
+            "japanese": "はい、やすみです。",
+            "romaji": "Hai, yasumi desu."
+          },
+          {
+            "speaker": "A",
+            "english": "May I sit here?",
+            "japanese": "ここ、いいですか？",
+            "romaji": "Koko, ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, dōzo."
+          }
+        ]
+      }
     }
   ]
 }
