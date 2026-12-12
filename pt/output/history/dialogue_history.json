@@ -11483,6 +11483,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T21:36:08.088800",
+      "dialogue": {
+        "topic": "Street greeting: Fala, gente boa",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, good person, all good?",
+            "target_text": "Fala, gente boa, beleza?",
+            "japanese": "Fala, gente boa, beleza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Hey, all great!",
+            "target_text": "Opa, tudo jóia!",
+            "japanese": "Opa, tudo jóia!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Long time, right?",
+            "target_text": "Quanto tempo, né?",
+            "japanese": "Quanto tempo, né?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s chat a little!",
+            "target_text": "Bora conversar um pouco!",
+            "japanese": "Bora conversar um pouco!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
