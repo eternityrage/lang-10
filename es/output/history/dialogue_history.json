@@ -11411,6 +11411,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:20:16.130255",
+      "dialogue": {
+        "topic": "Buying bread at the market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how much is the bread?",
+            "target_text": "Hola, ¿cuánto cuesta el pan?",
+            "japanese": "Hola, ¿cuánto cuesta el pan?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two euros!",
+            "target_text": "¡Solo dos euros!",
+            "japanese": "¡Solo dos euros!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one, please.",
+            "target_text": "Quiero uno, por favor.",
+            "japanese": "Quiero uno, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here you go!",
+            "target_text": "¡Claro, aquí tienes!",
+            "japanese": "¡Claro, aquí tienes!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
