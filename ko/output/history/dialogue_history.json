@@ -12759,6 +12759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T21:17:18.446949",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How is this hat?",
+            "korean": "이 모자 어때요?",
+            "romaja": "I moja eottaeyo?",
+            "japanese": "이 모자 어때요?",
+            "romaji": "I moja eottaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow, it's really cute!",
+            "korean": "와, 정말 귀여워요!",
+            "romaja": "Wa, jeongmal gwiyeowoyo!",
+            "japanese": "와, 정말 귀여워요!",
+            "romaji": "Wa, jeongmal gwiyeowoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Does it suit me?",
+            "korean": "저한테 잘 어울려요?",
+            "romaja": "Jeohante jal eoullyeoyo?",
+            "japanese": "저한테 잘 어울려요?",
+            "romaji": "Jeohante jal eoullyeoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, buy it now!",
+            "korean": "네, 바로 사요!",
+            "romaja": "Ne, baro sayo!",
+            "japanese": "네, 바로 사요!",
+            "romaji": "Ne, baro sayo!"
+          }
+        ]
+      }
     }
   ]
 }
