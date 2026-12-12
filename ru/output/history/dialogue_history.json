@@ -12679,6 +12679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T09:32:25.558223",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello! Is the bread fresh?",
+            "russian": "Здравствуйте! Хлеб свежий?",
+            "translit": "Zdravstvuyte! Khleb svezhiy?",
+            "japanese": "Здравствуйте! Хлеб свежий?",
+            "romaji": "Zdravstvuyte! Khleb svezhiy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the bread is very fresh!",
+            "russian": "Да, хлеб очень свежий!",
+            "translit": "Da, khleb ochen svezhiy!",
+            "japanese": "Да, хлеб очень свежий!",
+            "romaji": "Da, khleb ochen svezhiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Give me one loaf, please.",
+            "russian": "Дайте один батон, пожалуйста.",
+            "translit": "Dayte odin baton, pozhaluysta.",
+            "japanese": "Дайте один батон, пожалуйста.",
+            "romaji": "Dayte odin baton, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Of course! Here is your loaf.",
+            "russian": "Конечно! Вот ваш батон.",
+            "translit": "Konechno! Vot vash baton.",
+            "japanese": "Конечно! Вот ваш батон.",
+            "romaji": "Konechno! Vot vash baton."
+          }
+        ]
+      }
     }
   ]
 }
