@@ -11519,6 +11519,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T12:49:30.574784",
+      "dialogue": {
+        "topic": "Florence walk to the Duomo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the Duomo?",
+            "target_text": "Ciao, dov'è il Duomo?",
+            "japanese": "Ciao, dov'è il Duomo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's very close!",
+            "target_text": "È molto vicino!",
+            "japanese": "È molto vicino!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go on foot?",
+            "target_text": "Andiamo a piedi?",
+            "japanese": "Andiamo a piedi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, what a lovely walk!",
+            "target_text": "Sì, che bella passeggiata!",
+            "japanese": "Sì, che bella passeggiata!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
