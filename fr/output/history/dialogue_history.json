@@ -11627,6 +11627,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T20:59:03.742192",
+      "dialogue": {
+        "topic": "Flirting: a coffee invitation",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, I like your voice.",
+            "target_text": "Salut, j'aime ta voix.",
+            "japanese": "Salut, j'aime ta voix.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Oh, thank you very much!",
+            "target_text": "Oh, merci beaucoup !",
+            "japanese": "Oh, merci beaucoup !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A coffee together?",
+            "target_text": "Un café ensemble ?",
+            "japanese": "Un café ensemble ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
