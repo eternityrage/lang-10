@@ -12679,6 +12679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:13:59.025769",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, hummus with pita?",
+            "target_text": "שלום, חומוס עם פיתה?",
+            "transliteration": "Shalom, khumus im pita?",
+            "japanese": "שלום, חומוס עם פיתה?",
+            "romaji": "Shalom, khumus im pita?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, happily, it's tasty!",
+            "target_text": "כן, בשמחה, זה טעים!",
+            "transliteration": "Ken, besimcha, ze ta'im!",
+            "japanese": "כן, בשמחה, זה טעים!",
+            "romaji": "Ken, besimcha, ze ta'im!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I also have hot sauce?",
+            "target_text": "אפשר גם חריף קטן?",
+            "transliteration": "Efshar gam kharif katan?",
+            "japanese": "אפשר גם חריף קטן?",
+            "romaji": "Efshar gam kharif katan?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is hot sauce.",
+            "target_text": "בטח, הנה חריף קטן.",
+            "transliteration": "Betakh, hine kharif katan.",
+            "japanese": "בטח, הנה חריף קטן.",
+            "romaji": "Betakh, hine kharif katan."
+          }
+        ]
+      }
     }
   ]
 }
