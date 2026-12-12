@@ -11411,6 +11411,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T09:38:53.128629",
+      "dialogue": {
+        "topic": "Street slang greeting: rolê",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What's up, all good?",
+            "target_text": "E aí, firmeza?",
+            "japanese": "E aí, firmeza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm good, thanks!",
+            "target_text": "Tô firme, valeu!",
+            "japanese": "Tô firme, valeu!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Wanna take a stroll?",
+            "target_text": "Bora dar um rolê?",
+            "japanese": "Bora dar um rolê?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's go now!",
+            "target_text": "Bora, partiu agora!",
+            "japanese": "Bora, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
