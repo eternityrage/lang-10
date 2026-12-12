@@ -11483,6 +11483,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T04:32:46.829550",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are you new here?",
+            "target_text": "Hallo, bist du neu hier?",
+            "japanese": "Hallo, bist du neu hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am new!",
+            "target_text": "Ja, ich bin neu!",
+            "japanese": "Ja, ich bin neu!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Welcome! My name is Mia.",
+            "target_text": "Willkommen! Ich heiße Mia.",
+            "japanese": "Willkommen! Ich heiße Mia.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! My name is Ben.",
+            "target_text": "Danke! Ich heiße Ben.",
+            "japanese": "Danke! Ich heiße Ben.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
