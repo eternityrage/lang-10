@@ -11519,6 +11519,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T20:52:56.188628",
+      "dialogue": {
+        "topic": "Buying bread at the market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have bread?",
+            "target_text": "Hola, ¿tiene pan?",
+            "japanese": "Hola, ¿tiene pan?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh bread!",
+            "target_text": "¡Sí, pan fresco!",
+            "japanese": "¡Sí, pan fresco!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much is one loaf?",
+            "target_text": "¿Cuánto cuesta una barra?",
+            "japanese": "¿Cuánto cuesta una barra?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "One euro, please.",
+            "target_text": "Un euro, por favor.",
+            "japanese": "Un euro, por favor.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
