@@ -11483,6 +11483,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T09:13:27.962350",
+      "dialogue": {
+        "topic": "Espresso Bar & Cornetto",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, one espresso?",
+            "target_text": "Buongiorno, un caffè?",
+            "japanese": "Buongiorno, un caffè?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coming right up!",
+            "target_text": "Certo, arriva subito!",
+            "japanese": "Certo, arriva subito!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a croissant, thanks.",
+            "target_text": "E un cornetto, grazie.",
+            "japanese": "E un cornetto, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, three euros.",
+            "target_text": "Perfetto, sono tre euro.",
+            "japanese": "Perfetto, sono tre euro.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
