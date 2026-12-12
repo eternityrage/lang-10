@@ -11483,6 +11483,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-12T12:30:58.572497",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a nice hat!",
+            "target_text": "¡Hola, qué bonito sombrero!",
+            "japanese": "¡Hola, qué bonito sombrero!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! It is very comfortable.",
+            "target_text": "¡Gracias! Es muy cómodo.",
+            "japanese": "¡Gracias! Es muy cómodo.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you like my jacket?",
+            "target_text": "¿Te gusta mi chaqueta?",
+            "japanese": "¿Te gusta mi chaqueta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very pretty.",
+            "target_text": "Sí, es muy bonita.",
+            "japanese": "Sí, es muy bonita.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
