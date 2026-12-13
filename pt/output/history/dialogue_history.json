@@ -11519,6 +11519,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T03:45:23.135343",
+      "dialogue": {
+        "topic": "Street slang greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, my friend!",
+            "target_text": "Fala, meu chapa!",
+            "japanese": "Fala, meu chapa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Hey! I'm good.",
+            "target_text": "Fala! Tô de boa.",
+            "japanese": "Fala! Tô de boa.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How's the day?",
+            "target_text": "Como tá o dia?",
+            "japanese": "Como tá o dia?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's really great!",
+            "target_text": "Tá massa demais!",
+            "japanese": "Tá massa demais!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
