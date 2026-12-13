@@ -11663,6 +11663,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T10:30:52.829406",
+      "dialogue": {
+        "topic": "Sweet Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you happy today?",
+            "target_text": "Ciao, sei felice oggi?",
+            "japanese": "Ciao, sei felice oggi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very happy!",
+            "target_text": "Sì, molto felice!",
+            "japanese": "Sì, molto felice!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You have a nice smile.",
+            "target_text": "Hai un bel sorriso.",
+            "japanese": "Hai un bel sorriso.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, how sweet!",
+            "target_text": "Grazie, che carino!",
+            "japanese": "Grazie, che carino!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
