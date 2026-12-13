@@ -12839,6 +12839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:27:07.688304",
+      "dialogue": {
+        "topic": "Movie together now?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have time now?",
+            "korean": "지금 시간 있어요?",
+            "romaja": "Jigeum sigan isseoyo?",
+            "japanese": "지금 시간 있어요?",
+            "romaji": "Jigeum sigan isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I have time!",
+            "korean": "응, 시간 있어!",
+            "romaja": "Eung, sigan isseo!",
+            "japanese": "응, 시간 있어!",
+            "romaji": "Eung, sigan isseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Watch a movie together?",
+            "korean": "같이 영화 볼래요?",
+            "romaja": "Gachi yeonghwa bollaeyo?",
+            "japanese": "같이 영화 볼래요?",
+            "romaji": "Gachi yeonghwa bollaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's go now!",
+            "korean": "좋아, 지금 가자!",
+            "romaja": "Joa, jigeum gaja!",
+            "japanese": "좋아, 지금 가자!",
+            "romaji": "Joa, jigeum gaja!"
+          }
+        ]
+      }
     }
   ]
 }
