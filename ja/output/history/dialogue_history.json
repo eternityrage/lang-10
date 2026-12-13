@@ -10431,6 +10431,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T19:52:30.257223",
+      "dialogue": {
+        "topic": "しゃしんをとる",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, take a photo?",
+            "japanese": "マグ、しゃしん とる？",
+            "romaji": "Magu, shashin toru?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, okay, Cupcake!",
+            "japanese": "うん、いいよ、カップケーキ！",
+            "romaji": "Un, ii yo, kappukeeki!"
+          },
+          {
+            "speaker": "A",
+            "english": "Say cheese, smile!",
+            "japanese": "はい、チーズ、にこっ！",
+            "romaji": "Hai, chiizu, niko!"
+          },
+          {
+            "speaker": "B",
+            "english": "Whoa, super nice!",
+            "japanese": "やばい、すごく いいね！",
+            "romaji": "Yabai, sugoku ii ne!"
+          }
+        ]
+      }
     }
   ]
 }
