@@ -12839,6 +12839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:39:38.506298",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you today?",
+            "russian": "Привет, как ты сегодня?",
+            "translit": "Privet, kak ty segodnya?",
+            "japanese": "Привет, как ты сегодня?",
+            "romaji": "Privet, kak ty segodnya?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, thanks, dear friend!",
+            "russian": "Отлично, спасибо, милый друг!",
+            "translit": "Otlichno, spasibo, milyy drug!",
+            "japanese": "Отлично, спасибо, милый друг!",
+            "romaji": "Otlichno, spasibo, milyy drug!"
+          },
+          {
+            "speaker": "A",
+            "english": "You have kind eyes.",
+            "russian": "У тебя добрые глаза.",
+            "translit": "U tebya dobrye glaza.",
+            "japanese": "У тебя добрые глаза.",
+            "romaji": "U tebya dobrye glaza."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you are wonderful too!",
+            "russian": "Спасибо, ты тоже чудо!",
+            "translit": "Spasibo, ty tozhe chudo!",
+            "japanese": "Спасибо, ты тоже чудо!",
+            "romaji": "Spasibo, ty tozhe chudo!"
+          }
+        ]
+      }
     }
   ]
 }
