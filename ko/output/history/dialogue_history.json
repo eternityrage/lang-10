@@ -12919,6 +12919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T20:30:17.397301",
+      "dialogue": {
+        "topic": "Can we speak casually?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "May I speak casually?",
+            "korean": "말 놓아도 돼요?",
+            "romaja": "Mal noado dwaeyo?",
+            "japanese": "말 놓아도 돼요?",
+            "romaji": "Mal noado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I like it!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then, I’ll speak comfortably.",
+            "korean": "그럼, 편하게 말할게요.",
+            "romaja": "Geureom, pyeonhage malhalgeyo.",
+            "japanese": "그럼, 편하게 말할게요.",
+            "romaji": "Geureom, pyeonhage malhalgeyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, I’ll speak comfortably too!",
+            "korean": "좋아, 나도 편하게 말할게!",
+            "romaja": "Joa, nado pyeonhage malhalge!",
+            "japanese": "좋아, 나도 편하게 말할게!",
+            "romaji": "Joa, nado pyeonhage malhalge!"
+          }
+        ]
+      }
     }
   ]
 }
