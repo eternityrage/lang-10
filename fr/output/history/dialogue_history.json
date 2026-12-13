@@ -11699,6 +11699,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:08:16.194193",
+      "dialogue": {
+        "topic": "Street greeting: going to the park",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where are you going?",
+            "target_text": "Salut, tu vas où ?",
+            "japanese": "Salut, tu vas où ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm going to the park!",
+            "target_text": "Je vais au parc !",
+            "japanese": "Je vais au parc !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, can I come?",
+            "target_text": "Super, je peux venir ?",
+            "japanese": "Super, je peux venir ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go together!",
+            "target_text": "Oui, allons-y ensemble !",
+            "japanese": "Oui, allons-y ensemble !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
