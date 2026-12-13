@@ -10335,6 +10335,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T02:48:40.311414",
+      "dialogue": {
+        "topic": "かわいいリアクション",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, look at my ribbon!",
+            "japanese": "マグ、リボン みて！",
+            "romaji": "Magu, ribon mite!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow! So cute!",
+            "japanese": "わあ！かわいいです！",
+            "romaji": "Waa! Kawaii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really? I am happy!",
+            "japanese": "ほんとうですか？うれしいです！",
+            "romaji": "Hontou desu ka? Ureshii desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Very nice!",
+            "japanese": "はい！とても いいです！",
+            "romaji": "Hai! Totemo ii desu!"
+          }
+        ]
+      }
     }
   ]
 }
