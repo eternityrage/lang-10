@@ -12879,6 +12879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T06:56:03.868750",
+      "dialogue": {
+        "topic": "Shuk Carmel Market - Fresh Pitas",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are there fresh pitas?",
+            "target_text": "שלום, יש פיתות טריות?",
+            "transliteration": "Shalom, yesh pitot triyot?",
+            "japanese": "שלום, יש פיתות טריות?",
+            "romaji": "Shalom, yesh pitot triyot?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very warm today!",
+            "target_text": "כן, חמות מאוד היום!",
+            "transliteration": "Ken, khamot me'od hayom!",
+            "japanese": "כן, חמות מאוד היום!",
+            "romaji": "Ken, khamot me'od hayom!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is one bag?",
+            "target_text": "כמה עולה שקית אחת?",
+            "transliteration": "Kama ola sakit achat?",
+            "japanese": "כמה עולה שקית אחת?",
+            "romaji": "Kama ola sakit achat?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten shekels, please.",
+            "target_text": "עשרה שקלים, בבקשה.",
+            "transliteration": "Asara shkalim, bevakasha.",
+            "japanese": "עשרה שקלים, בבקשה.",
+            "romaji": "Asara shkalim, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
