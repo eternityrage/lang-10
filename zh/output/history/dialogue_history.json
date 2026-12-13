@@ -13039,6 +13039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:33:31.063128",
+      "dialogue": {
+        "topic": "Night Market Street Food",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this tasty?",
+            "chinese": "这个好吃吗？",
+            "pinyin": "Zhège hǎochī ma?",
+            "japanese": "这个好吃吗？",
+            "romaji": "Zhège hǎochī ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very tasty!",
+            "chinese": "好吃，真香！",
+            "pinyin": "Hǎochī, zhēn xiāng!",
+            "japanese": "好吃，真香！",
+            "romaji": "Hǎochī, zhēn xiāng!"
+          },
+          {
+            "speaker": "A",
+            "english": "I want one.",
+            "chinese": "我要一个。",
+            "pinyin": "Wǒ yào yí ge.",
+            "japanese": "我要一个。",
+            "romaji": "Wǒ yào yí ge."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, here you go!",
+            "chinese": "好，给你！",
+            "pinyin": "Hǎo, gěi nǐ!",
+            "japanese": "好，给你！",
+            "romaji": "Hǎo, gěi nǐ!"
+          }
+        ]
+      }
     }
   ]
 }
