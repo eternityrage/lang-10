@@ -11663,6 +11663,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:14:40.165119",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is platform three?",
+            "target_text": "Entschuldigung, wo ist Bahnsteig drei?",
+            "japanese": "Entschuldigung, wo ist Bahnsteig drei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "There, on the left!",
+            "target_text": "Dort links, ganz nah!",
+            "japanese": "Dort links, ganz nah!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the subway coming now?",
+            "target_text": "Kommt die U-Bahn jetzt?",
+            "japanese": "Kommt die U-Bahn jetzt?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is coming now!",
+            "target_text": "Ja, sie kommt jetzt!",
+            "japanese": "Ja, sie kommt jetzt!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
