@@ -11699,6 +11699,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T10:24:38.351457",
+      "dialogue": {
+        "topic": "Polite request for coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have coffee?",
+            "target_text": "Entschuldigung, haben Sie Kaffee?",
+            "japanese": "Entschuldigung, haben Sie Kaffee?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, gladly.",
+            "target_text": "Ja, klar, sehr gern.",
+            "japanese": "Ja, klar, sehr gern.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One coffee, please.",
+            "target_text": "Einen Kaffee, bitte.",
+            "japanese": "Einen Kaffee, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Coming right away, gladly.",
+            "target_text": "Kommt sofort, gern.",
+            "japanese": "Kommt sofort, gern.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
