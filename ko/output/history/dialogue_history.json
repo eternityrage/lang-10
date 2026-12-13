@@ -12879,6 +12879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T10:36:59.396669",
+      "dialogue": {
+        "topic": "Can we speak casually?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I sit here?",
+            "korean": "여기 앉아도 돼요?",
+            "romaja": "Yeogi anjado dwaeyo?",
+            "japanese": "여기 앉아도 돼요?",
+            "romaji": "Yeogi anjado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sit here!",
+            "korean": "네, 여기 앉아요!",
+            "romaja": "Ne, yeogi anjayo!",
+            "japanese": "네, 여기 앉아요!",
+            "romaji": "Ne, yeogi anjayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can we speak casually?",
+            "korean": "말 놓아도 돼요?",
+            "romaja": "Mal noado dwaeyo?",
+            "japanese": "말 놓아도 돼요?",
+            "romaji": "Mal noado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, speak comfortably!",
+            "korean": "응, 편하게 말해!",
+            "romaja": "Eung, pyeonhage malhae!",
+            "japanese": "응, 편하게 말해!",
+            "romaji": "Eung, pyeonhage malhae!"
+          }
+        ]
+      }
     }
   ]
 }
