@@ -10367,6 +10367,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T06:49:53.121288",
+      "dialogue": {
+        "topic": "hat shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this hat good?",
+            "japanese": "この ぼうし、いいですか？",
+            "romaji": "Kono boushi, ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good!",
+            "japanese": "はい、とても いいです！",
+            "romaji": "Hai, totemo ii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "japanese": "いくらですか？",
+            "romaji": "Ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is 500 yen.",
+            "japanese": "ごひゃくえんです。",
+            "romaji": "Gohyaku en desu."
+          }
+        ]
+      }
     }
   ]
 }
