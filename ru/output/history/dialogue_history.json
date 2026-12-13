@@ -12799,6 +12799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T03:39:14.230342",
+      "dialogue": {
+        "topic": "Moscow Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, where is the metro?",
+            "russian": "Здравствуйте, где метро?",
+            "translit": "Zdravstvuyte, gde metro?",
+            "japanese": "Здравствуйте, где метро?",
+            "romaji": "Zdravstvuyte, gde metro?"
+          },
+          {
+            "speaker": "B",
+            "english": "The metro is very near!",
+            "russian": "Метро совсем рядом!",
+            "translit": "Metro sovsem ryadom!",
+            "japanese": "Метро совсем рядом!",
+            "romaji": "Metro sovsem ryadom!"
+          },
+          {
+            "speaker": "A",
+            "english": "Which train to the center?",
+            "russian": "Какой поезд до центра?",
+            "translit": "Kakoy poyezd do tsentra?",
+            "japanese": "Какой поезд до центра?",
+            "romaji": "Kakoy poyezd do tsentra?"
+          },
+          {
+            "speaker": "B",
+            "english": "You need the red line.",
+            "russian": "Нужна красная линия.",
+            "translit": "Nuzhna krasnaya liniya.",
+            "japanese": "Нужна красная линия.",
+            "romaji": "Nuzhna krasnaya liniya."
+          }
+        ]
+      }
     }
   ]
 }
