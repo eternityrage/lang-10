@@ -11663,6 +11663,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T20:05:09.484706",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are there tapas today?",
+            "target_text": "Hola, ¿hay tapas hoy?",
+            "japanese": "Hola, ¿hay tapas hoy?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there are tasty tapas!",
+            "target_text": "¡Sí, hay tapas ricas!",
+            "japanese": "¡Sí, hay tapas ricas!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One tapa, please.",
+            "target_text": "Una tapa, por favor.",
+            "japanese": "Una tapa, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go.",
+            "target_text": "Claro, aquí tienes.",
+            "japanese": "Claro, aquí tienes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
