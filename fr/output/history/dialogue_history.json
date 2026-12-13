@@ -11771,6 +11771,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T20:11:22.110169",
+      "dialogue": {
+        "topic": "Morning coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you sleepy?",
+            "target_text": "Salut, tu as sommeil ?",
+            "japanese": "Salut, tu as sommeil ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little!",
+            "target_text": "Oui, un peu !",
+            "japanese": "Oui, un peu !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A coffee, then?",
+            "target_text": "Un café, alors ?",
+            "japanese": "Un café, alors ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, good idea!",
+            "target_text": "Oui, bonne idée !",
+            "japanese": "Oui, bonne idée !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
