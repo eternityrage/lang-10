@@ -13079,6 +13079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T10:43:12.303457",
+      "dialogue": {
+        "topic": "Good afternoon",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good afternoon!",
+            "chinese": "下午好！",
+            "pinyin": "Xiàwǔ hǎo!",
+            "japanese": "下午好！",
+            "romaji": "Xiàwǔ hǎo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Good afternoon!",
+            "chinese": "下午好！",
+            "pinyin": "Xiàwǔ hǎo!",
+            "japanese": "下午好！",
+            "romaji": "Xiàwǔ hǎo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you leaving?",
+            "chinese": "你走吗？",
+            "pinyin": "Nǐ zǒu ma?",
+            "japanese": "你走吗？",
+            "romaji": "Nǐ zǒu ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you tomorrow!",
+            "chinese": "是，明天见！",
+            "pinyin": "Shì, míngtiān jiàn!",
+            "japanese": "是，明天见！",
+            "romaji": "Shì, míngtiān jiàn!"
+          }
+        ]
+      }
     }
   ]
 }
