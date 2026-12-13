@@ -11627,6 +11627,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T20:49:10.499733",
+      "dialogue": {
+        "topic": "Street slang greeting: e aí",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all good?",
+            "target_text": "E aí, tudo beleza?",
+            "japanese": "E aí, tudo beleza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm good, thanks a lot!",
+            "target_text": "Tô bem, valeu demais!",
+            "japanese": "Tô bem, valeu demais!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Where are the guys today?",
+            "target_text": "Cadê a galera hoje?",
+            "japanese": "Cadê a galera hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "They’re coming, relax!",
+            "target_text": "Já vêm, fica tranquilo!",
+            "japanese": "Já vêm, fica tranquilo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
