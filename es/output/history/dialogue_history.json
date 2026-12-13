@@ -11591,6 +11591,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:02:06.506395",
+      "dialogue": {
+        "topic": "Complimenting a jacket",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! Nice jacket.",
+            "target_text": "¡Hola! Bonita chaqueta.",
+            "japanese": "¡Hola! Bonita chaqueta.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! It's new.",
+            "target_text": "¡Gracias! Es nueva.",
+            "japanese": "¡Gracias! Es nueva.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It suits you well.",
+            "target_text": "Te queda muy bien.",
+            "japanese": "Te queda muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "How kind! Thanks.",
+            "target_text": "¡Qué amable! Gracias.",
+            "japanese": "¡Qué amable! Gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
