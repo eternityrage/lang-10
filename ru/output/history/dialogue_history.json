@@ -12919,6 +12919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T20:42:47.627046",
+      "dialogue": {
+        "topic": "Moscow Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the metro here?",
+            "russian": "Где здесь метро?",
+            "translit": "Gde zdes metro?",
+            "japanese": "Где здесь метро?",
+            "romaji": "Gde zdes metro?"
+          },
+          {
+            "speaker": "B",
+            "english": "The metro is nearby!",
+            "russian": "Метро рядом, идём!",
+            "translit": "Metro ryadom, idyom!",
+            "japanese": "Метро рядом, идём!",
+            "romaji": "Metro ryadom, idyom!"
+          },
+          {
+            "speaker": "A",
+            "english": "How to buy a ticket?",
+            "russian": "Как купить билет?",
+            "translit": "Kak kupit bilet?",
+            "japanese": "Как купить билет?",
+            "romaji": "Kak kupit bilet?"
+          },
+          {
+            "speaker": "B",
+            "english": "Buy a Troika card.",
+            "russian": "Купи карту «Тройка».",
+            "translit": "Kupi kartu Troyka.",
+            "japanese": "Купи карту «Тройка».",
+            "romaji": "Kupi kartu Troyka."
+          }
+        ]
+      }
     }
   ]
 }
