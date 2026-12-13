@@ -11555,6 +11555,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T07:45:45.991558",
+      "dialogue": {
+        "topic": "Rio beach and cold coconut water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we go to the beach?",
+            "target_text": "Oi, vamos pra praia?",
+            "japanese": "Oi, vamos pra praia?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, what a beautiful day!",
+            "target_text": "Vamos, que dia lindo!",
+            "japanese": "Vamos, que dia lindo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is there cold coconut?",
+            "target_text": "Tem coco gelado?",
+            "japanese": "Tem coco gelado?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, perfect!",
+            "target_text": "Tem sim, perfeito!",
+            "japanese": "Tem sim, perfeito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
