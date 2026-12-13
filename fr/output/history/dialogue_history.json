@@ -11663,6 +11663,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T03:07:31.064297",
+      "dialogue": {
+        "topic": "Going to work",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, going to work?",
+            "target_text": "Salut, tu vas au travail ?",
+            "japanese": "Salut, tu vas au travail ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I'm leaving now!",
+            "target_text": "Oui, je pars maintenant !",
+            "japanese": "Oui, je pars maintenant !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you take the bus?",
+            "target_text": "Tu prends le bus ?",
+            "japanese": "Tu prends le bus ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you tonight!",
+            "target_text": "Oui, à ce soir !",
+            "japanese": "Oui, à ce soir !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
