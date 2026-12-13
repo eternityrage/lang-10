@@ -12919,6 +12919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T10:05:32.500885",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is it hot at the beach?",
+            "target_text": "חם היום בחוף?",
+            "transliteration": "Kham hayom ba-khof?",
+            "japanese": "חם היום בחוף?",
+            "romaji": "Kham hayom ba-khof?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the sun is strong!",
+            "target_text": "כן, שמש חזקה!",
+            "transliteration": "Ken, shemesh khazaka!",
+            "japanese": "כן, שמש חזקה!",
+            "romaji": "Ken, shemesh khazaka!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do we have water?",
+            "target_text": "יש לנו מים?",
+            "transliteration": "Yesh lanu mayim?",
+            "japanese": "יש לנו מים?",
+            "romaji": "Yesh lanu mayim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's sit in the shade.",
+            "target_text": "כן, בוא נשב בצל.",
+            "transliteration": "Ken, bo neshev ba-tsel.",
+            "japanese": "כן, בוא נשב בצל.",
+            "romaji": "Ken, bo neshev ba-tsel."
+          }
+        ]
+      }
     }
   ]
 }
