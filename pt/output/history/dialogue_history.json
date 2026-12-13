@@ -11591,6 +11591,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T10:55:22.370935",
+      "dialogue": {
+        "topic": "Street greeting: E aí, beleza?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all good?",
+            "target_text": "E aí, beleza?",
+            "japanese": "E aí, beleza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All good! And you?",
+            "target_text": "Beleza! E você?",
+            "japanese": "Beleza! E você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’m good, thanks!",
+            "target_text": "Tô bem, valeu!",
+            "japanese": "Tô bem, valeu!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "So, let’s go!",
+            "target_text": "Então, bora nessa!",
+            "japanese": "Então, bora nessa!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
