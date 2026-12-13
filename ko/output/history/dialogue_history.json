@@ -12799,6 +12799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T03:26:49.991729",
+      "dialogue": {
+        "topic": "You are my happiness",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you happy today?",
+            "korean": "오늘 기분 좋아?",
+            "romaja": "Oneul gibeun joa?",
+            "japanese": "오늘 기분 좋아?",
+            "romaji": "Oneul gibeun joa?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, really happy!",
+            "korean": "응, 정말 좋아!",
+            "romaja": "Eung, jeongmal joa!",
+            "japanese": "응, 정말 좋아!",
+            "romaji": "Eung, jeongmal joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it because of me?",
+            "korean": "혹시 나 때문이야?",
+            "romaja": "Hoksi na ttaemuniya?",
+            "japanese": "혹시 나 때문이야?",
+            "romaji": "Hoksi na ttaemuniya?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, you are my happiness.",
+            "korean": "응, 너는 내 행복이야.",
+            "romaja": "Eung, neoneun nae haengbogiya.",
+            "japanese": "응, 너는 내 행복이야.",
+            "romaji": "Eung, neoneun nae haengbogiya."
+          }
+        ]
+      }
     }
   ]
 }
