@@ -12839,6 +12839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-13T02:55:13.939241",
+      "dialogue": {
+        "topic": "Tel Aviv Street Life",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is Carmel Market?",
+            "target_text": "סליחה, איפה שוק הכרמל?",
+            "transliteration": "Slicha, eifo Shuk HaCarmel?",
+            "japanese": "סליחה, איפה שוק הכרמל?",
+            "romaji": "Slicha, eifo Shuk HaCarmel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Close! Straight and left.",
+            "target_text": "קרוב! ישר ושמאלה.",
+            "transliteration": "Karov! Yashar ve-smola.",
+            "japanese": "קרוב! ישר ושמאלה.",
+            "romaji": "Karov! Yashar ve-smola."
+          },
+          {
+            "speaker": "A",
+            "english": "Is there falafel there?",
+            "target_text": "יש שם פלאפל?",
+            "transliteration": "Yesh sham falafel?",
+            "japanese": "יש שם פלאפל?",
+            "romaji": "Yesh sham falafel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, excellent falafel!",
+            "target_text": "כן, פלאפל מצוין!",
+            "transliteration": "Ken, falafel metzuyan!",
+            "japanese": "כן, פלאפל מצוין!",
+            "romaji": "Ken, falafel metzuyan!"
+          }
+        ]
+      }
     }
   ]
 }
