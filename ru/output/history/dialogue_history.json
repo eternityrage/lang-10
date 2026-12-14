@@ -12959,6 +12959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T03:19:51.596402",
+      "dialogue": {
+        "topic": "Cute eye compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you have beautiful eyes!",
+            "russian": "Привет, у тебя красивые глаза!",
+            "translit": "Privet, u tebya krasivyye glaza!",
+            "japanese": "Привет, у тебя красивые глаза!",
+            "romaji": "Privet, u tebya krasivyye glaza!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, that is very nice!",
+            "russian": "Спасибо, мне очень приятно!",
+            "translit": "Spasibo, mne ochen priyatno!",
+            "japanese": "Спасибо, мне очень приятно!",
+            "romaji": "Spasibo, mne ochen priyatno!"
+          },
+          {
+            "speaker": "A",
+            "english": "You are very kind today.",
+            "russian": "Ты сегодня очень добрая.",
+            "translit": "Ty segodnya ochen dobraya.",
+            "japanese": "Ты сегодня очень добрая.",
+            "romaji": "Ty segodnya ochen dobraya."
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, you are sweet too!",
+            "russian": "Спасибо, ты тоже милый!",
+            "translit": "Spasibo, ty tozhe milyy!",
+            "japanese": "Спасибо, ты тоже милый!",
+            "romaji": "Spasibo, ty tozhe milyy!"
+          }
+        ]
+      }
     }
   ]
 }
