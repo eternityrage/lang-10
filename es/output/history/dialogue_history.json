@@ -11771,6 +11771,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T10:53:53.646530",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what pretty earrings!",
+            "target_text": "Hola, qué bonitos pendientes.",
+            "japanese": "Hola, qué bonitos pendientes.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, I really like them.",
+            "target_text": "Gracias, me gustan mucho.",
+            "japanese": "Gracias, me gustan mucho.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "They suit you very well.",
+            "target_text": "Te quedan muy bien.",
+            "japanese": "Te quedan muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You are very kind, thanks.",
+            "target_text": "Eres muy amable, gracias.",
+            "japanese": "Eres muy amable, gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
