@@ -13199,6 +13199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T07:45:19.407424",
+      "dialogue": {
+        "topic": "Morning Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Morning drink?",
+            "chinese": "早上喝什么？",
+            "pinyin": "Zǎoshang hē shénme?",
+            "japanese": "早上喝什么？",
+            "romaji": "Zǎoshang hē shénme?"
+          },
+          {
+            "speaker": "B",
+            "english": "I drink coffee!",
+            "chinese": "我喝咖啡！",
+            "pinyin": "Wǒ hē kāfēi!",
+            "japanese": "我喝咖啡！",
+            "romaji": "Wǒ hē kāfēi!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it tasty?",
+            "chinese": "好喝吗？",
+            "pinyin": "Hǎohē ma?",
+            "japanese": "好喝吗？",
+            "romaji": "Hǎohē ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Tasty and fragrant!",
+            "chinese": "好喝，很香！",
+            "pinyin": "Hǎohē, hěn xiāng!",
+            "japanese": "好喝，很香！",
+            "romaji": "Hǎohē, hěn xiāng!"
+          }
+        ]
+      }
     }
   ]
 }
