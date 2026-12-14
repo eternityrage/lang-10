@@ -13039,6 +13039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T07:07:26.629678",
+      "dialogue": {
+        "topic": "Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how much is watermelon?",
+            "target_text": "שלום, כמה עולה אבטיח?",
+            "transliteration": "Shalom, kama oleh avatiach?",
+            "japanese": "שלום, כמה עולה אבטיח?",
+            "romaji": "Shalom, kama oleh avatiach?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten shekels, very sweet!",
+            "target_text": "עשרה שקלים, מתוק מאוד!",
+            "transliteration": "Asara shkalim, matok me'od!",
+            "japanese": "עשרה שקלים, מתוק מאוד!",
+            "romaji": "Asara shkalim, matok me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have half?",
+            "target_text": "אפשר חצי אבטיח?",
+            "transliteration": "Efshar chatzi avatiach?",
+            "japanese": "אפשר חצי אבטיח?",
+            "romaji": "Efshar chatzi avatiach?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go!",
+            "target_text": "בטח, הנה לך!",
+            "transliteration": "Betach, hine lach!",
+            "japanese": "בטח, הנה לך!",
+            "romaji": "Betach, hine lach!"
+          }
+        ]
+      }
     }
   ]
 }
