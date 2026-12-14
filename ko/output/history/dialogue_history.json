@@ -12959,6 +12959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T03:07:02.127550",
+      "dialogue": {
+        "topic": "Subway then convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Subway first?",
+            "korean": "지하철 먼저 탈까요?",
+            "romaja": "Jihacheol meonjeo talkkayo?",
+            "japanese": "지하철 먼저 탈까요?",
+            "romaji": "Jihacheol meonjeo talkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds good!",
+            "korean": "네, 좋아요!",
+            "romaja": "Ne, joayo!",
+            "japanese": "네, 좋아요!",
+            "romaji": "Ne, joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Convenience store too?",
+            "korean": "편의점도 갈까요?",
+            "romaja": "Pyeonuijeomdo galkkayo?",
+            "japanese": "편의점도 갈까요?",
+            "romaji": "Pyeonuijeomdo galkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's buy water!",
+            "korean": "네, 물 사요!",
+            "romaja": "Ne, mul sayo!",
+            "japanese": "네, 물 사요!",
+            "romaji": "Ne, mul sayo!"
+          }
+        ]
+      }
     }
   ]
 }
