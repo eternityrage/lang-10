@@ -11735,6 +11735,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T11:37:41.857732",
+      "dialogue": {
+        "topic": "Party & Samba Vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, has the party started?",
+            "target_text": "Oi, a festa começou?",
+            "japanese": "Oi, a festa começou?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the drums started!",
+            "target_text": "Sim, a bateria começou!",
+            "japanese": "Sim, a bateria começou!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go to the dance floor?",
+            "target_text": "Vamos para a pista?",
+            "japanese": "Vamos para a pista?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go, the night is ours!",
+            "target_text": "Vamos, a noite é nossa!",
+            "japanese": "Vamos, a noite é nossa!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
