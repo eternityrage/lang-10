@@ -11735,6 +11735,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T07:13:32.610173",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we have some tapas?",
+            "target_text": "Hola, ¿tomamos unas tapas?",
+            "japanese": "Hola, ¿tomamos unas tapas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, good idea.",
+            "target_text": "Sí, buena idea.",
+            "japanese": "Sí, buena idea.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a coffee?",
+            "target_text": "¿Y un café?",
+            "japanese": "¿Y un café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let’s go to the bar.",
+            "target_text": "Claro, vamos al bar.",
+            "japanese": "Claro, vamos al bar.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
