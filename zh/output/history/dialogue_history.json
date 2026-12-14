@@ -13239,6 +13239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T11:25:07.099712",
+      "dialogue": {
+        "topic": "Metro Station",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the metro station?",
+            "chinese": "地铁站在哪？",
+            "pinyin": "Dìtiě zhàn zài nǎ?",
+            "japanese": "地铁站在哪？",
+            "romaji": "Dìtiě zhàn zài nǎ?"
+          },
+          {
+            "speaker": "B",
+            "english": "Right ahead.",
+            "chinese": "前面就是。",
+            "pinyin": "Qiánmiàn jiù shì.",
+            "japanese": "前面就是。",
+            "romaji": "Qiánmiàn jiù shì."
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far?",
+            "chinese": "很远吗？",
+            "pinyin": "Hěn yuǎn ma?",
+            "japanese": "很远吗？",
+            "romaji": "Hěn yuǎn ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not far, let’s go!",
+            "chinese": "不远，走吧！",
+            "pinyin": "Bù yuǎn, zǒu ba!",
+            "japanese": "不远，走吧！",
+            "romaji": "Bù yuǎn, zǒu ba!"
+          }
+        ]
+      }
     }
   ]
 }
