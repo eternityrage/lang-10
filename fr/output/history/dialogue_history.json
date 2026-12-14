@@ -11879,6 +11879,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T10:59:55.411752",
+      "dialogue": {
+        "topic": "Buying shoes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have shoes?",
+            "target_text": "Bonjour, vous avez des chaussures ?",
+            "japanese": "Bonjour, vous avez des chaussures ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much does it cost?",
+            "target_text": "Combien ça coûte ?",
+            "japanese": "Combien ça coûte ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's twenty euros.",
+            "target_text": "C'est vingt euros.",
+            "japanese": "C'est vingt euros.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
