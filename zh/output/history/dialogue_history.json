@@ -13159,6 +13159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T03:13:16.140046",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How are you?",
+            "chinese": "你好吗？",
+            "pinyin": "Nǐ hǎo ma?",
+            "japanese": "你好吗？",
+            "romaji": "Nǐ hǎo ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "I am great!",
+            "chinese": "我很好！",
+            "pinyin": "Wǒ hěn hǎo!",
+            "japanese": "我很好！",
+            "romaji": "Wǒ hěn hǎo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Did you eat?",
+            "chinese": "吃饭了吗？",
+            "pinyin": "Chī fàn le ma?",
+            "japanese": "吃饭了吗？",
+            "romaji": "Chī fàn le ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "I ate, thanks!",
+            "chinese": "吃了，谢谢！",
+            "pinyin": "Chī le, xièxie!",
+            "japanese": "吃了，谢谢！",
+            "romaji": "Chī le, xièxie!"
+          }
+        ]
+      }
     }
   ]
 }
