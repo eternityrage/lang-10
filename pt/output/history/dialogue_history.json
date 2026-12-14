@@ -11699,6 +11699,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T07:58:03.374267",
+      "dialogue": {
+        "topic": "Friends making plans",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you okay today?",
+            "target_text": "Oi, tudo bem hoje?",
+            "japanese": "Oi, tudo bem hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All great, and you?",
+            "target_text": "Tudo ótimo, e você?",
+            "japanese": "Tudo ótimo, e você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Me too! Shall we go to the park?",
+            "target_text": "Também! Vamos ao parque?",
+            "japanese": "Também! Vamos ao parque?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "target_text": "Vamos sim, agora!",
+            "japanese": "Vamos sim, agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
