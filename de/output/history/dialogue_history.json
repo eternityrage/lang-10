@@ -11807,6 +11807,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T07:26:11.279802",
+      "dialogue": {
+        "topic": "Polite request: paying by card",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I pay, please?",
+            "target_text": "Kann ich bitte zahlen?",
+            "japanese": "Kann ich bitte zahlen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, gladly!",
+            "target_text": "Ja, natürlich, gern!",
+            "japanese": "Ja, natürlich, gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "By card, please.",
+            "target_text": "Mit Karte, bitte.",
+            "japanese": "Mit Karte, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, that works.",
+            "target_text": "Ja, das geht.",
+            "japanese": "Ja, das geht.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
