@@ -10559,6 +10559,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T22:23:44.907610",
+      "dialogue": {
+        "topic": "Tiny Hero Dream",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, do you have a dream?",
+            "japanese": "マグ、ゆめは ありますか？",
+            "romaji": "Magu, yume wa arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I want to be a hero.",
+            "japanese": "はい！ヒーローに なりたいです。",
+            "romaji": "Hai! Hīrō ni naritai desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Wow! That is cool.",
+            "japanese": "わあ！かっこいいです。",
+            "romaji": "Wā! Kakkoii desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you! I will try hard.",
+            "japanese": "ありがとう！がんばります。",
+            "romaji": "Arigatō! Ganbarimasu."
+          }
+        ]
+      }
     }
   ]
 }
