@@ -11771,6 +11771,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T02:52:21.024632",
+      "dialogue": {
+        "topic": "Polite request for water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I have water?",
+            "target_text": "Kann ich Wasser haben?",
+            "japanese": "Kann ich Wasser haben?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly.",
+            "target_text": "Ja, sehr gern.",
+            "japanese": "Ja, sehr gern.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thank you, that is kind.",
+            "target_text": "Danke, das ist nett.",
+            "japanese": "Danke, das ist nett.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Please, here is water.",
+            "target_text": "Bitte, hier ist Wasser.",
+            "japanese": "Bitte, hier ist Wasser.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
