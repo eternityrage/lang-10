@@ -12999,6 +12999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T07:38:54.433754",
+      "dialogue": {
+        "topic": "Cute K-Drama Reunion",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you wait for me?",
+            "korean": "나를 기다렸어?",
+            "romaja": "Nareul gidaryeosseo?",
+            "japanese": "나를 기다렸어?",
+            "romaji": "Nareul gidaryeosseo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little!",
+            "korean": "응, 조금 기다렸어!",
+            "romaja": "Eung, jogeum gidaryeosseo!",
+            "japanese": "응, 조금 기다렸어!",
+            "romaji": "Eung, jogeum gidaryeosseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "I missed you too.",
+            "korean": "나도 보고 싶었어.",
+            "romaja": "Nado bogo sipeosseo.",
+            "japanese": "나도 보고 싶었어.",
+            "romaji": "Nado bogo sipeosseo."
+          },
+          {
+            "speaker": "B",
+            "english": "Now hug me.",
+            "korean": "이제 안아 줘.",
+            "romaja": "Ije ana jwo.",
+            "japanese": "이제 안아 줘.",
+            "romaji": "Ije ana jwo."
+          }
+        ]
+      }
     }
   ]
 }
