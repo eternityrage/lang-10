@@ -11807,6 +11807,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T11:12:32.151784",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a beautiful square!",
+            "target_text": "Ciao, che bella piazza!",
+            "japanese": "Ciao, che bella piazza!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very beautiful!",
+            "target_text": "Sì, è molto bella!",
+            "japanese": "Sì, è molto bella!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we take a photo together?",
+            "target_text": "Facciamo una foto insieme?",
+            "japanese": "Facciamo una foto insieme?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's smile now!",
+            "target_text": "Certo, sorridiamo adesso!",
+            "japanese": "Certo, sorridiamo adesso!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
