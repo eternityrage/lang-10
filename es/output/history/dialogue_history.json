@@ -11807,6 +11807,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T22:36:36.877551",
+      "dialogue": {
+        "topic": "Madrid to Barcelona by train",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Madrid or Barcelona today?",
+            "target_text": "¿Madrid o Barcelona hoy?",
+            "japanese": "¿Madrid o Barcelona hoy?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Barcelona, what a good idea!",
+            "target_text": "¡Barcelona, qué buena idea!",
+            "japanese": "¡Barcelona, qué buena idea!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go by train?",
+            "target_text": "¿Vamos en tren?",
+            "japanese": "¿Vamos en tren?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we leave now.",
+            "target_text": "Sí, salimos ahora.",
+            "japanese": "Sí, salimos ahora.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
