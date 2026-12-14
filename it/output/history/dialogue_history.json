@@ -11771,6 +11771,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T07:32:38.020553",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have cups?",
+            "target_text": "Ciao, avete la coppetta?",
+            "japanese": "Ciao, avete la coppetta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, what flavor do you want?",
+            "target_text": "Certo, che gusto vuoi?",
+            "japanese": "Certo, che gusto vuoi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Strawberry and lemon, please.",
+            "target_text": "Fragola e limone, grazie.",
+            "japanese": "Fragola e limone, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, here is the cup!",
+            "target_text": "Perfetto, ecco la coppetta!",
+            "japanese": "Perfetto, ecco la coppetta!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
