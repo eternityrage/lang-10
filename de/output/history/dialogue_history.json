@@ -11879,6 +11879,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T23:57:32.063968",
+      "dialogue": {
+        "topic": "Currywurst stand in Berlin",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how much is the currywurst?",
+            "target_text": "Hallo, was kostet Currywurst?",
+            "japanese": "Hallo, was kostet Currywurst?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only four euros, please.",
+            "target_text": "Nur vier Euro, bitte.",
+            "japanese": "Nur vier Euro, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With fries, please?",
+            "target_text": "Mit Pommes, bitte?",
+            "japanese": "Mit Pommes, bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coming right up!",
+            "target_text": "Klar, kommt sofort!",
+            "japanese": "Klar, kommt sofort!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
