@@ -11915,6 +11915,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T23:49:49.573415",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, are you going home?",
+            "target_text": "Bonsoir, tu rentres chez toi ?",
+            "japanese": "Bonsoir, tu rentres chez toi ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I’m going home now!",
+            "target_text": "Oui, je rentre maintenant !",
+            "japanese": "Oui, je rentre maintenant !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you taking the bus?",
+            "target_text": "Tu prends le bus ?",
+            "japanese": "Tu prends le bus ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you tomorrow!",
+            "target_text": "Oui, à demain !",
+            "japanese": "Oui, à demain !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
