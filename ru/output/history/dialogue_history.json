@@ -13039,6 +13039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T11:31:27.634048",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good afternoon, tea please.",
+            "russian": "Добрый день, чай пожалуйста.",
+            "translit": "Dobryy den, chay pozhaluysta.",
+            "japanese": "Добрый день, чай пожалуйста.",
+            "romaji": "Dobryy den, chay pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, tea is ready!",
+            "russian": "Конечно, чай уже готов!",
+            "translit": "Konechno, chay uzhe gotov!",
+            "japanese": "Конечно, чай уже готов!",
+            "romaji": "Konechno, chay uzhe gotov!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have lemon?",
+            "russian": "Можно с лимоном?",
+            "translit": "Mozhno s limonom?",
+            "japanese": "Можно с лимоном?",
+            "romaji": "Mozhno s limonom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Here is hot lemon tea.",
+            "russian": "Вот горячий чай с лимоном.",
+            "translit": "Vot goryachiy chay s limonom.",
+            "japanese": "Вот горячий чай с лимоном.",
+            "romaji": "Vot goryachiy chay s limonom."
+          }
+        ]
+      }
     }
   ]
 }
