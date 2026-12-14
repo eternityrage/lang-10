@@ -11699,6 +11699,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-14T02:40:09.911957",
+      "dialogue": {
+        "topic": "Next metro stop",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what’s the next stop?",
+            "target_text": "Hola, ¿cuál es la próxima parada?",
+            "japanese": "Hola, ¿cuál es la próxima parada?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It’s Sol, very close!",
+            "target_text": "¡Es Sol, muy cerca!",
+            "japanese": "¡Es Sol, muy cerca!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do I get off here?",
+            "target_text": "¿Bajo aquí?",
+            "japanese": "¿Bajo aquí?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, get off now. Have a good trip!",
+            "target_text": "Sí, baja ahora. ¡Buen viaje!",
+            "japanese": "Sí, baja ahora. ¡Buen viaje!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
