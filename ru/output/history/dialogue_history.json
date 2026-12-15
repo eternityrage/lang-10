@@ -13199,6 +13199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T17:47:59.785297",
+      "dialogue": {
+        "topic": "Convenience Store: Buying Water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have water?",
+            "russian": "Здравствуйте, есть вода?",
+            "translit": "Zdravstvuyte, yest' voda?",
+            "japanese": "Здравствуйте, есть вода?",
+            "romaji": "Zdravstvuyte, yest' voda?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the water is cold!",
+            "russian": "Да, вода холодная!",
+            "translit": "Da, voda kholodnaya!",
+            "japanese": "Да, вода холодная!",
+            "romaji": "Da, voda kholodnaya!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is one bottle?",
+            "russian": "Сколько стоит бутылка?",
+            "translit": "Skol'ko stoit butylka?",
+            "japanese": "Сколько стоит бутылка?",
+            "romaji": "Skol'ko stoit butylka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Fifty rubles, please.",
+            "russian": "Пятьдесят рублей, пожалуйста.",
+            "translit": "Pyat'desyat rubley, pozhaluysta.",
+            "japanese": "Пятьдесят рублей, пожалуйста.",
+            "romaji": "Pyat'desyat rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
