@@ -11771,6 +11771,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T00:30:41.366749",
+      "dialogue": {
+        "topic": "Travel & Uber in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this my Uber?",
+            "target_text": "Oi, é meu Uber?",
+            "japanese": "Oi, é meu Uber?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hop in!",
+            "target_text": "Sim, entra aí!",
+            "japanese": "Sim, entra aí!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are we going to Congonhas?",
+            "target_text": "Vai para Congonhas?",
+            "japanese": "Vai para Congonhas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, let’s go now!",
+            "target_text": "Claro, vamos agora!",
+            "japanese": "Claro, vamos agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
