@@ -11951,6 +11951,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T08:53:08.232741",
+      "dialogue": {
+        "topic": "Romantic Flirting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we dance?",
+            "target_text": "Salut, on danse ?",
+            "japanese": "Salut, on danse ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Your smile is pretty.",
+            "target_text": "Ton sourire est joli.",
+            "japanese": "Ton sourire est joli.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, you are adorable.",
+            "target_text": "Merci, tu es adorable.",
+            "japanese": "Merci, tu es adorable.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
