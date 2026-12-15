@@ -13159,6 +13159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T13:54:49.696988",
+      "dialogue": {
+        "topic": "Stargazing Date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have time today?",
+            "korean": "오늘 시간 있어요?",
+            "romaja": "Oneul sigan isseoyo?",
+            "japanese": "오늘 시간 있어요?",
+            "romaji": "Oneul sigan isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I have time!",
+            "korean": "네, 시간 있어요!",
+            "romaja": "Ne, sigan isseoyo!",
+            "japanese": "네, 시간 있어요!",
+            "romaji": "Ne, sigan isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we see stars together?",
+            "korean": "같이 별 볼까요?",
+            "romaja": "Gachi byeol bolkkayo?",
+            "japanese": "같이 별 볼까요?",
+            "romaji": "Gachi byeol bolkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I’m really excited!",
+            "korean": "좋아요, 정말 설레요!",
+            "romaja": "Joayo, jeongmal seolleyo!",
+            "japanese": "좋아요, 정말 설레요!",
+            "romaji": "Joayo, jeongmal seolleyo!"
+          }
+        ]
+      }
     }
   ]
 }
