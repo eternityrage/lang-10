@@ -13079,6 +13079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T00:10:30.798222",
+      "dialogue": {
+        "topic": "Gangnam cafe dessert",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Gangnam cafe, want to go?",
+            "korean": "강남 카페 갈래?",
+            "romaja": "Gangnam kape gallae?",
+            "japanese": "강남 카페 갈래?",
+            "romaji": "Gangnam kape gallae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "korean": "응, 지금 가자!",
+            "romaja": "Eung, jigeum gaja!",
+            "japanese": "응, 지금 가자!",
+            "romaji": "Eung, jigeum gaja!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want sweet dessert too?",
+            "korean": "달콤한 디저트도 먹을까?",
+            "romaja": "Dalkomhan dijeoteudo meogeulkka?",
+            "japanese": "달콤한 디저트도 먹을까?",
+            "romaji": "Dalkomhan dijeoteudo meogeulkka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's eat cake!",
+            "korean": "좋아, 케이크 먹자!",
+            "romaja": "Joa, keikeu meokja!",
+            "japanese": "좋아, 케이크 먹자!",
+            "romaji": "Joa, keikeu meokja!"
+          }
+        ]
+      }
     }
   ]
 }
