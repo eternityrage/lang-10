@@ -13359,6 +13359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T14:00:56.337665",
+      "dialogue": {
+        "topic": "Morning Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning!",
+            "chinese": "早上好！",
+            "pinyin": "Zǎoshang hǎo!",
+            "japanese": "早上好！",
+            "romaji": "Zǎoshang hǎo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Good morning!",
+            "chinese": "早上好！",
+            "pinyin": "Zǎoshang hǎo!",
+            "japanese": "早上好！",
+            "romaji": "Zǎoshang hǎo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it hot?",
+            "chinese": "咖啡热吗？",
+            "pinyin": "Kāfēi rè ma?",
+            "japanese": "咖啡热吗？",
+            "romaji": "Kāfēi rè ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very hot, smells good!",
+            "chinese": "很热，真香！",
+            "pinyin": "Hěn rè, zhēn xiāng!",
+            "japanese": "很热，真香！",
+            "romaji": "Hěn rè, zhēn xiāng!"
+          }
+        ]
+      }
     }
   ]
 }
