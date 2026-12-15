@@ -13199,6 +13199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T13:23:13.542869",
+      "dialogue": {
+        "topic": "Tasting olives at Shuk Carmel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have olives?",
+            "target_text": "שלום, יש לכם זיתים?",
+            "transliteration": "Shalom, yesh lachem zeitim?",
+            "japanese": "שלום, יש לכם זיתים?",
+            "romaji": "Shalom, yesh lachem zeitim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very tasty olives!",
+            "target_text": "כן, זיתים טעימים מאוד!",
+            "transliteration": "Ken, zeitim te'imim me'od!",
+            "japanese": "כן, זיתים טעימים מאוד!",
+            "romaji": "Ken, zeitim te'imim me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I taste one?",
+            "target_text": "אפשר לטעום אחד?",
+            "transliteration": "Efshar lit'om echad?",
+            "japanese": "אפשר לטעום אחד?",
+            "romaji": "Efshar lit'om echad?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go!",
+            "target_text": "בטח, הנה בבקשה!",
+            "transliteration": "Betach, hineh bevakasha!",
+            "japanese": "בטח, הנה בבקשה!",
+            "romaji": "Betach, hineh bevakasha!"
+          }
+        ]
+      }
     }
   ]
 }
