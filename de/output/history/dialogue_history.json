@@ -11951,6 +11951,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T13:42:00.504764",
+      "dialogue": {
+        "topic": "Currywurst stand in Berlin",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is that two euros?",
+            "target_text": "Hallo, kostet das zwei Euro?",
+            "japanese": "Hallo, kostet das zwei Euro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, only two euros!",
+            "target_text": "Ja, nur zwei Euro!",
+            "japanese": "Ja, nur zwei Euro!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'll take one currywurst.",
+            "target_text": "Ich nehme eine Currywurst.",
+            "japanese": "Ich nehme eine Currywurst.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, here you go!",
+            "target_text": "Gern, hier bitte!",
+            "japanese": "Gern, hier bitte!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
