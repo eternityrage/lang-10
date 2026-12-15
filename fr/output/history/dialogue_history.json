@@ -11987,6 +11987,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T13:35:40.038702",
+      "dialogue": {
+        "topic": "Parisian Cafe & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, a coffee, please?",
+            "target_text": "Bonjour, un café, s’il vous plaît ?",
+            "japanese": "Bonjour, un café, s’il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, with pleasure!",
+            "target_text": "Bien sûr, avec plaisir !",
+            "japanese": "Bien sûr, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a tartlet, too?",
+            "target_text": "Et une tartelette, aussi ?",
+            "japanese": "Et une tartelette, aussi ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, enjoy!",
+            "target_text": "Voilà, bonne dégustation !",
+            "japanese": "Voilà, bonne dégustation !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
