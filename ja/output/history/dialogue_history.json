@@ -10623,6 +10623,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T13:16:50.134833",
+      "dialogue": {
+        "topic": "A sweet date invitation",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, free today?",
+            "japanese": "マグ、きょう ひまですか？",
+            "romaji": "Magu, kyou hima desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am free.",
+            "japanese": "はい、ひまです。",
+            "romaji": "Hai, hima desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Want to go on a date?",
+            "japanese": "デートに 行きませんか？",
+            "romaji": "Deeto ni ikimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Let's go!",
+            "japanese": "はい！行きましょう！",
+            "romaji": "Hai! Ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
