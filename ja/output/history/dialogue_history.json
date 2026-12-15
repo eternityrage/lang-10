@@ -10655,6 +10655,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T16:44:05.625534",
+      "dialogue": {
+        "topic": "Cupcake's cute ribbon",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, look at my ribbon!",
+            "japanese": "マグさん、リボン 見て！",
+            "romaji": "Magu-san, ribon mite!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow! It's cute!",
+            "japanese": "わあ！かわいいです！",
+            "romaji": "Waa! Kawaii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really?",
+            "japanese": "ほんとうですか？",
+            "romaji": "Hontou desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Very cute!",
+            "japanese": "はい！とても かわいいです！",
+            "romaji": "Hai! Totemo kawaii desu!"
+          }
+        ]
+      }
     }
   ]
 }
