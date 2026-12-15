@@ -13119,6 +13119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T09:12:18.530749",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Pocha now?",
+            "korean": "지금 포차 갈까요?",
+            "romaja": "Jigeum pocha galkkayo?",
+            "japanese": "지금 포차 갈까요?",
+            "romaji": "Jigeum pocha galkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love it!",
+            "korean": "네, 너무 좋아요!",
+            "romaja": "Ne, neomu joayo!",
+            "japanese": "네, 너무 좋아요!",
+            "romaji": "Ne, neomu joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then what shall we eat?",
+            "korean": "그럼 뭐 먹어요?",
+            "romaja": "Geureom mwo meogeoyo?",
+            "japanese": "그럼 뭐 먹어요?",
+            "romaji": "Geureom mwo meogeoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Warm soup is good!",
+            "korean": "따뜻한 국물 좋아요!",
+            "romaja": "Ttatteuthan gungmul joayo!",
+            "japanese": "따뜻한 국물 좋아요!",
+            "romaji": "Ttatteuthan gungmul joayo!"
+          }
+        ]
+      }
     }
   ]
 }
