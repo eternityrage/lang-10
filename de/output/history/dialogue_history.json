@@ -11915,6 +11915,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T08:59:45.422851",
+      "dialogue": {
+        "topic": "Berlin Currywurst Stand",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is it spicy?",
+            "target_text": "Hallo, ist das scharf?",
+            "japanese": "Hallo, ist das scharf?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, but very tasty!",
+            "target_text": "Ja, aber sehr lecker!",
+            "japanese": "Ja, aber sehr lecker!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then a small one, please.",
+            "target_text": "Dann eine kleine, bitte.",
+            "japanese": "Dann eine kleine, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, coming right up!",
+            "target_text": "Gern, kommt sofort!",
+            "japanese": "Gern, kommt sofort!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
