@@ -13159,6 +13159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T08:40:26.566121",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "target_text": "היי, מה שלומך?",
+            "transliteration": "Hai, ma shlomcha?",
+            "japanese": "היי, מה שלומך?",
+            "romaji": "Hai, ma shlomcha?"
+          },
+          {
+            "speaker": "B",
+            "english": "I’m great, thanks!",
+            "target_text": "אני סבבה, תודה!",
+            "transliteration": "Ani sababa, toda!",
+            "japanese": "אני סבבה, תודה!",
+            "romaji": "Ani sababa, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want to go now?",
+            "target_text": "רוצה ללכת עכשיו?",
+            "transliteration": "Rotze lalechet achshav?",
+            "japanese": "רוצה ללכת עכשיו?",
+            "romaji": "Rotze lalechet achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go, awesome!",
+            "target_text": "יאללה, בוא נלך!",
+            "transliteration": "Yalla, bo nelech!",
+            "japanese": "יאללה, בוא נלך!",
+            "romaji": "Yalla, bo nelech!"
+          }
+        ]
+      }
     }
   ]
 }
