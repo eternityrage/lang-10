@@ -13159,6 +13159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T14:07:10.970326",
+      "dialogue": {
+        "topic": "Kind eyes compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! You have kind eyes!",
+            "russian": "Привет! У тебя добрые глаза!",
+            "translit": "Privet! U tebya dobryye glaza!",
+            "japanese": "Привет! У тебя добрые глаза!",
+            "romaji": "Privet! U tebya dobryye glaza!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! You are very sweet!",
+            "russian": "Спасибо! Ты очень милый!",
+            "translit": "Spasibo! Ty ochen' milyy!",
+            "japanese": "Спасибо! Ты очень милый!",
+            "romaji": "Spasibo! Ty ochen' milyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "And such a warm voice.",
+            "russian": "И голос очень тёплый.",
+            "translit": "I golos ochen' tyoplyy.",
+            "japanese": "И голос очень тёплый.",
+            "romaji": "I golos ochen' tyoplyy."
+          },
+          {
+            "speaker": "B",
+            "english": "Oh, how sweet!",
+            "russian": "Ой, как мило!",
+            "translit": "Oy, kak milo!",
+            "japanese": "Ой, как мило!",
+            "romaji": "Oy, kak milo!"
+          }
+        ]
+      }
     }
   ]
 }
