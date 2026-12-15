@@ -11987,6 +11987,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T17:13:50.245390",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, how are you?",
+            "target_text": "Guten Morgen, wie geht's?",
+            "japanese": "Guten Morgen, wie geht's?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very good, thanks!",
+            "target_text": "Sehr gut, danke!",
+            "japanese": "Sehr gut, danke!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Nice to see you.",
+            "target_text": "Schön, dich zu sehen.",
+            "japanese": "Schön, dich zu sehen.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "See you later, have a nice day!",
+            "target_text": "Bis später, schönen Tag!",
+            "japanese": "Bis später, schönen Tag!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
