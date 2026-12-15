@@ -13199,6 +13199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T17:27:29.111489",
+      "dialogue": {
+        "topic": "Cake at a Gangnam cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want cake at a Gangnam cafe?",
+            "korean": "강남 카페에서 케이크 먹을래요?",
+            "romaja": "Gangnam kapeeseo keikeu meogeullaeyo?",
+            "japanese": "강남 카페에서 케이크 먹을래요?",
+            "romaji": "Gangnam kapeeseo keikeu meogeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like it!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "How about strawberry cake?",
+            "korean": "딸기 케이크 어때요?",
+            "romaja": "Ttalgi keikeu eottaeyo?",
+            "japanese": "딸기 케이크 어때요?",
+            "romaji": "Ttalgi keikeu eottaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's eat together!",
+            "korean": "좋아요, 같이 먹어요!",
+            "romaja": "Joayo, gachi meogeoyo!",
+            "japanese": "좋아요, 같이 먹어요!",
+            "romaji": "Joayo, gachi meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
