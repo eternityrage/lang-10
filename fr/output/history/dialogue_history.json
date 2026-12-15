@@ -12023,6 +12023,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T17:02:59.133903",
+      "dialogue": {
+        "topic": "Doing laundry",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what are you doing?",
+            "target_text": "Salut, tu fais quoi ?",
+            "japanese": "Salut, tu fais quoi ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I am doing laundry!",
+            "target_text": "Je fais la lessive !",
+            "japanese": "Je fais la lessive !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have soap?",
+            "target_text": "Tu as du savon ?",
+            "japanese": "Tu as du savon ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, everything is ready!",
+            "target_text": "Oui, tout est prêt !",
+            "japanese": "Oui, tout est prêt !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
