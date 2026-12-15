@@ -11807,6 +11807,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T09:31:45.847263",
+      "dialogue": {
+        "topic": "Travel & Uber in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this my Uber?",
+            "target_text": "Oi, é meu Uber?",
+            "japanese": "Oi, é meu Uber?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, good morning!",
+            "target_text": "Sim, bom dia!",
+            "japanese": "Sim, bom dia!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Going to Moema?",
+            "target_text": "Vai para Moema?",
+            "japanese": "Vai para Moema?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "target_text": "Sim, vamos lá!",
+            "japanese": "Sim, vamos lá!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
