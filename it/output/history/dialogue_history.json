@@ -11915,6 +11915,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-15T13:48:36.819768",
+      "dialogue": {
+        "topic": "The slang word “boh” and shrugging",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what does “boh” mean?",
+            "target_text": "Ciao, cosa significa “boh”?",
+            "japanese": "Ciao, cosa significa “boh”?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: I don’t know!",
+            "target_text": "Significa: non lo so!",
+            "japanese": "Significa: non lo so!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And this gesture?",
+            "target_text": "E questo gesto?",
+            "japanese": "E questo gesto?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I shrug: boh!",
+            "target_text": "Alzo le spalle: boh!",
+            "japanese": "Alzo le spalle: boh!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
