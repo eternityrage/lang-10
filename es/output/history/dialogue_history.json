@@ -11951,6 +11951,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T01:17:34.248017",
+      "dialogue": {
+        "topic": "Madrid to Barcelona by train",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are we going from Madrid to Barcelona?",
+            "target_text": "¿Vamos de Madrid a Barcelona?",
+            "japanese": "¿Vamos de Madrid a Barcelona?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we’re going by train!",
+            "target_text": "¡Sí, vamos en tren!",
+            "japanese": "¡Sí, vamos en tren!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the train fast?",
+            "target_text": "¿El tren es rápido?",
+            "japanese": "¿El tren es rápido?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very fast, let’s go now.",
+            "target_text": "Muy rápido, vamos ya.",
+            "japanese": "Muy rápido, vamos ya.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
