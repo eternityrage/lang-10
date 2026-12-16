@@ -13279,6 +13279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T05:51:56.343235",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the loaf warm?",
+            "russian": "Здравствуйте, батон тёплый?",
+            "translit": "Zdravstvuyte, baton tyoplyy?",
+            "japanese": "Здравствуйте, батон тёплый?",
+            "romaji": "Zdravstvuyte, baton tyoplyy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very soft!",
+            "russian": "Да, очень мягкий!",
+            "translit": "Da, ochen myagkiy!",
+            "japanese": "Да, очень мягкий!",
+            "romaji": "Da, ochen myagkiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "One loaf, please.",
+            "russian": "Один батон, пожалуйста.",
+            "translit": "Odin baton, pozhaluysta.",
+            "japanese": "Один батон, пожалуйста.",
+            "romaji": "Odin baton, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is your loaf.",
+            "russian": "Конечно, вот ваш батон.",
+            "translit": "Konechno, vot vash baton.",
+            "japanese": "Конечно, вот ваш батон.",
+            "romaji": "Konechno, vot vash baton."
+          }
+        ]
+      }
     }
   ]
 }
