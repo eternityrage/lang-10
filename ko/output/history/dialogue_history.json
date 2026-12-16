@@ -13399,6 +13399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T17:23:32.700063",
+      "dialogue": {
+        "topic": "Hotteok street snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want hotteok?",
+            "korean": "호떡 먹을래?",
+            "romaja": "Hotteok meogeullae?",
+            "japanese": "호떡 먹을래?",
+            "romaji": "Hotteok meogeullae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds good!",
+            "korean": "응, 좋아!",
+            "romaja": "Eung, joa!",
+            "japanese": "응, 좋아!",
+            "romaji": "Eung, joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we buy one?",
+            "korean": "하나 살까?",
+            "romaja": "Hana salkka?",
+            "japanese": "하나 살까?",
+            "romaji": "Hana salkka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s share!",
+            "korean": "좋아, 같이 먹자!",
+            "romaja": "Joa, gachi meokja!",
+            "japanese": "좋아, 같이 먹자!",
+            "romaji": "Joa, gachi meokja!"
+          }
+        ]
+      }
     }
   ]
 }
