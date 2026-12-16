@@ -11879,6 +11879,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T02:02:48.042527",
+      "dialogue": {
+        "topic": "Festa com samba",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, party today?",
+            "target_text": "Oi, tem festa hoje?",
+            "japanese": "Oi, tem festa hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is samba!",
+            "target_text": "Tem sim, vai ter samba!",
+            "japanese": "Tem sim, vai ter samba!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I go with you?",
+            "target_text": "Posso ir com você?",
+            "japanese": "Posso ir com você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course! Let’s go now!",
+            "target_text": "Claro! Vamos agora!",
+            "japanese": "Claro! Vamos agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
