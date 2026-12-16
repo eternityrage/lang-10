@@ -12059,6 +12059,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T10:25:40.064021",
+      "dialogue": {
+        "topic": "Greeting and complimenting a jacket",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a nice jacket!",
+            "target_text": "¡Hola, qué bonita chaqueta!",
+            "japanese": "¡Hola, qué bonita chaqueta!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I like it a lot.",
+            "target_text": "¡Gracias! Me gusta mucho.",
+            "japanese": "¡Gracias! Me gusta mucho.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it new?",
+            "target_text": "¿Es nueva?",
+            "japanese": "¿Es nueva?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is new. Bye!",
+            "target_text": "Sí, es nueva. ¡Adiós!",
+            "japanese": "Sí, es nueva. ¡Adiós!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
