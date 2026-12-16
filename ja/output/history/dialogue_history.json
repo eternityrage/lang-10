@@ -10783,6 +10783,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T10:12:06.733410",
+      "dialogue": {
+        "topic": "Dating & Romance",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Movie tonight, Mug?",
+            "japanese": "こんや、えいがに いきますか？",
+            "romaji": "Konya, eiga ni ikimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I want to go.",
+            "japanese": "はい、いきたいです。",
+            "romaji": "Hai, ikitai desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Walk together with me?",
+            "japanese": "いっしょに あるきませんか？",
+            "romaji": "Issho ni arukimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am happy.",
+            "japanese": "はい、うれしいです。",
+            "romaji": "Hai, ureshii desu."
+          }
+        ]
+      }
     }
   ]
 }
