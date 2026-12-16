@@ -12023,6 +12023,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:11:32.245474",
+      "dialogue": {
+        "topic": "Buying cheese at the market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have cheese?",
+            "target_text": "Hola, ¿tiene queso?",
+            "japanese": "Hola, ¿tiene queso?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh cheese!",
+            "target_text": "¡Sí, queso fresco!",
+            "japanese": "¡Sí, queso fresco!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want a little.",
+            "target_text": "Quiero un poco.",
+            "japanese": "Quiero un poco.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here it is.",
+            "target_text": "Claro, aquí está.",
+            "japanese": "Claro, aquí está.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
