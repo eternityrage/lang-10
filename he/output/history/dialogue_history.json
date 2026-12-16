@@ -13479,6 +13479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T20:22:22.648591",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there hot coffee?",
+            "target_text": "שלום, יש קפה חם?",
+            "transliteration": "Shalom, yesh kafe cham?",
+            "japanese": "שלום, יש קפה חם?",
+            "romaji": "Shalom, yesh kafe cham?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the coffee is fresh and tasty!",
+            "target_text": "כן, הקפה טרי וטעים!",
+            "transliteration": "Ken, ha-kafe tari ve-ta'im!",
+            "japanese": "כן, הקפה טרי וטעים!",
+            "romaji": "Ken, ha-kafe tari ve-ta'im!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I also have a small cookie?",
+            "target_text": "אפשר גם עוגייה קטנה?",
+            "transliteration": "Efshar gam ugiyah ktanah?",
+            "japanese": "אפשר גם עוגייה קטנה?",
+            "romaji": "Efshar gam ugiyah ktanah?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go, enjoy!",
+            "target_text": "בטח, בבקשה ובתיאבון!",
+            "transliteration": "Betach, bevakashah u-vete'avon!",
+            "japanese": "בטח, בבקשה ובתיאבון!",
+            "romaji": "Betach, bevakashah u-vete'avon!"
+          }
+        ]
+      }
     }
   ]
 }
