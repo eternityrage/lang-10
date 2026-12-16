@@ -10847,6 +10847,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T20:16:05.947622",
+      "dialogue": {
+        "topic": "Going for a walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you free today?",
+            "japanese": "マグ、きょう ひま？",
+            "romaji": "Magu, kyou hima?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, I'm free.",
+            "japanese": "うん、ひまだよ。",
+            "romaji": "Un, hima da yo."
+          },
+          {
+            "speaker": "A",
+            "english": "Wanna take a walk?",
+            "japanese": "さんぽ いく？",
+            "romaji": "Sanpo iku?"
+          },
+          {
+            "speaker": "B",
+            "english": "For real? Nice!",
+            "japanese": "マジ？いいね！",
+            "romaji": "Maji? Ii ne!"
+          }
+        ]
+      }
     }
   ]
 }
