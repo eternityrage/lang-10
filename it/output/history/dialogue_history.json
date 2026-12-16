@@ -12203,6 +12203,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T23:56:41.896286",
+      "dialogue": {
+        "topic": "Buying a train ticket",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, a ticket to Rome?",
+            "target_text": "Buongiorno, un biglietto per Roma?",
+            "japanese": "Buongiorno, un biglietto per Roma?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, one way?",
+            "target_text": "Certo, solo andata?",
+            "japanese": "Certo, solo andata?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, how much is it?",
+            "target_text": "Sì, quanto costa?",
+            "japanese": "Sì, quanto costa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It costs ten euros.",
+            "target_text": "Costa dieci euro.",
+            "japanese": "Costa dieci euro.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
