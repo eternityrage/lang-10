@@ -13599,6 +13599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T17:29:57.440131",
+      "dialogue": {
+        "topic": "Bargaining for an apple",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much are apples?",
+            "chinese": "苹果多少钱？",
+            "pinyin": "Píngguǒ duōshao qián?",
+            "japanese": "苹果多少钱？",
+            "romaji": "Píngguǒ duōshao qián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Three yuan!",
+            "chinese": "三块钱！",
+            "pinyin": "Sān kuài qián!",
+            "japanese": "三块钱！",
+            "romaji": "Sān kuài qián!"
+          },
+          {
+            "speaker": "A",
+            "english": "Cheaper?",
+            "chinese": "便宜点？",
+            "pinyin": "Piányi diǎn?",
+            "japanese": "便宜点？",
+            "romaji": "Piányi diǎn?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, two yuan.",
+            "chinese": "好，两块。",
+            "pinyin": "Hǎo, liǎng kuài.",
+            "japanese": "好，两块。",
+            "romaji": "Hǎo, liǎng kuài."
+          }
+        ]
+      }
     }
   ]
 }
