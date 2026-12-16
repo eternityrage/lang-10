@@ -13319,6 +13319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T05:07:35.618426",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, got a hat?",
+            "target_text": "היי, יש לך כובע?",
+            "transliteration": "Hey, yesh lakh kova?",
+            "japanese": "היי, יש לך כובע?",
+            "romaji": "Hey, yesh lakh kova?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a big hat!",
+            "target_text": "כן, כובע גדול!",
+            "transliteration": "Ken, kova gadol!",
+            "japanese": "כן, כובע גדול!",
+            "romaji": "Ken, kova gadol!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we sit by the water?",
+            "target_text": "נשב ליד המים?",
+            "transliteration": "Neshev leyad hamayim?",
+            "japanese": "נשב ליד המים?",
+            "romaji": "Neshev leyad hamayim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fun at the beach!",
+            "target_text": "כן, כיף בחוף!",
+            "transliteration": "Ken, kef ba-khof!",
+            "japanese": "כן, כיף בחוף!",
+            "romaji": "Ken, kef ba-khof!"
+          }
+        ]
+      }
     }
   ]
 }
