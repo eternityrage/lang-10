@@ -11951,6 +11951,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:56:07.237897",
+      "dialogue": {
+        "topic": "Bakery Pão de Queijo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have cheese bread?",
+            "target_text": "Oi, tem pão de queijo?",
+            "japanese": "Oi, tem pão de queijo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's fresh!",
+            "target_text": "Sim, está fresquinho!",
+            "japanese": "Sim, está fresquinho!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much is each one?",
+            "target_text": "Quanto custa cada um?",
+            "japanese": "Quanto custa cada um?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Three reais each.",
+            "target_text": "Três reais cada um.",
+            "japanese": "Três reais cada um.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
