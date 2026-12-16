@@ -13399,6 +13399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T17:36:31.718016",
+      "dialogue": {
+        "topic": "Buying juice",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have juice?",
+            "russian": "Здравствуйте, у вас есть сок?",
+            "translit": "Zdravstvuyte, u vas yest' sok?",
+            "japanese": "Здравствуйте, у вас есть сок?",
+            "romaji": "Zdravstvuyte, u vas yest' sok?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, juice is right here!",
+            "russian": "Да, сок вот здесь!",
+            "translit": "Da, sok vot zdes'!",
+            "japanese": "Да, сок вот здесь!",
+            "romaji": "Da, sok vot zdes'!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is one juice?",
+            "russian": "Сколько стоит один сок?",
+            "translit": "Skol'ko stoit odin sok?",
+            "japanese": "Сколько стоит один сок?",
+            "romaji": "Skol'ko stoit odin sok?"
+          },
+          {
+            "speaker": "B",
+            "english": "One hundred rubles, please.",
+            "russian": "Сто рублей, пожалуйста.",
+            "translit": "Sto rubley, pozhaluysta.",
+            "japanese": "Сто рублей, пожалуйста.",
+            "romaji": "Sto rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
