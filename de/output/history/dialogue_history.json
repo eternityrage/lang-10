@@ -12167,6 +12167,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T17:10:35.416420",
+      "dialogue": {
+        "topic": "Cafe & Biergarten",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there cake?",
+            "target_text": "Hallo, gibt es Kuchen?",
+            "japanese": "Hallo, gibt es Kuchen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the apple cake is tasty!",
+            "target_text": "Ja, der Apfelkuchen ist lecker!",
+            "japanese": "Ja, der Apfelkuchen ist lecker!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, one piece please.",
+            "target_text": "Super, ein Stück bitte.",
+            "japanese": "Super, ein Stück bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, coming right away.",
+            "target_text": "Gern, kommt sofort.",
+            "japanese": "Gern, kommt sofort.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
