@@ -10751,6 +10751,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T07:59:04.187792",
+      "dialogue": {
+        "topic": "Milk for Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have milk?",
+            "japanese": "ミルクは ありますか？",
+            "romaji": "Miruku wa arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I do.",
+            "japanese": "はい、ありますよ。",
+            "romaji": "Hai, arimasu yo."
+          },
+          {
+            "speaker": "A",
+            "english": "A little, please.",
+            "japanese": "すこし ください。",
+            "romaji": "Sukoshi kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go. It's tasty.",
+            "japanese": "どうぞ。おいしいですよ。",
+            "romaji": "Douzo. Oishii desu yo."
+          }
+        ]
+      }
     }
   ]
 }
