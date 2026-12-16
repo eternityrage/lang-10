@@ -13359,6 +13359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T11:04:25.523885",
+      "dialogue": {
+        "topic": "Ordering Borsch & Pelmeni",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have borsch?",
+            "russian": "Здравствуйте, у вас есть борщ?",
+            "translit": "Zdravstvuyte, u vas yest borshch?",
+            "japanese": "Здравствуйте, у вас есть борщ?",
+            "romaji": "Zdravstvuyte, u vas yest borshch?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the borsch is very tasty!",
+            "russian": "Да, борщ очень вкусный!",
+            "translit": "Da, borshch ochen vkusnyy!",
+            "japanese": "Да, борщ очень вкусный!",
+            "romaji": "Da, borshch ochen vkusnyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "And pelmeni too, please.",
+            "russian": "И пельмени тоже, пожалуйста.",
+            "translit": "I pelmeni tozhe, pozhaluysta.",
+            "japanese": "И пельмени тоже, пожалуйста.",
+            "romaji": "I pelmeni tozhe, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, I’ll bring them now.",
+            "russian": "Конечно, сейчас принесу.",
+            "translit": "Konechno, seychas prinesu.",
+            "japanese": "Конечно, сейчас принесу.",
+            "romaji": "Konechno, seychas prinesu."
+          }
+        ]
+      }
     }
   ]
 }
