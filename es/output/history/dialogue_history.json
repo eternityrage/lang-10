@@ -12131,6 +12131,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T20:28:47.917855",
+      "dialogue": {
+        "topic": "Fiesta & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you want to dance a little?",
+            "target_text": "¿Quieres bailar un poco?",
+            "japanese": "¿Quieres bailar un poco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, I love it!",
+            "target_text": "¡Sí, claro, me encanta!",
+            "japanese": "¡Sí, claro, me encanta!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we drink something after?",
+            "target_text": "¿Tomamos algo después?",
+            "japanese": "¿Tomamos algo después?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, let’s go to the terrace.",
+            "target_text": "Perfecto, vamos a la terraza.",
+            "japanese": "Perfecto, vamos a la terraza.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
