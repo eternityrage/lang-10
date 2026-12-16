@@ -13639,6 +13639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T21:47:00.568800",
+      "dialogue": {
+        "topic": "Cool Compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi there!",
+            "chinese": "你好呀！",
+            "pinyin": "Nǐ hǎo ya!",
+            "japanese": "你好呀！",
+            "romaji": "Nǐ hǎo ya!"
+          },
+          {
+            "speaker": "B",
+            "english": "I’m great!",
+            "chinese": "我很好！",
+            "pinyin": "Wǒ hěn hǎo!",
+            "japanese": "我很好！",
+            "romaji": "Wǒ hěn hǎo!"
+          },
+          {
+            "speaker": "A",
+            "english": "You’re so cool!",
+            "chinese": "你真酷！",
+            "pinyin": "Nǐ zhēn kù!",
+            "japanese": "你真酷！",
+            "romaji": "Nǐ zhēn kù!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you!",
+            "chinese": "谢谢你！",
+            "pinyin": "Xièxie nǐ!",
+            "japanese": "谢谢你！",
+            "romaji": "Xièxie nǐ!"
+          }
+        ]
+      }
     }
   ]
 }
