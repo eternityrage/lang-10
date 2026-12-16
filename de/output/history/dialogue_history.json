@@ -12095,6 +12095,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:24:21.611793",
+      "dialogue": {
+        "topic": "Polite request for sugar",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have sugar?",
+            "target_text": "Entschuldigung, haben Sie Zucker?",
+            "japanese": "Entschuldigung, haben Sie Zucker?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, here you go.",
+            "target_text": "Ja, natürlich, hier bitte.",
+            "japanese": "Ja, natürlich, hier bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "May I take two?",
+            "target_text": "Darf ich zwei nehmen?",
+            "japanese": "Darf ich zwei nehmen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, take two.",
+            "target_text": "Klar, nehmen Sie zwei.",
+            "japanese": "Klar, nehmen Sie zwei.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
