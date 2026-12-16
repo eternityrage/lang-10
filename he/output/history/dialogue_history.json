@@ -13439,6 +13439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T16:03:12.756285",
+      "dialogue": {
+        "topic": "Shopping & Boutiques",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there a blue shirt?",
+            "target_text": "שלום, יש חולצה כחולה?",
+            "transliteration": "Shalom, yesh chultza kchula?",
+            "japanese": "שלום, יש חולצה כחולה?",
+            "romaji": "Shalom, yesh chultza kchula?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is a blue shirt!",
+            "target_text": "כן, יש חולצה כחולה!",
+            "transliteration": "Ken, yesh chultza kchula!",
+            "japanese": "כן, יש חולצה כחולה!",
+            "romaji": "Ken, yesh chultza kchula!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much does it cost?",
+            "target_text": "כמה היא עולה?",
+            "transliteration": "Kama hi ola?",
+            "japanese": "כמה היא עולה?",
+            "romaji": "Kama hi ola?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only fifty shekels.",
+            "target_text": "רק חמישים שקל.",
+            "transliteration": "Rak chamishim shekel.",
+            "japanese": "רק חמישים שקל.",
+            "romaji": "Rak chamishim shekel."
+          }
+        ]
+      }
     }
   ]
 }
