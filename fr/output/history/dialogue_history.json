@@ -12131,6 +12131,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:17:54.726252",
+      "dialogue": {
+        "topic": "Offering coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you want a coffee?",
+            "target_text": "Tu veux un café ?",
+            "japanese": "Tu veux un café ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Sugar or milk?",
+            "target_text": "Sucre ou lait ?",
+            "japanese": "Sucre ou lait ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Milk, thank you.",
+            "target_text": "Du lait, merci.",
+            "japanese": "Du lait, merci.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
