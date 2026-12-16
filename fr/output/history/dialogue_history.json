@@ -12203,6 +12203,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T16:16:17.187778",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, nice weather?",
+            "target_text": "Bonjour, il fait beau ?",
+            "japanese": "Bonjour, il fait beau ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very nice!",
+            "target_text": "Oui, très beau !",
+            "japanese": "Oui, très beau !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you going to the park?",
+            "target_text": "Vous allez au parc ?",
+            "japanese": "Vous allez au parc ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you soon!",
+            "target_text": "Oui, à bientôt !",
+            "japanese": "Oui, à bientôt !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
