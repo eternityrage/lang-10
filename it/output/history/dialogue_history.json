@@ -11987,6 +11987,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T01:37:00.566974",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, lovely square, right?",
+            "target_text": "Ciao, bella piazza, vero?",
+            "japanese": "Ciao, bella piazza, vero?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very lovely!",
+            "target_text": "Sì, molto bella!",
+            "japanese": "Sì, molto bella!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you waiting here?",
+            "target_text": "Aspetti qui?",
+            "japanese": "Aspetti qui?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, Marco arrives now!",
+            "target_text": "Sì, Marco arriva ora!",
+            "japanese": "Sì, Marco arriva ora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
