@@ -11987,6 +11987,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T11:10:47.396256",
+      "dialogue": {
+        "topic": "Street slang greeting and hangout",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What's up, all good?",
+            "target_text": "E aí, firmeza?",
+            "japanese": "E aí, firmeza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All good! And you?",
+            "target_text": "Firmeza! E você?",
+            "japanese": "Firmeza! E você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we hang out?",
+            "target_text": "Bora dar um rolê?",
+            "japanese": "Bora dar um rolê?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go, I'm in now!",
+            "target_text": "Bora, partiu agora!",
+            "japanese": "Bora, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
