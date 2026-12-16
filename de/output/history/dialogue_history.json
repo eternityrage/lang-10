@@ -12023,6 +12023,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T01:30:12.544658",
+      "dialogue": {
+        "topic": "Berlin Street Music",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you playing here?",
+            "target_text": "Hallo, spielst du hier?",
+            "japanese": "Hallo, spielst du hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it starts soon!",
+            "target_text": "Ja, gleich geht es los!",
+            "japanese": "Ja, gleich geht es los!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Sounds good, I will stay.",
+            "target_text": "Klingt gut, ich bleibe.",
+            "japanese": "Klingt gut, ich bleibe.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, have fun!",
+            "target_text": "Super, viel Spaß!",
+            "japanese": "Super, viel Spaß!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
