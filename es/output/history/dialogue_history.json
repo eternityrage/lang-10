@@ -11987,6 +11987,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T05:13:48.574553",
+      "dialogue": {
+        "topic": "Madrid & Barcelona",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Madrid or Barcelona?",
+            "target_text": "¿Madrid o Barcelona?",
+            "japanese": "¿Madrid o Barcelona?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Barcelona, I love it!",
+            "target_text": "¡Barcelona, me encanta!",
+            "japanese": "¡Barcelona, me encanta!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And Madrid?",
+            "target_text": "¿Y Madrid?",
+            "japanese": "¿Y Madrid?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Madrid is beautiful too.",
+            "target_text": "Madrid también es bonita.",
+            "japanese": "Madrid también es bonita.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
