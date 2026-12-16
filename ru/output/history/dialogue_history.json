@@ -13319,6 +13319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:49:52.802582",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have tea?",
+            "russian": "Здравствуйте, чай есть?",
+            "translit": "Zdravstvuyte, chay yest'?",
+            "japanese": "Здравствуйте, чай есть?",
+            "romaji": "Zdravstvuyte, chay yest'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we have tea!",
+            "russian": "Да, чай есть!",
+            "translit": "Da, chay yest'!",
+            "japanese": "Да, чай есть!",
+            "romaji": "Da, chay yest'!"
+          },
+          {
+            "speaker": "A",
+            "english": "With lemon, please?",
+            "russian": "С лимоном, пожалуйста?",
+            "translit": "S limonom, pozhaluysta?",
+            "japanese": "С лимоном, пожалуйста?",
+            "romaji": "S limonom, pozhaluysta?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, one minute!",
+            "russian": "Конечно, одну минуту!",
+            "translit": "Konechno, odnu minutu!",
+            "japanese": "Конечно, одну минуту!",
+            "romaji": "Konechno, odnu minutu!"
+          }
+        ]
+      }
     }
   ]
 }
