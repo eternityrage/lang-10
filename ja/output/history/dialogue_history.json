@@ -10687,6 +10687,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T01:04:36.886636",
+      "dialogue": {
+        "topic": "Travel & Transit",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, where is the station?",
+            "japanese": "マグ、えきはどこですか？",
+            "romaji": "Magu, eki wa doko desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's over there.",
+            "japanese": "あそこです。",
+            "romaji": "Asoko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is the train soon?",
+            "japanese": "でんしゃはすぐですか？",
+            "romaji": "Densha wa sugu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "japanese": "はい、いきましょう！",
+            "romaji": "Hai, ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
