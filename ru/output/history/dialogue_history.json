@@ -13239,6 +13239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T01:56:35.261840",
+      "dialogue": {
+        "topic": "Moscow Metro: Blue Line",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, where is the metro?",
+            "russian": "Здравствуйте, где метро?",
+            "translit": "Zdravstvuyte, gde metro?",
+            "japanese": "Здравствуйте, где метро?",
+            "romaji": "Zdravstvuyte, gde metro?"
+          },
+          {
+            "speaker": "B",
+            "english": "The metro is nearby, hooray!",
+            "russian": "Метро рядом, ура!",
+            "translit": "Metro ryadom, ura!",
+            "japanese": "Метро рядом, ура!",
+            "romaji": "Metro ryadom, ura!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do we need the blue line?",
+            "russian": "Нужна синяя линия?",
+            "translit": "Nuzhna sinyaya liniya?",
+            "japanese": "Нужна синяя линия?",
+            "romaji": "Nuzhna sinyaya liniya?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, blue line, let's go!",
+            "russian": "Да, синяя линия, поехали!",
+            "translit": "Da, sinyaya liniya, poyekhali!",
+            "japanese": "Да, синяя линия, поехали!",
+            "romaji": "Da, sinyaya liniya, poyekhali!"
+          }
+        ]
+      }
     }
   ]
 }
