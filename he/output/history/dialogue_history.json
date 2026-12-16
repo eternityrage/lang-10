@@ -13279,6 +13279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T01:10:57.753086",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, my friend!",
+            "target_text": "בוקר טוב, חבר שלי!",
+            "transliteration": "Boker tov, haver sheli!",
+            "japanese": "בוקר טוב, חבר שלי!",
+            "romaji": "Boker tov, haver sheli!"
+          },
+          {
+            "speaker": "B",
+            "english": "Morning! Everything is awesome.",
+            "target_text": "בוקר! הכל סבבה.",
+            "transliteration": "Boker! Hakol sababa.",
+            "japanese": "בוקר! הכל סבבה.",
+            "romaji": "Boker! Hakol sababa."
+          },
+          {
+            "speaker": "A",
+            "english": "Are you good today?",
+            "target_text": "אתה טוב היום?",
+            "transliteration": "Ata tov hayom?",
+            "japanese": "אתה טוב היום?",
+            "romaji": "Ata tov hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, great, bye!",
+            "target_text": "כן, מעולה, ביי!",
+            "transliteration": "Ken, me'uleh, bai!",
+            "japanese": "כן, מעולה, ביי!",
+            "romaji": "Ken, me'uleh, bai!"
+          }
+        ]
+      }
     }
   ]
 }
