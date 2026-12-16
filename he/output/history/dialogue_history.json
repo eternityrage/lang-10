@@ -13519,6 +13519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T23:31:32.311188",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this a taxi?",
+            "target_text": "שלום, זו מונית?",
+            "transliteration": "Shalom, zo monit?",
+            "japanese": "שלום, זו מונית?",
+            "romaji": "Shalom, zo monit?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly! Where to?",
+            "target_text": "כן, בשמחה! לאן?",
+            "transliteration": "Ken, besimcha! Le'an?",
+            "japanese": "כן, בשמחה! לאן?",
+            "romaji": "Ken, besimcha! Le'an?"
+          },
+          {
+            "speaker": "A",
+            "english": "To the central station, please.",
+            "target_text": "לתחנה המרכזית, בבקשה.",
+            "transliteration": "La-tachana ha-merkazit, bevakasha.",
+            "japanese": "לתחנה המרכזית, בבקשה.",
+            "romaji": "La-tachana ha-merkazit, bevakasha."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, we go now.",
+            "target_text": "בסדר, נוסעים עכשיו.",
+            "transliteration": "Beseder, nos'im achshav.",
+            "japanese": "בסדר, נוסעים עכשיו.",
+            "romaji": "Beseder, nos'im achshav."
+          }
+        ]
+      }
     }
   ]
 }
