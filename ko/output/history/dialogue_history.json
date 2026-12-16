@@ -13439,6 +13439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T21:38:46.590231",
+      "dialogue": {
+        "topic": "Gangnam cafe latte",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Gangnam cafe, shall we go?",
+            "korean": "강남 카페 갈래?",
+            "romaja": "Gangnam kape gallae?",
+            "japanese": "강남 카페 갈래?",
+            "romaji": "Gangnam kape gallae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's drink lattes!",
+            "korean": "좋아, 라떼 마시자!",
+            "romaja": "Joa, latte masija!",
+            "japanese": "좋아, 라떼 마시자!",
+            "romaji": "Joa, latte masija!"
+          },
+          {
+            "speaker": "A",
+            "english": "How about iced lattes?",
+            "korean": "아이스 라떼 어때?",
+            "romaja": "Aiseu latte eottae?",
+            "japanese": "아이스 라떼 어때?",
+            "romaji": "Aiseu latte eottae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Good, let's go now!",
+            "korean": "좋아, 바로 가자!",
+            "romaja": "Joa, baro gaja!",
+            "japanese": "좋아, 바로 가자!",
+            "romaji": "Joa, baro gaja!"
+          }
+        ]
+      }
     }
   ]
 }
