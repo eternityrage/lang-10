@@ -13319,6 +13319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:37:07.506458",
+      "dialogue": {
+        "topic": "Because of You",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you happy today?",
+            "korean": "오늘 기분 좋아요?",
+            "romaja": "Oneul gibun joayo?",
+            "japanese": "오늘 기분 좋아요?",
+            "romaji": "Oneul gibun joayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very happy!",
+            "korean": "네, 아주 좋아요!",
+            "romaja": "Ne, aju joayo!",
+            "japanese": "네, 아주 좋아요!",
+            "romaji": "Ne, aju joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Why? Because of me?",
+            "korean": "왜요? 저 때문이에요?",
+            "romaja": "Waeyo? jeo ttaemunieyo?",
+            "japanese": "왜요? 저 때문이에요?",
+            "romaji": "Waeyo? jeo ttaemunieyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, because of you.",
+            "korean": "네, 당신 때문이에요.",
+            "romaja": "Ne, dangsin ttaemunieyo.",
+            "japanese": "네, 당신 때문이에요.",
+            "romaji": "Ne, dangsin ttaemunieyo."
+          }
+        ]
+      }
     }
   ]
 }
