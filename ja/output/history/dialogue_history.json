@@ -10815,6 +10815,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T15:55:57.590934",
+      "dialogue": {
+        "topic": "Anime Quote: Big Dream",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you ready?",
+            "japanese": "マグさん、じゅんびはいいですか？",
+            "romaji": "Magu-san, junbi wa ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I am ready.",
+            "japanese": "はい！じゅんびはいいです。",
+            "romaji": "Hai! Junbi wa ii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Let's go, friend!",
+            "japanese": "ともだち、行きましょう！",
+            "romaji": "Tomodachi, ikimashou!"
+          },
+          {
+            "speaker": "B",
+            "english": "Our dream is big!",
+            "japanese": "ゆめは大きいです！",
+            "romaji": "Yume wa ookii desu!"
+          }
+        ]
+      }
     }
   ]
 }
