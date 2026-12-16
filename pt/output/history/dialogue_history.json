@@ -12059,6 +12059,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T22:14:20.075489",
+      "dialogue": {
+        "topic": "Travel & Uber in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good afternoon, are you going to Pinheiros?",
+            "target_text": "Boa tarde, vai para Pinheiros?",
+            "japanese": "Boa tarde, vai para Pinheiros?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "target_text": "Sim, vamos agora!",
+            "japanese": "Sim, vamos agora!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is there much traffic?",
+            "target_text": "Tem muito trânsito?",
+            "japanese": "Tem muito trânsito?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, we'll arrive fast!",
+            "target_text": "Não, chegamos rápido!",
+            "japanese": "Não, chegamos rápido!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
