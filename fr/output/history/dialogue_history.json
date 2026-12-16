@@ -12095,6 +12095,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T05:20:11.140190",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are you from here?",
+            "target_text": "Bonjour, vous êtes d’ici ?",
+            "japanese": "Bonjour, vous êtes d’ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I live here!",
+            "target_text": "Oui, j’habite ici !",
+            "japanese": "Oui, j’habite ici !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the street quiet?",
+            "target_text": "La rue est calme ?",
+            "japanese": "La rue est calme ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very quiet, see you soon!",
+            "target_text": "Oui, très calme, à bientôt !",
+            "japanese": "Oui, très calme, à bientôt !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
