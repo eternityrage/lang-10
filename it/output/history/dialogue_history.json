@@ -12059,6 +12059,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:30:37.462028",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you in the square?",
+            "target_text": "Ciao, sei in piazza?",
+            "japanese": "Ciao, sei in piazza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, what a beautiful day!",
+            "target_text": "Sì, che bella giornata!",
+            "japanese": "Sì, che bella giornata!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we take a walk?",
+            "target_text": "Facciamo due passi?",
+            "japanese": "Facciamo due passi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's go together!",
+            "target_text": "Certo, andiamo insieme!",
+            "japanese": "Certo, andiamo insieme!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
