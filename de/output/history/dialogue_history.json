@@ -12131,6 +12131,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T10:38:33.490570",
+      "dialogue": {
+        "topic": "Polite request for water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, a water, please?",
+            "target_text": "Entschuldigung, ein Wasser, bitte?",
+            "japanese": "Entschuldigung, ein Wasser, bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With ice, please.",
+            "target_text": "Mit Eis, bitte.",
+            "japanese": "Mit Eis, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, coming right away.",
+            "target_text": "Natürlich, kommt sofort.",
+            "japanese": "Natürlich, kommt sofort.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
