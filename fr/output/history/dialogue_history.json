@@ -12239,6 +12239,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T21:03:01.156159",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you waiting for the bus?",
+            "target_text": "Salut, tu attends le bus ?",
+            "japanese": "Salut, tu attends le bus ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it arrives soon!",
+            "target_text": "Oui, il arrive bientôt !",
+            "japanese": "Oui, il arrive bientôt !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, me too!",
+            "target_text": "Super, moi aussi !",
+            "japanese": "Super, moi aussi !",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, let’s stay together!",
+            "target_text": "Parfait, restons ensemble !",
+            "japanese": "Parfait, restons ensemble !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
