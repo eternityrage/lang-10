@@ -13359,6 +13359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T10:51:36.015037",
+      "dialogue": {
+        "topic": "A Sweet Compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you look pretty today.",
+            "korean": "안녕, 오늘 예쁘다.",
+            "romaja": "Annyeong, oneul yeppeuda.",
+            "japanese": "안녕, 오늘 예쁘다.",
+            "romaji": "Annyeong, oneul yeppeuda."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, I'm so happy!",
+            "korean": "고마워, 너무 기뻐!",
+            "romaja": "Gomawo, neomu gippeo!",
+            "japanese": "고마워, 너무 기뻐!",
+            "romaji": "Gomawo, neomu gippeo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk together?",
+            "korean": "우리 같이 걸을까?",
+            "romaja": "Uri gachi georeulkka?",
+            "japanese": "우리 같이 걸을까?",
+            "romaji": "Uri gachi georeulkka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, today feels exciting.",
+            "korean": "좋아, 오늘 정말 설렌다.",
+            "romaja": "Joa, oneul jeongmal seollenda.",
+            "japanese": "좋아, 오늘 정말 설렌다.",
+            "romaji": "Joa, oneul jeongmal seollenda."
+          }
+        ]
+      }
     }
   ]
 }
