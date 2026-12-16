@@ -13359,6 +13359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:05:20.568286",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, all good?",
+            "target_text": "בוקר טוב, הכול טוב?",
+            "transliteration": "Boker tov, hakol tov?",
+            "japanese": "בוקר טוב, הכול טוב?",
+            "romaji": "Boker tov, hakol tov?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, great, thanks!",
+            "target_text": "כן, מעולה, תודה!",
+            "transliteration": "Ken, me'uleh, toda!",
+            "japanese": "כן, מעולה, תודה!",
+            "romaji": "Ken, me'uleh, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Nice, see you later?",
+            "target_text": "יופי, נתראה אחר כך?",
+            "transliteration": "Yofi, nit'ra'eh achar kach?",
+            "japanese": "יופי, נתראה אחר כך?",
+            "romaji": "Yofi, nit'ra'eh achar kach?"
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, bye, see you!",
+            "target_text": "סבבה, ביי, להתראות!",
+            "transliteration": "Sababa, bye, lehitra'ot!",
+            "japanese": "סבבה, ביי, להתראות!",
+            "romaji": "Sababa, bye, lehitra'ot!"
+          }
+        ]
+      }
     }
   ]
 }
