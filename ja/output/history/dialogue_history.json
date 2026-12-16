@@ -10879,6 +10879,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-16T23:25:17.519796",
+      "dialogue": {
+        "topic": "Shopping & Fashion",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this bag cute?",
+            "japanese": "マグ、この かばん かわいい？",
+            "romaji": "Magu, kono kaban kawaii?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cute.",
+            "japanese": "うん、とても かわいいよ。",
+            "romaji": "Un, totemo kawaii yo."
+          },
+          {
+            "speaker": "A",
+            "english": "Is this five hundred yen?",
+            "japanese": "これは ごひゃくえん ですか？",
+            "romaji": "Kore wa gohyaku en desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is cheap.",
+            "japanese": "はい、やすい ですよ。",
+            "romaji": "Hai, yasui desu yo."
+          }
+        ]
+      }
     }
   ]
 }
