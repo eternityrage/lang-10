@@ -12167,6 +12167,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T12:34:19.246662",
+      "dialogue": {
+        "topic": "Coffee with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have coffee?",
+            "target_text": "Oi, você tem café?",
+            "japanese": "Oi, você tem café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I do, it’s fresh!",
+            "target_text": "Tenho, está fresquinho!",
+            "japanese": "Tenho, está fresquinho!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have some?",
+            "target_text": "Posso tomar um pouco?",
+            "japanese": "Posso tomar um pouco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, sit here!",
+            "target_text": "Claro, senta aqui!",
+            "japanese": "Claro, senta aqui!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
