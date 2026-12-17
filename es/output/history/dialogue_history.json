@@ -12203,6 +12203,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T03:25:42.222712",
+      "dialogue": {
+        "topic": "Greeting and complimenting a shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a pretty shirt!",
+            "target_text": "¡Hola, qué bonita camisa!",
+            "japanese": "¡Hola, qué bonita camisa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! It is new.",
+            "target_text": "¡Gracias! Es nueva.",
+            "japanese": "¡Gracias! Es nueva.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It looks very good on you.",
+            "target_text": "Te queda muy bien.",
+            "japanese": "Te queda muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "How kind! Have a good day.",
+            "target_text": "¡Qué amable! Buen día.",
+            "japanese": "¡Qué amable! Buen día.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
