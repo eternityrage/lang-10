@@ -13519,6 +13519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T03:51:23.420192",
+      "dialogue": {
+        "topic": "Hongdae cafe latte, Gangnam next",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Coffee in Hongdae?",
+            "korean": "홍대에서 커피 마실래요?",
+            "romaja": "Hongdae-eseo keopi masillaeyo?",
+            "japanese": "홍대에서 커피 마실래요?",
+            "romaji": "Hongdae-eseo keopi masillaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds great!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "This latte is famous.",
+            "korean": "여기 라테 유명해요.",
+            "romaja": "Yeogi rate yumyeonghaeyo.",
+            "japanese": "여기 라테 유명해요.",
+            "romaji": "Yeogi rate yumyeonghaeyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Good, Gangnam next time.",
+            "korean": "좋아요, 다음엔 강남 가요.",
+            "romaja": "Joayo, daeumen Gangnam gayo.",
+            "japanese": "좋아요, 다음엔 강남 가요.",
+            "romaji": "Joayo, daeumen Gangnam gayo."
+          }
+        ]
+      }
     }
   ]
 }
