@@ -12275,6 +12275,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T03:38:41.161761",
+      "dialogue": {
+        "topic": "Bakery & Bretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one pretzel, please?",
+            "target_text": "Hallo, eine Brezel, bitte?",
+            "japanese": "Hallo, eine Brezel, bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With pleasure, with butter?",
+            "target_text": "Sehr gern, mit Butter?",
+            "japanese": "Sehr gern, mit Butter?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, with butter, please.",
+            "target_text": "Ja, mit Butter, bitte.",
+            "japanese": "Ja, mit Butter, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here, enjoy your meal!",
+            "target_text": "Hier, guten Appetit!",
+            "japanese": "Hier, guten Appetit!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
