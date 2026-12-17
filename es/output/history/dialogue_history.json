@@ -12275,6 +12275,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T17:26:47.796479",
+      "dialogue": {
+        "topic": "Greeting and compliment: pretty dress",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a pretty dress!",
+            "target_text": "Hola, ¡qué bonito vestido!",
+            "japanese": "Hola, ¡qué bonito vestido!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I like it a lot.",
+            "target_text": "¡Gracias! Me gusta mucho.",
+            "japanese": "¡Gracias! Me gusta mucho.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it a new dress?",
+            "target_text": "¿Es un vestido nuevo?",
+            "japanese": "¿Es un vestido nuevo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very comfortable.",
+            "target_text": "Sí, es muy cómodo.",
+            "japanese": "Sí, es muy cómodo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
