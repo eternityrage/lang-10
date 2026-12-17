@@ -12419,6 +12419,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T21:26:22.574152",
+      "dialogue": {
+        "topic": "Sharing an umbrella",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is it raining?",
+            "target_text": "Salut, il pleut ?",
+            "japanese": "Salut, il pleut ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I have an umbrella!",
+            "target_text": "Oui, j'ai un parapluie !",
+            "japanese": "Oui, j'ai un parapluie !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Will you share it?",
+            "target_text": "Tu le partages ?",
+            "japanese": "Tu le partages ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, come!",
+            "target_text": "Bien sûr, viens !",
+            "japanese": "Bien sûr, viens !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
