@@ -10975,6 +10975,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T17:12:02.286943",
+      "dialogue": {
+        "topic": "Buying a cute bag",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this bag cute?",
+            "japanese": "このバッグ、かわいいですか？",
+            "romaji": "Kono baggu, kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Very cute.",
+            "japanese": "はい！とてもかわいいです。",
+            "romaji": "Hai! Totemo kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "japanese": "いくらですか？",
+            "romaji": "Ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's 500 yen.",
+            "japanese": "ごひゃくえんです。",
+            "romaji": "Gohyaku en desu."
+          }
+        ]
+      }
     }
   ]
 }
