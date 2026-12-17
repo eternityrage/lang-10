@@ -13479,6 +13479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T00:02:58.634605",
+      "dialogue": {
+        "topic": "Walking together with fluttering hearts",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we walk together?",
+            "korean": "우리 같이 걸을래요?",
+            "romaja": "Uri gachi georeullaeyo?",
+            "japanese": "우리 같이 걸을래요?",
+            "romaji": "Uri gachi georeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like it!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "May I hold your hand?",
+            "korean": "손 잡아도 돼요?",
+            "romaja": "Son jabado dwaeyo?",
+            "japanese": "손 잡아도 돼요?",
+            "romaji": "Son jabado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, my heart is fluttering.",
+            "korean": "네, 마음이 두근두근해요.",
+            "romaja": "Ne, maeumi dugeundugeunhaeyo.",
+            "japanese": "네, 마음이 두근두근해요.",
+            "romaji": "Ne, maeumi dugeundugeunhaeyo."
+          }
+        ]
+      }
     }
   ]
 }
