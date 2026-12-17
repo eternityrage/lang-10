@@ -13559,6 +13559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T12:15:32.235322",
+      "dialogue": {
+        "topic": "Cute hand-holding moment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Why so pretty today?",
+            "korean": "오늘 왜 예뻐?",
+            "romaja": "Oneul wae yeppeo?",
+            "japanese": "오늘 왜 예뻐?",
+            "romaji": "Oneul wae yeppeo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Because I see you!",
+            "korean": "너 봐서 그래!",
+            "romaja": "Neo bwaseo geurae!",
+            "japanese": "너 봐서 그래!",
+            "romaji": "Neo bwaseo geurae!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we hold hands?",
+            "korean": "우리 손 잡을래?",
+            "romaja": "Uri son jabeullae?",
+            "japanese": "우리 손 잡을래?",
+            "romaji": "Uri son jabeullae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, my heart flutters!",
+            "korean": "좋아, 너무 설레!",
+            "romaja": "Joa, neomu seolle!",
+            "japanese": "좋아, 너무 설레!",
+            "romaji": "Joa, neomu seolle!"
+          }
+        ]
+      }
     }
   ]
 }
