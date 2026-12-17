@@ -13599,6 +13599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T11:44:09.469626",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there spicy hummus?",
+            "target_text": "שלום, יש חומוס חריף?",
+            "transliteration": "Shalom, yesh hummus charif?",
+            "japanese": "שלום, יש חומוס חריף?",
+            "romaji": "Shalom, yesh hummus charif?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very tasty!",
+            "target_text": "כן, הוא טעים מאוד!",
+            "transliteration": "Ken, hu ta'im me'od!",
+            "japanese": "כן, הוא טעים מאוד!",
+            "romaji": "Ken, hu ta'im me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I also have a small salad?",
+            "target_text": "אפשר גם סלט קטן?",
+            "transliteration": "Efshar gam salat katan?",
+            "japanese": "אפשר גם סלט קטן?",
+            "romaji": "Efshar gam salat katan?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is the small salad!",
+            "target_text": "בטח, הנה הסלט הקטן!",
+            "transliteration": "Betach, hine ha-salat ha-katan!",
+            "japanese": "בטח, הנה הסלט הקטן!",
+            "romaji": "Betach, hine ha-salat ha-katan!"
+          }
+        ]
+      }
     }
   ]
 }
