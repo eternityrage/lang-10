@@ -12239,6 +12239,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T03:45:06.820071",
+      "dialogue": {
+        "topic": "Espresso Bar & Cornetto",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, a warm cornetto?",
+            "target_text": "Buongiorno, un cornetto caldo?",
+            "japanese": "Buongiorno, un cornetto caldo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, just baked!",
+            "target_text": "Certo, è appena sfornato!",
+            "japanese": "Certo, è appena sfornato!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And an espresso, thanks.",
+            "target_text": "E un espresso, grazie.",
+            "japanese": "E un espresso, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, enjoy breakfast!",
+            "target_text": "Subito, buona colazione!",
+            "japanese": "Subito, buona colazione!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
