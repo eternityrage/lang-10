@@ -12347,6 +12347,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T17:39:37.117623",
+      "dialogue": {
+        "topic": "Polite request: open the door",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can you help me?",
+            "target_text": "Können Sie mir helfen?",
+            "japanese": "Können Sie mir helfen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Please open the door.",
+            "target_text": "Bitte öffnen Sie die Tür.",
+            "japanese": "Bitte öffnen Sie die Tür.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, no problem!",
+            "target_text": "Natürlich, kein Problem!",
+            "japanese": "Natürlich, kein Problem!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
