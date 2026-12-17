@@ -13759,6 +13759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T12:21:50.670584",
+      "dialogue": {
+        "topic": "Night Market Stinky Tofu",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is stinky tofu fragrant?",
+            "chinese": "臭豆腐香吗？",
+            "pinyin": "Chòu dòufu xiāng ma?",
+            "japanese": "臭豆腐香吗？",
+            "romaji": "Chòu dòufu xiāng ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very fragrant!",
+            "chinese": "很香！",
+            "pinyin": "Hěn xiāng!",
+            "japanese": "很香！",
+            "romaji": "Hěn xiāng!"
+          },
+          {
+            "speaker": "A",
+            "english": "I want one serving.",
+            "chinese": "我要一份。",
+            "pinyin": "Wǒ yào yí fèn.",
+            "japanese": "我要一份。",
+            "romaji": "Wǒ yào yí fèn."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, coming now!",
+            "chinese": "好，马上来！",
+            "pinyin": "Hǎo, mǎshàng lái!",
+            "japanese": "好，马上来！",
+            "romaji": "Hǎo, mǎshàng lái!"
+          }
+        ]
+      }
     }
   ]
 }
