@@ -13639,6 +13639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T17:20:26.597164",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are we going to the beach now?",
+            "target_text": "הולכים לים עכשיו?",
+            "transliteration": "Holkhim layam akhshav?",
+            "japanese": "הולכים לים עכשיו?",
+            "romaji": "Holkhim layam akhshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the beach is fun!",
+            "target_text": "כן, הים כיף!",
+            "transliteration": "Ken, hayam kef!",
+            "japanese": "כן, הים כיף!",
+            "romaji": "Ken, hayam kef!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have a hat?",
+            "target_text": "יש לך כובע?",
+            "transliteration": "Yesh lekha kova?",
+            "japanese": "יש לך כובע?",
+            "romaji": "Yesh lekha kova?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "target_text": "כן, בוא נלך!",
+            "transliteration": "Ken, bo nelekh!",
+            "japanese": "כן, בוא נלך!",
+            "romaji": "Ken, bo nelekh!"
+          }
+        ]
+      }
     }
   ]
 }
