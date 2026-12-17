@@ -12311,6 +12311,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T21:19:45.330728",
+      "dialogue": {
+        "topic": "Café con leche",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have coffee with milk?",
+            "target_text": "Hola, ¿hay café con leche?",
+            "japanese": "Hola, ¿hay café con leche?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's very good!",
+            "target_text": "¡Sí, está muy bueno!",
+            "japanese": "¡Sí, está muy bueno!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a small omelet?",
+            "target_text": "¿Y una tortilla pequeña?",
+            "japanese": "¿Y una tortilla pequeña?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, right away.",
+            "target_text": "Claro, ahora mismo.",
+            "japanese": "Claro, ahora mismo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
