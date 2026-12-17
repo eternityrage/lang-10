@@ -12239,6 +12239,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T11:50:16.195124",
+      "dialogue": {
+        "topic": "Greeting and complimenting a smile",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! What a nice smile.",
+            "target_text": "¡Hola! Qué bonita sonrisa.",
+            "japanese": "¡Hola! Qué bonita sonrisa.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! You smile too.",
+            "target_text": "¡Gracias! Tú también sonríes.",
+            "japanese": "¡Gracias! Tú también sonríes.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I like your energy.",
+            "target_text": "Me gusta tu energía.",
+            "japanese": "Me gusta tu energía.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "How kind! Good day.",
+            "target_text": "¡Qué amable! Buen día.",
+            "japanese": "¡Qué amable! Buen día.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
