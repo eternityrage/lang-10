@@ -11007,6 +11007,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T21:06:58.470520",
+      "dialogue": {
+        "topic": "A cute walk date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you free today?",
+            "japanese": "きょう、ひまですか？",
+            "romaji": "Kyou, hima desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am free.",
+            "japanese": "はい、ひまです。",
+            "romaji": "Hai, hima desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk together?",
+            "japanese": "いっしょに さんぽ しますか？",
+            "romaji": "Issho ni sanpo shimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am happy!",
+            "japanese": "はい、うれしいです！",
+            "romaji": "Hai, ureshii desu!"
+          }
+        ]
+      }
     }
   ]
 }
