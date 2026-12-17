@@ -13639,6 +13639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T21:44:43.704828",
+      "dialogue": {
+        "topic": "Cute K-Drama: Did You Miss Me?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you miss me?",
+            "korean": "나 보고 싶었어?",
+            "romaja": "Na bogo sipeosseo?",
+            "japanese": "나 보고 싶었어?",
+            "romaji": "Na bogo sipeosseo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I missed you!",
+            "korean": "응, 정말 보고 싶었어!",
+            "romaja": "Eung, jeongmal bogo sipeosseo!",
+            "japanese": "응, 정말 보고 싶었어!",
+            "romaji": "Eung, jeongmal bogo sipeosseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "I missed you too.",
+            "korean": "나도 많이 보고 싶었어.",
+            "romaja": "Nado mani bogo sipeosseo.",
+            "japanese": "나도 많이 보고 싶었어.",
+            "romaji": "Nado mani bogo sipeosseo."
+          },
+          {
+            "speaker": "B",
+            "english": "Then hug me, please!",
+            "korean": "그럼, 꼭 안아 줘!",
+            "romaja": "Geureom, kkok ana jwo!",
+            "japanese": "그럼, 꼭 안아 줘!",
+            "romaji": "Geureom, kkok ana jwo!"
+          }
+        ]
+      }
     }
   ]
 }
