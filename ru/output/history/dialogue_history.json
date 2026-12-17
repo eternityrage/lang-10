@@ -13519,6 +13519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T04:03:57.083157",
+      "dialogue": {
+        "topic": "Street Greetings & Friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! Are you my neighbor?",
+            "russian": "Привет! Ты мой сосед?",
+            "translit": "Privet! Ty moy sosed?",
+            "japanese": "Привет! Ты мой сосед?",
+            "romaji": "Privet! Ty moy sosed?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, glad to see you!",
+            "russian": "Да, рад тебя видеть!",
+            "translit": "Da, rad tebya videt!",
+            "japanese": "Да, рад тебя видеть!",
+            "romaji": "Da, rad tebya videt!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, shall we be friends?",
+            "russian": "Отлично, будем друзьями?",
+            "translit": "Otlichno, budem druzyami?",
+            "japanese": "Отлично, будем друзьями?",
+            "romaji": "Otlichno, budem druzyami?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, now we are friends!",
+            "russian": "Да, теперь мы друзья!",
+            "translit": "Da, teper my druzya!",
+            "japanese": "Да, теперь мы друзья!",
+            "romaji": "Da, teper my druzya!"
+          }
+        ]
+      }
     }
   ]
 }
