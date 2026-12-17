@@ -12239,6 +12239,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T22:03:46.119577",
+      "dialogue": {
+        "topic": "Party & Samba Vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, did the music start?",
+            "target_text": "Oi, a música começou?",
+            "japanese": "Oi, a música começou?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it started! What joy!",
+            "target_text": "Começou sim, que alegria!",
+            "japanese": "Começou sim, que alegria!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I dance here?",
+            "target_text": "Posso dançar aqui?",
+            "japanese": "Posso dançar aqui?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, come samba!",
+            "target_text": "Pode sim, vem sambar!",
+            "japanese": "Pode sim, vem sambar!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
