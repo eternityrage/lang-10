@@ -10943,6 +10943,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T11:37:43.799784",
+      "dialogue": {
+        "topic": "Convenience store bag and chopsticks",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you need a bag?",
+            "japanese": "ふくろは いりますか？",
+            "romaji": "Fukuro wa irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, one please.",
+            "japanese": "はい、ひとつ ください。",
+            "romaji": "Hai, hitotsu kudasai."
+          },
+          {
+            "speaker": "A",
+            "english": "Need chopsticks too?",
+            "japanese": "おはしも いりますか？",
+            "romaji": "Ohashi mo irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, I'm okay.",
+            "japanese": "いいえ、だいじょうぶです。",
+            "romaji": "Iie, daijoubu desu."
+          }
+        ]
+      }
     }
   ]
 }
