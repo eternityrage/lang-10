@@ -12311,6 +12311,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T17:46:10.778851",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, a small cone?",
+            "target_text": "Buongiorno, un cono piccolo?",
+            "japanese": "Buongiorno, un cono piccolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, what flavor would you like?",
+            "target_text": "Certo, che gusto vuole?",
+            "japanese": "Certo, che gusto vuole?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’d like strawberry and lemon.",
+            "target_text": "Vorrei fragola e limone.",
+            "japanese": "Vorrei fragola e limone.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, it’s three euros.",
+            "target_text": "Subito, sono tre euro.",
+            "japanese": "Subito, sono tre euro.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
