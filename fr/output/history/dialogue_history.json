@@ -12311,6 +12311,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T03:32:00.942464",
+      "dialogue": {
+        "topic": "Buying a warm baguette",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one baguette, please?",
+            "target_text": "Bonjour, une baguette, s'il vous plaît ?",
+            "japanese": "Bonjour, une baguette, s'il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it warm?",
+            "target_text": "Elle est chaude ?",
+            "japanese": "Elle est chaude ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very warm.",
+            "target_text": "Oui, très chaude.",
+            "japanese": "Oui, très chaude.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
