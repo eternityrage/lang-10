@@ -12203,6 +12203,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T18:12:46.390259",
+      "dialogue": {
+        "topic": "Street Slang & Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all cool there?",
+            "target_text": "Fala, suave por aí?",
+            "japanese": "Fala, suave por aí?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Super cool, and you?",
+            "target_text": "Suave demais, e você?",
+            "japanese": "Suave demais, e você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’m cool too!",
+            "target_text": "Tô suave também!",
+            "japanese": "Tô suave também!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, see you later!",
+            "target_text": "Fechou, até mais!",
+            "japanese": "Fechou, até mais!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
