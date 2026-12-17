@@ -13679,6 +13679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T21:13:27.309845",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, taxi to the hotel?",
+            "target_text": "סליחה, מונית למלון?",
+            "transliteration": "Slicha, monit la-malon?",
+            "japanese": "סליחה, מונית למלון?",
+            "romaji": "Slicha, monit la-malon?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly! Get in.",
+            "target_text": "כן, בשמחה! תיכנס.",
+            "transliteration": "Ken, be-simcha! Tikanes.",
+            "japanese": "כן, בשמחה! תיכנס.",
+            "romaji": "Ken, be-simcha! Tikanes."
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far from here?",
+            "target_text": "זה רחוק מפה?",
+            "transliteration": "Ze rachok mi-po?",
+            "japanese": "זה רחוק מפה?",
+            "romaji": "Ze rachok mi-po?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, five minutes.",
+            "target_text": "לא, חמש דקות.",
+            "transliteration": "Lo, chamesh dakot.",
+            "japanese": "לא, חמש דקות.",
+            "romaji": "Lo, chamesh dakot."
+          }
+        ]
+      }
     }
   ]
 }
