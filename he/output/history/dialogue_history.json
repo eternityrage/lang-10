@@ -13559,6 +13559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T03:19:26.339303",
+      "dialogue": {
+        "topic": "Tel Aviv street directions to the sea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where's the sea?",
+            "target_text": "סליחה, איפה הים?",
+            "transliteration": "Slicha, eifo hayam?",
+            "japanese": "סליחה, איפה הים?",
+            "romaji": "Slicha, eifo hayam?"
+          },
+          {
+            "speaker": "B",
+            "english": "The sea is very close!",
+            "target_text": "הים קרוב מאוד!",
+            "transliteration": "Hayam karov me'od!",
+            "japanese": "הים קרוב מאוד!",
+            "romaji": "Hayam karov me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "How do I get there?",
+            "target_text": "איך מגיעים לשם?",
+            "transliteration": "Eich magi'im lesham?",
+            "japanese": "איך מגיעים לשם?",
+            "romaji": "Eich magi'im lesham?"
+          },
+          {
+            "speaker": "B",
+            "english": "Straight, then right.",
+            "target_text": "ישר, ואז ימינה.",
+            "transliteration": "Yashar, ve'az yamina.",
+            "japanese": "ישר, ואז ימינה.",
+            "romaji": "Yashar, ve'az yamina."
+          }
+        ]
+      }
     }
   ]
 }
