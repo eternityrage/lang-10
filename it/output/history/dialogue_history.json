@@ -12275,6 +12275,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T12:09:06.275293",
+      "dialogue": {
+        "topic": "Gesture and slang: boh",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what means “boh”?",
+            "target_text": "Ciao, che significa “boh”?",
+            "japanese": "Ciao, che significa “boh”?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: I don’t know!",
+            "target_text": "Vuol dire: non lo so!",
+            "japanese": "Vuol dire: non lo so!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And this gesture?",
+            "target_text": "E questo gesto?",
+            "japanese": "E questo gesto?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Shoulders up: boh!",
+            "target_text": "Spalle su: boh!",
+            "japanese": "Spalle su: boh!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
