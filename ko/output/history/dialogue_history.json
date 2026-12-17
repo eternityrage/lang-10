@@ -13599,6 +13599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T17:52:36.839832",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want late-night pocha?",
+            "korean": "밤 포차 갈래요?",
+            "romaja": "Bam pocha gallaeyo?",
+            "japanese": "밤 포차 갈래요?",
+            "romaji": "Bam pocha gallaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds great!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "What should we eat?",
+            "korean": "우리 뭐 먹을까요?",
+            "romaja": "Uri mwo meogeulkkayo?",
+            "japanese": "우리 뭐 먹을까요?",
+            "romaji": "Uri mwo meogeulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s eat skewers!",
+            "korean": "꼬치 먹어요!",
+            "romaja": "Kkochi meogeoyo!",
+            "japanese": "꼬치 먹어요!",
+            "romaji": "Kkochi meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
