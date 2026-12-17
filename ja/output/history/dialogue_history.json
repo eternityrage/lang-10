@@ -10911,6 +10911,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T03:13:11.041969",
+      "dialogue": {
+        "topic": "Sticker vibe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this cute?",
+            "japanese": "マグ、これ かわいい？",
+            "romaji": "Magu, kore kawaii?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, super cute!",
+            "japanese": "うん、めっちゃ かわいい！",
+            "romaji": "Un, meccha kawaii!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I use it?",
+            "japanese": "つかって いい？",
+            "romaji": "Tsukatte ii?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, use it!",
+            "japanese": "いいよ、つかって！",
+            "romaji": "Ii yo, tsukatte!"
+          }
+        ]
+      }
     }
   ]
 }
