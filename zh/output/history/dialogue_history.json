@@ -13799,6 +13799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T17:59:29.210868",
+      "dialogue": {
+        "topic": "Taxi to the Train Station",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "To the train station?",
+            "chinese": "去火车站吗？",
+            "pinyin": "Qù huǒchē zhàn ma?",
+            "japanese": "去火车站吗？",
+            "romaji": "Qù huǒchē zhàn ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, get in!",
+            "chinese": "好，上车吧！",
+            "pinyin": "Hǎo, shàng chē ba!",
+            "japanese": "好，上车吧！",
+            "romaji": "Hǎo, shàng chē ba!"
+          },
+          {
+            "speaker": "A",
+            "english": "Arrive soon?",
+            "chinese": "快到吗？",
+            "pinyin": "Kuài dào ma?",
+            "japanese": "快到吗？",
+            "romaji": "Kuài dào ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very soon.",
+            "chinese": "很快到。",
+            "pinyin": "Hěn kuài dào.",
+            "japanese": "很快到。",
+            "romaji": "Hěn kuài dào."
+          }
+        ]
+      }
     }
   ]
 }
