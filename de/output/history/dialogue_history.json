@@ -12383,6 +12383,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T21:32:32.799767",
+      "dialogue": {
+        "topic": "Berlin flea market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there a flea market here?",
+            "target_text": "Hallo, ist hier Flohmarkt?",
+            "japanese": "Hallo, ist hier Flohmarkt?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is a flea market today!",
+            "target_text": "Ja, heute ist Flohmarkt!",
+            "japanese": "Ja, heute ist Flohmarkt!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are there old books?",
+            "target_text": "Gibt es alte Bücher?",
+            "japanese": "Gibt es alte Bücher?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right up ahead!",
+            "target_text": "Ja, gleich da vorne!",
+            "japanese": "Ja, gleich da vorne!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
