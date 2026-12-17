@@ -12347,6 +12347,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-17T21:38:37.621857",
+      "dialogue": {
+        "topic": "Trattoria: table and menu",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there a table?",
+            "target_text": "Ciao, c'è un tavolo?",
+            "japanese": "Ciao, c'è un tavolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, near the window!",
+            "target_text": "Certo, vicino alla finestra!",
+            "japanese": "Certo, vicino alla finestra!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can we see the menu?",
+            "target_text": "Possiamo vedere il menù?",
+            "japanese": "Possiamo vedere il menù?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, enjoy dinner!",
+            "target_text": "Subito, buona cena!",
+            "japanese": "Subito, buona cena!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
