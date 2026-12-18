@@ -12419,6 +12419,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T11:44:37.821588",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you waiting for someone?",
+            "target_text": "Ciao, aspetti qualcuno?",
+            "japanese": "Ciao, aspetti qualcuno?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, Luca is coming!",
+            "target_text": "Sì, arriva Luca!",
+            "japanese": "Sì, arriva Luca!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is he a friend?",
+            "target_text": "È un amico?",
+            "japanese": "È un amico?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you soon!",
+            "target_text": "Sì, a presto!",
+            "japanese": "Sì, a presto!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
