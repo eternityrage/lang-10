@@ -13799,6 +13799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:31.031766",
+      "dialogue": {
+        "topic": "Shopping for a scarf in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "korean": "이거 얼마예요?",
+            "romaja": "Igeo eolmayeyo?",
+            "japanese": "이거 얼마예요?",
+            "romaji": "Igeo eolmayeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is ten thousand won.",
+            "korean": "만 원이에요.",
+            "romaja": "Man won-ieyo.",
+            "japanese": "만 원이에요.",
+            "romaji": "Man won-ieyo."
+          },
+          {
+            "speaker": "A",
+            "english": "Can I use a card?",
+            "korean": "카드 돼요?",
+            "romaja": "Kadeu dwaeyo?",
+            "japanese": "카드 돼요?",
+            "romaji": "Kadeu dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "korean": "네, 좋아요!",
+            "romaja": "Ne, joayo!",
+            "japanese": "네, 좋아요!",
+            "romaji": "Ne, joayo!"
+          }
+        ]
+      }
     }
   ]
 }
