@@ -12311,6 +12311,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T12:10:29.251250",
+      "dialogue": {
+        "topic": "Borrowing a charger",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have a charger?",
+            "target_text": "Oi, tem carregador?",
+            "japanese": "Oi, tem carregador?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I do, take it!",
+            "target_text": "Tenho sim, pega aqui!",
+            "japanese": "Tenho sim, pega aqui!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, you saved my day!",
+            "target_text": "Valeu, salvou meu dia!",
+            "japanese": "Valeu, salvou meu dia!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "That's what friends are for!",
+            "target_text": "Amigo é pra isso!",
+            "japanese": "Amigo é pra isso!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
