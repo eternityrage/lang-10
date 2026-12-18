@@ -12419,6 +12419,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T16:57:42.848246",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a pretty scarf!",
+            "target_text": "Hola, ¡qué bonita bufanda!",
+            "japanese": "Hola, ¡qué bonita bufanda!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you! It is new.",
+            "target_text": "¡Gracias! Es nueva.",
+            "japanese": "¡Gracias! Es nueva.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It looks very good on you.",
+            "target_text": "Te queda muy bien.",
+            "japanese": "Te queda muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, see you soon!",
+            "target_text": "¡Gracias, nos vemos pronto!",
+            "japanese": "¡Gracias, nos vemos pronto!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
