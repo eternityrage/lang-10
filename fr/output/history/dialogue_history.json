@@ -12455,6 +12455,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T02:33:17.945007",
+      "dialogue": {
+        "topic": "Romantic Flirting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you like me?",
+            "target_text": "Salut, tu m'aimes bien ?",
+            "japanese": "Salut, tu m'aimes bien ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very much, really!",
+            "target_text": "Oui, beaucoup, vraiment !",
+            "japanese": "Oui, beaucoup, vraiment !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then, dinner tonight?",
+            "target_text": "Alors, dîner ce soir ?",
+            "japanese": "Alors, dîner ce soir ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With pleasure, tonight!",
+            "target_text": "Avec plaisir, ce soir !",
+            "japanese": "Avec plaisir, ce soir !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
