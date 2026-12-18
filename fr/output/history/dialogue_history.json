@@ -12527,6 +12527,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T17:04:33.043448",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how much is this bag?",
+            "target_text": "Bonjour, combien coûte ce sac ?",
+            "japanese": "Bonjour, combien coûte ce sac ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It costs twenty euros!",
+            "target_text": "Il coûte vingt euros !",
+            "japanese": "Il coûte vingt euros !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I’ll take it, thank you.",
+            "target_text": "Je le prends, merci.",
+            "japanese": "Je le prends, merci.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, have a nice day!",
+            "target_text": "Parfait, bonne journée !",
+            "japanese": "Parfait, bonne journée !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
