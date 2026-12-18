@@ -13759,6 +13759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T11:19:07.154914",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, shall we go to the beach?",
+            "target_text": "בוקר טוב, נלך לים?",
+            "transliteration": "Boker tov, nelekh la-yam?",
+            "japanese": "בוקר טוב, נלך לים?",
+            "romaji": "Boker tov, nelekh la-yam?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a very beautiful day!",
+            "target_text": "כן, יום יפה מאוד!",
+            "transliteration": "Ken, yom yafe me'od!",
+            "japanese": "כן, יום יפה מאוד!",
+            "romaji": "Ken, yom yafe me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do we have a towel?",
+            "target_text": "יש לנו מגבת?",
+            "transliteration": "Yesh lanu magevet?",
+            "japanese": "יש לנו מגבת?",
+            "romaji": "Yesh lanu magevet?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we’ll sit on the sand.",
+            "target_text": "כן, נשב בחול.",
+            "transliteration": "Ken, neshev ba-khol.",
+            "japanese": "כן, נשב בחול.",
+            "romaji": "Ken, neshev ba-khol."
+          }
+        ]
+      }
     }
   ]
 }
