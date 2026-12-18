@@ -12383,6 +12383,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T02:45:45.416207",
+      "dialogue": {
+        "topic": "Rome & Florence Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we walk?",
+            "target_text": "Ciao, facciamo una passeggiata?",
+            "japanese": "Ciao, facciamo una passeggiata?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Sì, con piacere!",
+            "japanese": "Sì, con piacere!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "First Rome, then Florence?",
+            "target_text": "Prima Roma, poi Firenze?",
+            "japanese": "Prima Roma, poi Firenze?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, let's go slowly.",
+            "target_text": "Perfetto, andiamo piano.",
+            "japanese": "Perfetto, andiamo piano.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
