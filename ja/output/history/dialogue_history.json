@@ -11103,6 +11103,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T16:45:04.985420",
+      "dialogue": {
+        "topic": "Tokyo rain walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is it raining?",
+            "japanese": "あめですか？",
+            "romaji": "Ame desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little.",
+            "japanese": "はい、すこしです。",
+            "romaji": "Hai, sukoshi desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have an umbrella?",
+            "japanese": "かさ、ありますか？",
+            "romaji": "Kasa, arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes. Let’s go!",
+            "japanese": "はい。いきましょう！",
+            "romaji": "Hai. Ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
