@@ -13959,6 +13959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T17:30:11.470741",
+      "dialogue": {
+        "topic": "Taxi to School",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Take a taxi?",
+            "chinese": "打车吗？",
+            "pinyin": "Dǎ chē ma?",
+            "japanese": "打车吗？",
+            "romaji": "Dǎ chē ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, taxi!",
+            "chinese": "好，打车！",
+            "pinyin": "Hǎo, dǎ chē!",
+            "japanese": "好，打车！",
+            "romaji": "Hǎo, dǎ chē!"
+          },
+          {
+            "speaker": "A",
+            "english": "To school?",
+            "chinese": "去学校吗？",
+            "pinyin": "Qù xuéxiào ma?",
+            "japanese": "去学校吗？",
+            "romaji": "Qù xuéxiào ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, let’s go!",
+            "chinese": "好，走吧！",
+            "pinyin": "Hǎo, zǒu ba!",
+            "japanese": "好，走吧！",
+            "romaji": "Hǎo, zǒu ba!"
+          }
+        ]
+      }
     }
   ]
 }
