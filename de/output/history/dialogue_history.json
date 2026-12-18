@@ -12455,6 +12455,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T11:38:07.863705",
+      "dialogue": {
+        "topic": "Berlin street music",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are you playing here?",
+            "target_text": "Hallo, spielst du hier?",
+            "japanese": "Hallo, spielst du hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "That sounds nice.",
+            "target_text": "Das klingt schön.",
+            "japanese": "Das klingt schön.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, have a nice day!",
+            "target_text": "Danke, schönen Tag!",
+            "japanese": "Danke, schönen Tag!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
