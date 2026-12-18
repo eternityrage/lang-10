@@ -13679,6 +13679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T02:51:58.947425",
+      "dialogue": {
+        "topic": "Buying hotteok",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this hotteok good?",
+            "korean": "이 호떡 맛있어요?",
+            "romaja": "I hotteok masisseoyo?",
+            "japanese": "이 호떡 맛있어요?",
+            "romaji": "I hotteok masisseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's very sweet!",
+            "korean": "네, 정말 달아요!",
+            "romaja": "Ne, jeongmal darayo!",
+            "japanese": "네, 정말 달아요!",
+            "romaji": "Ne, jeongmal darayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then one, please.",
+            "korean": "그럼 하나만 주세요.",
+            "romaja": "Geureom hanaman juseyo.",
+            "japanese": "그럼 하나만 주세요.",
+            "romaji": "Geureom hanaman juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, here you go.",
+            "korean": "좋아요, 바로 드릴게요.",
+            "romaja": "Joayo, baro deurilgeyo.",
+            "japanese": "좋아요, 바로 드릴게요.",
+            "romaji": "Joayo, baro deurilgeyo."
+          }
+        ]
+      }
     }
   ]
 }
