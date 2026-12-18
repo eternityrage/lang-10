@@ -12275,6 +12275,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T03:10:57.328177",
+      "dialogue": {
+        "topic": "Street slang greeting and hangout",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, you chill?",
+            "target_text": "E aí, tá suave?",
+            "japanese": "E aí, tá suave?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm chill, thanks!",
+            "target_text": "Tô suave, valeu!",
+            "japanese": "Tô suave, valeu!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we take a walk?",
+            "target_text": "Vamos dar um rolê?",
+            "japanese": "Vamos dar um rolê?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's go now!",
+            "target_text": "Claro, partiu agora!",
+            "japanese": "Claro, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
