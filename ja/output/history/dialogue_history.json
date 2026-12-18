@@ -11071,6 +11071,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T11:12:45.327076",
+      "dialogue": {
+        "topic": "Travel & Transit - Taking a Bus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this bus okay?",
+            "japanese": "この バスで いいですか？",
+            "romaji": "Kono basu de ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is okay.",
+            "japanese": "はい、いいです。",
+            "romaji": "Hai, ii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Ticket, please.",
+            "japanese": "きっぷを ください。",
+            "romaji": "Kippu o kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go now!",
+            "japanese": "いま いきましょう！",
+            "romaji": "Ima ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
