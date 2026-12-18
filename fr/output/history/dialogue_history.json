@@ -12563,6 +12563,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T21:23:06.969983",
+      "dialogue": {
+        "topic": "Street Greeting: Nice Day",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "target_text": "Salut, ça va ?",
+            "japanese": "Salut, ça va ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, great, thanks!",
+            "target_text": "Oui, super, merci !",
+            "japanese": "Oui, super, merci !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Nice day, right?",
+            "target_text": "Belle journée, non ?",
+            "japanese": "Belle journée, non ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you soon!",
+            "target_text": "Oui, à bientôt !",
+            "japanese": "Oui, à bientôt !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
