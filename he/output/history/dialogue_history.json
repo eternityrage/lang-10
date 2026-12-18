@@ -13719,6 +13719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T02:19:51.745866",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there hot coffee?",
+            "target_text": "שלום, יש קפה חם?",
+            "transliteration": "Shalom, yesh kafe cham?",
+            "japanese": "שלום, יש קפה חם?",
+            "romaji": "Shalom, yesh kafe cham?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is fresh coffee!",
+            "target_text": "כן, יש קפה טרי!",
+            "transliteration": "Ken, yesh kafe tari!",
+            "japanese": "כן, יש קפה טרי!",
+            "romaji": "Ken, yesh kafe tari!"
+          },
+          {
+            "speaker": "A",
+            "english": "And also a small cake?",
+            "target_text": "וגם עוגה קטנה?",
+            "transliteration": "Ve-gam uga ktana?",
+            "japanese": "וגם עוגה קטנה?",
+            "romaji": "Ve-gam uga ktana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is coffee and cake.",
+            "target_text": "בטח, הנה קפה ועוגה.",
+            "transliteration": "Betach, hine kafe ve-uga.",
+            "japanese": "בטח, הנה קפה ועוגה.",
+            "romaji": "Betach, hine kafe ve-uga."
+          }
+        ]
+      }
     }
   ]
 }
