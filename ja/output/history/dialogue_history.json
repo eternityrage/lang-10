@@ -11135,6 +11135,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T21:03:53.482514",
+      "dialogue": {
+        "topic": "First date walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, shall we walk?",
+            "japanese": "マグさん、さんぽ しませんか？",
+            "romaji": "Magu-san, sanpo shimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go together.",
+            "japanese": "はい、いっしょに いきましょう。",
+            "romaji": "Hai, issho ni ikimashou."
+          },
+          {
+            "speaker": "A",
+            "english": "Your smile is cute.",
+            "japanese": "えがおが かわいいです。",
+            "romaji": "Egao ga kawaii desu."
+          },
+          {
+            "speaker": "B",
+            "english": "I am very happy.",
+            "japanese": "とても うれしいです。",
+            "romaji": "Totemo ureshii desu."
+          }
+        ]
+      }
     }
   ]
 }
