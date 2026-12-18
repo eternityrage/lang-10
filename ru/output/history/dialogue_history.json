@@ -13719,6 +13719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T12:03:57.466332",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! You have a cute smile.",
+            "russian": "Привет! У тебя милая улыбка.",
+            "translit": "Privet! U tebya milaya ulybka.",
+            "japanese": "Привет! У тебя милая улыбка.",
+            "romaji": "Privet! U tebya milaya ulybka."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! How sweet!",
+            "russian": "Спасибо! Как мило!",
+            "translit": "Spasibo! Kak milo!",
+            "japanese": "Спасибо! Как мило!",
+            "romaji": "Spasibo! Kak milo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Your smile is super!",
+            "russian": "Твоя улыбка — супер!",
+            "translit": "Tvoya ulybka — super!",
+            "japanese": "Твоя улыбка — супер!",
+            "romaji": "Tvoya ulybka — super!"
+          },
+          {
+            "speaker": "B",
+            "english": "You are super too!",
+            "russian": "Ты тоже супер!",
+            "translit": "Ty tozhe super!",
+            "japanese": "Ты тоже супер!",
+            "romaji": "Ty tozhe super!"
+          }
+        ]
+      }
     }
   ]
 }
