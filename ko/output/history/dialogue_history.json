@@ -13759,6 +13759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T17:23:49.493326",
+      "dialogue": {
+        "topic": "Shopping for a T-shirt in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this T-shirt?",
+            "korean": "이 티셔츠 얼마예요?",
+            "romaja": "i tisyeocheu eolmayeyo?",
+            "japanese": "이 티셔츠 얼마예요?",
+            "romaji": "i tisyeocheu eolmayeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is 20,000 won!",
+            "korean": "이만 원이에요!",
+            "romaja": "iman wonieyo!",
+            "japanese": "이만 원이에요!",
+            "romaji": "iman wonieyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "One T-shirt, please.",
+            "korean": "티셔츠 하나 주세요.",
+            "romaja": "tisyeocheu hana juseyo.",
+            "japanese": "티셔츠 하나 주세요.",
+            "romaji": "tisyeocheu hana juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go!",
+            "korean": "네, 여기 있어요!",
+            "romaja": "ne, yeogi isseoyo!",
+            "japanese": "네, 여기 있어요!",
+            "romaji": "ne, yeogi isseoyo!"
+          }
+        ]
+      }
     }
   ]
 }
