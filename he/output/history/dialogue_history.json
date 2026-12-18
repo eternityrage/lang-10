@@ -13839,6 +13839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T21:10:18.030668",
+      "dialogue": {
+        "topic": "Shopping & Boutiques - Buying a Shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have a white shirt?",
+            "target_text": "שלום, יש חולצה לבנה?",
+            "transliteration": "Shalom, yesh chultza levana?",
+            "japanese": "שלום, יש חולצה לבנה?",
+            "romaji": "Shalom, yesh chultza levana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is a nice shirt!",
+            "target_text": "כן, יש חולצה יפה!",
+            "transliteration": "Ken, yesh chultza yafa!",
+            "japanese": "כן, יש חולצה יפה!",
+            "romaji": "Ken, yesh chultza yafa!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much does it cost?",
+            "target_text": "כמה היא עולה?",
+            "transliteration": "Kama hi ola?",
+            "japanese": "כמה היא עולה?",
+            "romaji": "Kama hi ola?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only fifty shekels!",
+            "target_text": "רק חמישים שקל!",
+            "transliteration": "Rak chamishim shekel!",
+            "japanese": "רק חמישים שקל!",
+            "romaji": "Rak chamishim shekel!"
+          }
+        ]
+      }
     }
   ]
 }
