@@ -11039,6 +11039,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-18T02:13:43.080760",
+      "dialogue": {
+        "topic": "Buying onigiri at the convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is there an onigiri?",
+            "japanese": "おにぎり、ありますか？",
+            "romaji": "Onigiri, arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's here.",
+            "japanese": "はい、ここです。",
+            "romaji": "Hai, koko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "One, please.",
+            "japanese": "ひとつ ください。",
+            "romaji": "Hitotsu kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go to the register.",
+            "japanese": "レジへ 行きましょう。",
+            "romaji": "Reji e ikimashou."
+          }
+        ]
+      }
     }
   ]
 }
