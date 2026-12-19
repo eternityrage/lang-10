@@ -12671,6 +12671,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T16:11:27.988774",
+      "dialogue": {
+        "topic": "Making lunch plans",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you hungry?",
+            "target_text": "Salut, tu as faim ?",
+            "japanese": "Salut, tu as faim ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hungry!",
+            "target_text": "Oui, très faim !",
+            "japanese": "Oui, très faim !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we eat now?",
+            "target_text": "On mange maintenant ?",
+            "japanese": "On mange maintenant ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "target_text": "Oui, on y va !",
+            "japanese": "Oui, on y va !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
