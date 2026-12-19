@@ -11231,6 +11231,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T15:51:51.909713",
+      "dialogue": {
+        "topic": "Cute nervous cupcake",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, I'm nervous.",
+            "japanese": "マグさん、ドキドキです。",
+            "romaji": "Magu-san, dokidoki desu."
+          },
+          {
+            "speaker": "B",
+            "english": "It's okay. You're cute.",
+            "japanese": "だいじょうぶ。かわいいです。",
+            "romaji": "Daijoubu. Kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Really? I'm happy.",
+            "japanese": "ほんとうですか？うれしいです。",
+            "romaji": "Hontou desu ka? Ureshii desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I love it!",
+            "japanese": "はい！だいすきです！",
+            "romaji": "Hai! Daisuki desu!"
+          }
+        ]
+      }
     }
   ]
 }
