@@ -11167,6 +11167,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T02:02:11.071224",
+      "dialogue": {
+        "topic": "Sleepy mug",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, sleepy?",
+            "japanese": "マグさん、ねむい？",
+            "romaji": "Magu-san, nemui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, a little sleepy.",
+            "japanese": "うん、ちょっと ねむい。",
+            "romaji": "Un, chotto nemui."
+          },
+          {
+            "speaker": "A",
+            "english": "Want coffee?",
+            "japanese": "コーヒー、のむ？",
+            "romaji": "Koohii, nomu?"
+          },
+          {
+            "speaker": "B",
+            "english": "For real? Thanks!",
+            "japanese": "まじ？ありがとう！",
+            "romaji": "Maji? Arigatou!"
+          }
+        ]
+      }
     }
   ]
 }
