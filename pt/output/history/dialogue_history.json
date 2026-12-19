@@ -12455,6 +12455,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T11:38:21.790525",
+      "dialogue": {
+        "topic": "Travel & Uber in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, going to Paulista?",
+            "target_text": "Oi, vai para a Paulista?",
+            "japanese": "Oi, vai para a Paulista?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go now!",
+            "target_text": "Sim, vamos agora!",
+            "japanese": "Sim, vamos agora!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How long to there?",
+            "target_text": "Quanto tempo até lá?",
+            "japanese": "Quanto tempo até lá?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only ten minutes, no worries.",
+            "target_text": "Só dez minutos, tranquilo.",
+            "japanese": "Só dez minutos, tranquilo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
