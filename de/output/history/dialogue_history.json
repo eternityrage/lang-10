@@ -12635,6 +12635,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T16:17:41.116001",
+      "dialogue": {
+        "topic": "Berlin Street Life",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the park near?",
+            "target_text": "Hallo, ist der Park nah?",
+            "japanese": "Hallo, ist der Park nah?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, just around the corner!",
+            "target_text": "Ja, gleich um die Ecke!",
+            "japanese": "Ja, gleich um die Ecke!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it quiet there?",
+            "target_text": "Ist es dort ruhig?",
+            "japanese": "Ist es dort ruhig?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very green and quiet.",
+            "target_text": "Ja, sehr grün und ruhig.",
+            "japanese": "Ja, sehr grün und ruhig.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
