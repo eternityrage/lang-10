@@ -13879,6 +13879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T02:08:20.974638",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, do you have coffee?",
+            "target_text": "בוקר טוב, יש קפה?",
+            "transliteration": "Boker tov, yesh kafe?",
+            "japanese": "בוקר טוב, יש קפה?",
+            "romaji": "Boker tov, yesh kafe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh hot coffee!",
+            "target_text": "כן, קפה טרי וחם!",
+            "transliteration": "Ken, kafe tari vecham!",
+            "japanese": "כן, קפה טרי וחם!",
+            "romaji": "Ken, kafe tari vecham!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do you also have cake?",
+            "target_text": "יש גם עוגה קטנה?",
+            "transliteration": "Yesh gam uga ktana?",
+            "japanese": "יש גם עוגה קטנה?",
+            "romaji": "Yesh gam uga ktana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, a very tasty cake!",
+            "target_text": "בטח, עוגה טעימה מאוד!",
+            "transliteration": "Betach, uga te'ima me'od!",
+            "japanese": "בטח, עוגה טעימה מאוד!",
+            "romaji": "Betach, uga te'ima me'od!"
+          }
+        ]
+      }
     }
   ]
 }
