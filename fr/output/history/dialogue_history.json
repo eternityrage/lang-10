@@ -12635,6 +12635,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T11:00:44.450416",
+      "dialogue": {
+        "topic": "Buying croissants at a Paris bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are the croissants fresh?",
+            "target_text": "Bonjour, les croissants sont frais ?",
+            "japanese": "Bonjour, les croissants sont frais ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are warm!",
+            "target_text": "Oui, ils sont chauds !",
+            "japanese": "Oui, ils sont chauds !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'll take two, thanks.",
+            "target_text": "J’en prends deux, merci.",
+            "japanese": "J’en prends deux, merci.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, enjoy!",
+            "target_text": "Parfait, bon appétit !",
+            "japanese": "Parfait, bon appétit !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
