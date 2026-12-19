@@ -13839,6 +13839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T02:52:37.980656",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! You have a cute laugh.",
+            "russian": "Привет! У тебя милый смех.",
+            "translit": "Privet! U tebya milyy smekh.",
+            "japanese": "Привет! У тебя милый смех.",
+            "romaji": "Privet! U tebya milyy smekh."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I’m very happy.",
+            "russian": "Спасибо! Мне очень приятно.",
+            "translit": "Spasibo! Mne ochen priyatno.",
+            "japanese": "Спасибо! Мне очень приятно.",
+            "romaji": "Spasibo! Mne ochen priyatno."
+          },
+          {
+            "speaker": "A",
+            "english": "You are like sunshine today.",
+            "russian": "Ты сегодня как солнышко.",
+            "translit": "Ty segodnya kak solnyshko.",
+            "japanese": "Ты сегодня как солнышко.",
+            "romaji": "Ty segodnya kak solnyshko."
+          },
+          {
+            "speaker": "B",
+            "english": "Oh, you are cute too!",
+            "russian": "Ой, ты тоже милый!",
+            "translit": "Oy, ty tozhe milyy!",
+            "japanese": "Ой, ты тоже милый!",
+            "romaji": "Oy, ty tozhe milyy!"
+          }
+        ]
+      }
     }
   ]
 }
