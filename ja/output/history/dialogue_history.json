@@ -11263,6 +11263,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T20:12:10.985963",
+      "dialogue": {
+        "topic": "Waiting for the bus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the bus here yet?",
+            "japanese": "バスは まだですか？",
+            "romaji": "Basu wa mada desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, not yet.",
+            "japanese": "はい、まだです。",
+            "romaji": "Hai, mada desu."
+          },
+          {
+            "speaker": "A",
+            "english": "How many more minutes?",
+            "japanese": "あと なんぷんですか？",
+            "romaji": "Ato nan-pun desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Five more minutes!",
+            "japanese": "あと ごふんです！",
+            "romaji": "Ato go-fun desu!"
+          }
+        ]
+      }
     }
   ]
 }
