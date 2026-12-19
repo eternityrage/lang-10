@@ -13959,6 +13959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T20:49:17.497430",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this bag?",
+            "korean": "이 가방 얼마예요?",
+            "romaja": "I gabang eolmayeyo?",
+            "japanese": "이 가방 얼마예요?",
+            "romaji": "I gabang eolmayeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "This bag is twenty thousand won!",
+            "korean": "이 가방 이만 원이에요!",
+            "romaja": "I gabang iman wonieyo!",
+            "japanese": "이 가방 이만 원이에요!",
+            "romaji": "I gabang iman wonieyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Please lower it a little.",
+            "korean": "조금 깎아 주세요.",
+            "romaja": "Jogeum kkakka juseyo.",
+            "japanese": "조금 깎아 주세요.",
+            "romaji": "Jogeum kkakka juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, eighteen thousand won!",
+            "korean": "좋아요, 만팔천 원이에요!",
+            "romaja": "Joayo, manpalcheon wonieyo!",
+            "japanese": "좋아요, 만팔천 원이에요!",
+            "romaji": "Joayo, manpalcheon wonieyo!"
+          }
+        ]
+      }
     }
   ]
 }
