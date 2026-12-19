@@ -12671,6 +12671,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T20:36:58.643245",
+      "dialogue": {
+        "topic": "Berlin tram ride",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this seat free?",
+            "target_text": "Hallo, ist der Platz frei?",
+            "japanese": "Hallo, ist der Platz frei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please, sit down!",
+            "target_text": "Ja, bitte, setz dich!",
+            "japanese": "Ja, bitte, setz dich!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, where are you going?",
+            "target_text": "Danke, wohin fährst du?",
+            "japanese": "Danke, wohin fährst du?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "To the market at Alex.",
+            "target_text": "Zum Markt am Alex.",
+            "japanese": "Zum Markt am Alex.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
