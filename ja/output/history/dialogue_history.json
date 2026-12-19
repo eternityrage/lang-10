@@ -11199,6 +11199,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T10:41:45.135608",
+      "dialogue": {
+        "topic": "Work & Chill: Coffee Later",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you working?",
+            "japanese": "マグさん、おしごとですか？",
+            "romaji": "Magu-san, oshigoto desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, just a little.",
+            "japanese": "はい、すこしだけです。",
+            "romaji": "Hai, sukoshi dake desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee later?",
+            "japanese": "あとで、コーヒーを のみますか？",
+            "romaji": "Ato de, koohii o nomimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's drink together!",
+            "japanese": "はい、いっしょに のみましょう！",
+            "romaji": "Hai, issho ni nomimashou!"
+          }
+        ]
+      }
     }
   ]
 }
