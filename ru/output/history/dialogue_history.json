@@ -13959,6 +13959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T21:02:00.302946",
+      "dialogue": {
+        "topic": "Ordering Borsch & Pelmeni",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, borsch and pelmeni?",
+            "russian": "Здравствуйте, борщ и пельмени?",
+            "translit": "Zdravstvuyte, borshch i pelmeni?",
+            "japanese": "Здравствуйте, борщ и пельмени?",
+            "romaji": "Zdravstvuyte, borshch i pelmeni?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, very tasty!",
+            "russian": "Да, конечно, очень вкусно!",
+            "translit": "Da, konechno, ochen vkusno!",
+            "japanese": "Да, конечно, очень вкусно!",
+            "romaji": "Da, konechno, ochen vkusno!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "russian": "Сколько это стоит?",
+            "translit": "Skolko eto stoit?",
+            "japanese": "Сколько это стоит?",
+            "romaji": "Skolko eto stoit?"
+          },
+          {
+            "speaker": "B",
+            "english": "Five hundred rubles, please.",
+            "russian": "Пятьсот рублей, пожалуйста.",
+            "translit": "Pyatsot rubley, pozhaluysta.",
+            "japanese": "Пятьсот рублей, пожалуйста.",
+            "romaji": "Pyatsot rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
