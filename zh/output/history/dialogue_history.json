@@ -14039,6 +14039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T02:46:30.641103",
+      "dialogue": {
+        "topic": "Morning Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want coffee?",
+            "chinese": "要咖啡吗？",
+            "pinyin": "Yào kāfēi ma?",
+            "japanese": "要咖啡吗？",
+            "romaji": "Yào kāfēi ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks!",
+            "chinese": "要，谢谢！",
+            "pinyin": "Yào, xièxie!",
+            "japanese": "要，谢谢！",
+            "romaji": "Yào, xièxie!"
+          },
+          {
+            "speaker": "A",
+            "english": "Add sugar?",
+            "chinese": "加糖吗？",
+            "pinyin": "Jiā táng ma?",
+            "japanese": "加糖吗？",
+            "romaji": "Jiā táng ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, smells great!",
+            "chinese": "不加，真香！",
+            "pinyin": "Bù jiā, zhēn xiāng!",
+            "japanese": "不加，真香！",
+            "romaji": "Bù jiā, zhēn xiāng!"
+          }
+        ]
+      }
     }
   ]
 }
