@@ -13879,6 +13879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T11:32:09.051757",
+      "dialogue": {
+        "topic": "Meeting a Friend on the Street",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! Is this your friend?",
+            "russian": "Привет! Это твой друг?",
+            "translit": "Privet! Eto tvoy drug?",
+            "japanese": "Привет! Это твой друг?",
+            "romaji": "Privet! Eto tvoy drug?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, this is my friend!",
+            "russian": "Да, это мой друг!",
+            "translit": "Da, eto moy drug!",
+            "japanese": "Да, это мой друг!",
+            "romaji": "Da, eto moy drug!"
+          },
+          {
+            "speaker": "A",
+            "english": "What is his name?",
+            "russian": "Как его зовут?",
+            "translit": "Kak ego zovut?",
+            "japanese": "Как его зовут?",
+            "romaji": "Kak ego zovut?"
+          },
+          {
+            "speaker": "B",
+            "english": "His name is Dima.",
+            "russian": "Его зовут Дима.",
+            "translit": "Ego zovut Dima.",
+            "japanese": "Его зовут Дима.",
+            "romaji": "Ego zovut Dima."
+          }
+        ]
+      }
     }
   ]
 }
