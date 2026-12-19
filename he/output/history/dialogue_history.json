@@ -13919,6 +13919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T10:47:56.135293",
+      "dialogue": {
+        "topic": "Greetings & Slang: Coffee Invite",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, want coffee?",
+            "target_text": "היי, רוצה קפה?",
+            "transliteration": "Hai, rotze kafe?",
+            "japanese": "היי, רוצה קפה?",
+            "romaji": "Hai, rotze kafe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "כן, בכיף!",
+            "transliteration": "Ken, bekef!",
+            "japanese": "כן, בכיף!",
+            "romaji": "Ken, bekef!"
+          },
+          {
+            "speaker": "A",
+            "english": "Cool, shall we go?",
+            "target_text": "יאללה, נלך?",
+            "transliteration": "Yalla, nelekh?",
+            "japanese": "יאללה, נלך?",
+            "romaji": "Yalla, nelekh?"
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, let’s go!",
+            "target_text": "סבבה, קדימה!",
+            "transliteration": "Sababa, kadima!",
+            "japanese": "סבבה, קדימה!",
+            "romaji": "Sababa, kadima!"
+          }
+        ]
+      }
     }
   ]
 }
