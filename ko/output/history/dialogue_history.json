@@ -13879,6 +13879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T11:19:33.102388",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this in Myeongdong?",
+            "korean": "명동에서 이거 얼마예요?",
+            "romaja": "Myeongdong-eseo igeo eolmayeyo?",
+            "japanese": "명동에서 이거 얼마예요?",
+            "romaji": "Myeongdong-eseo igeo eolmayeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's five thousand won, really pretty!",
+            "korean": "오천 원이에요, 정말 예뻐요!",
+            "romaja": "Ocheon won-ieyo, jeongmal yeppeoyo!",
+            "japanese": "오천 원이에요, 정말 예뻐요!",
+            "romaji": "Ocheon won-ieyo, jeongmal yeppeoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I pay by card?",
+            "korean": "카드 결제 돼요?",
+            "romaja": "Kadeu gyeolje dwaeyo?",
+            "japanese": "카드 결제 돼요?",
+            "romaji": "Kadeu gyeolje dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, card is okay!",
+            "korean": "네, 카드 돼요!",
+            "romaja": "Ne, kadeu dwaeyo!",
+            "japanese": "네, 카드 돼요!",
+            "romaji": "Ne, kadeu dwaeyo!"
+          }
+        ]
+      }
     }
   ]
 }
