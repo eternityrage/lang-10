@@ -12419,6 +12419,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T02:58:54.602623",
+      "dialogue": {
+        "topic": "Coffee with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want coffee?",
+            "target_text": "Oi, quer café?",
+            "japanese": "Oi, quer café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love coffee!",
+            "target_text": "Quero, adoro café!",
+            "japanese": "Quero, adoro café!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With milk or black?",
+            "target_text": "Com leite ou puro?",
+            "japanese": "Com leite ou puro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With milk, please.",
+            "target_text": "Com leite, por favor.",
+            "japanese": "Com leite, por favor.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
