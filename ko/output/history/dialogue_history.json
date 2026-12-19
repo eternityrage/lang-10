@@ -13839,6 +13839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T02:40:14.532935",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "korean": "이거 얼마예요?",
+            "romaja": "Igeo eolmayeyo?",
+            "japanese": "이거 얼마예요?",
+            "romaji": "Igeo eolmayeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's 10,000 won!",
+            "korean": "만 원이에요!",
+            "romaja": "Man won-ieyo!",
+            "japanese": "만 원이에요!",
+            "romaji": "Man won-ieyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Discount possible?",
+            "korean": "할인 돼요?",
+            "romaja": "Harin dwaeyo?",
+            "japanese": "할인 돼요?",
+            "romaji": "Harin dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, 1,000 won off!",
+            "korean": "네, 천 원 할인!",
+            "romaja": "Ne, cheon won harin!",
+            "japanese": "네, 천 원 할인!",
+            "romaji": "Ne, cheon won harin!"
+          }
+        ]
+      }
     }
   ]
 }
