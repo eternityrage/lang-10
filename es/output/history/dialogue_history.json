@@ -12527,6 +12527,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T10:54:35.276488",
+      "dialogue": {
+        "topic": "Buying apples at the market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how much are apples?",
+            "target_text": "Hola, ¿cuánto cuestan las manzanas?",
+            "japanese": "Hola, ¿cuánto cuestan las manzanas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two euros!",
+            "target_text": "¡Solo dos euros!",
+            "japanese": "¡Solo dos euros!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want three, please.",
+            "target_text": "Quiero tres, por favor.",
+            "japanese": "Quiero tres, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, here you go.",
+            "target_text": "Perfecto, aquí tienes.",
+            "japanese": "Perfecto, aquí tienes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
