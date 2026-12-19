@@ -12599,6 +12599,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T16:24:27.151795",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, do you have a table?",
+            "target_text": "Buonasera, avete un tavolo?",
+            "japanese": "Buonasera, avete un tavolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course! Please.",
+            "target_text": "Sì, certo! Prego.",
+            "japanese": "Sì, certo! Prego.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I would like a pizza.",
+            "target_text": "Vorrei una pizza.",
+            "japanese": "Vorrei una pizza.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It’s coming right away, thanks!",
+            "target_text": "Arriva subito, grazie!",
+            "japanese": "Arriva subito, grazie!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
