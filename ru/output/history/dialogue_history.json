@@ -13919,6 +13919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T16:43:56.154341",
+      "dialogue": {
+        "topic": "Street Greetings & Friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, Nikita! Are you here?",
+            "russian": "Привет, Никита! Ты здесь?",
+            "translit": "Privet, Nikita! Ty zdes?",
+            "japanese": "Привет, Никита! Ты здесь?",
+            "romaji": "Privet, Nikita! Ty zdes?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hi! I am happy!",
+            "russian": "Да, привет! Я рад!",
+            "translit": "Da, privet! Ya rad!",
+            "japanese": "Да, привет! Я рад!",
+            "romaji": "Da, privet! Ya rad!"
+          },
+          {
+            "speaker": "A",
+            "english": "Where is our friend Anton?",
+            "russian": "Где наш друг Антон?",
+            "translit": "Gde nash drug Anton?",
+            "japanese": "Где наш друг Антон?",
+            "romaji": "Gde nash drug Anton?"
+          },
+          {
+            "speaker": "B",
+            "english": "Anton is already here!",
+            "russian": "Антон уже здесь!",
+            "translit": "Anton uzhe zdes!",
+            "japanese": "Антон уже здесь!",
+            "romaji": "Anton uzhe zdes!"
+          }
+        ]
+      }
     }
   ]
 }
