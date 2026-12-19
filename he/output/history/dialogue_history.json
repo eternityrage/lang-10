@@ -13999,6 +13999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T20:18:17.394930",
+      "dialogue": {
+        "topic": "Casual greeting with slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, what's up?",
+            "target_text": "היי, מה קורה?",
+            "transliteration": "Hey, ma kore?",
+            "japanese": "היי, מה קורה?",
+            "romaji": "Hey, ma kore?"
+          },
+          {
+            "speaker": "B",
+            "english": "All cool, thanks!",
+            "target_text": "הכול סבבה, תודה!",
+            "transliteration": "Hakol sababa, toda!",
+            "japanese": "הכול סבבה, תודה!",
+            "romaji": "Hakol sababa, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, see you tonight?",
+            "target_text": "יופי, נתראה בערב?",
+            "transliteration": "Yofi, nitra'e ba'erev?",
+            "japanese": "יופי, נתראה בערב?",
+            "romaji": "Yofi, nitra'e ba'erev?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, bye for now!",
+            "target_text": "כן, ביי בינתיים!",
+            "transliteration": "Ken, bye beynatayim!",
+            "japanese": "כן, ביי בינתיים!",
+            "romaji": "Ken, bye beynatayim!"
+          }
+        ]
+      }
     }
   ]
 }
