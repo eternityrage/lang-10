@@ -12599,6 +12599,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T20:24:27.723553",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, one coffee?",
+            "target_text": "Hola, ¿un café?",
+            "japanese": "Hola, ¿un café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure.",
+            "target_text": "Sí, con mucho gusto.",
+            "japanese": "Sí, con mucho gusto.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And some olives?",
+            "target_text": "¿Y unas aceitunas?",
+            "japanese": "¿Y unas aceitunas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, right now.",
+            "target_text": "Claro, ahora mismo.",
+            "japanese": "Claro, ahora mismo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
