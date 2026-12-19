@@ -14079,6 +14079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-19T11:25:55.103943",
+      "dialogue": {
+        "topic": "Metro line",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Take the metro?",
+            "chinese": "坐地铁吗？",
+            "pinyin": "Zuò dìtiě ma?",
+            "japanese": "坐地铁吗？",
+            "romaji": "Zuò dìtiě ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's go!",
+            "chinese": "好呀，走吧！",
+            "pinyin": "Hǎo ya, zǒu ba!",
+            "japanese": "好呀，走吧！",
+            "romaji": "Hǎo ya, zǒu ba!"
+          },
+          {
+            "speaker": "A",
+            "english": "Which line?",
+            "chinese": "几号线？",
+            "pinyin": "Jǐ hào xiàn?",
+            "japanese": "几号线？",
+            "romaji": "Jǐ hào xiàn?"
+          },
+          {
+            "speaker": "B",
+            "english": "Line 1.",
+            "chinese": "一号线。",
+            "pinyin": "Yī hào xiàn.",
+            "japanese": "一号线。",
+            "romaji": "Yī hào xiàn."
+          }
+        ]
+      }
     }
   ]
 }
