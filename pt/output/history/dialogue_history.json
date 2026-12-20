@@ -12563,6 +12563,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T02:49:28.278175",
+      "dialogue": {
+        "topic": "Street slang greeting and quick walk invite",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, bro, cool?",
+            "target_text": "Fala, mano, suave?",
+            "japanese": "Fala, mano, suave?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, I’m chill!",
+            "target_text": "Suave, tô de boa!",
+            "japanese": "Suave, tô de boa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we take a walk?",
+            "target_text": "Bora dar uma volta?",
+            "japanese": "Bora dar uma volta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go, right now!",
+            "target_text": "Partiu, vamos agora!",
+            "japanese": "Partiu, vamos agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
