@@ -14199,6 +14199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T02:36:51.124961",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening!",
+            "chinese": "晚上好！",
+            "pinyin": "Wǎnshàng hǎo!",
+            "japanese": "晚上好！",
+            "romaji": "Wǎnshàng hǎo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Hi there!",
+            "chinese": "你好呀！",
+            "pinyin": "Nǐ hǎo ya!",
+            "japanese": "你好呀！",
+            "romaji": "Nǐ hǎo ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you busy?",
+            "chinese": "你忙吗？",
+            "pinyin": "Nǐ máng ma?",
+            "japanese": "你忙吗？",
+            "romaji": "Nǐ máng ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not busy. Bye!",
+            "chinese": "不忙，再见！",
+            "pinyin": "Bù máng, zàijiàn!",
+            "japanese": "不忙，再见！",
+            "romaji": "Bù máng, zàijiàn!"
+          }
+        ]
+      }
     }
   ]
 }
