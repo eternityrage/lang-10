@@ -12707,6 +12707,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T02:17:45.722401",
+      "dialogue": {
+        "topic": "Berlin Street Life",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is that the Spree?",
+            "target_text": "Hallo, ist das die Spree?",
+            "japanese": "Hallo, ist das die Spree?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it’s nice here!",
+            "target_text": "Ja, schön hier!",
+            "japanese": "Ja, schön hier!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go to the bridge?",
+            "target_text": "Gehen wir zur Brücke?",
+            "japanese": "Gehen wir zur Brücke?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, come along!",
+            "target_text": "Ja, komm mit!",
+            "japanese": "Ja, komm mit!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
