@@ -12635,6 +12635,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T02:05:12.018496",
+      "dialogue": {
+        "topic": "Buying apples at the market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have apples?",
+            "target_text": "Hola, ¿tiene manzanas?",
+            "japanese": "Hola, ¿tiene manzanas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are very fresh!",
+            "target_text": "¡Sí, están muy frescas!",
+            "japanese": "¡Sí, están muy frescas!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want two, please.",
+            "target_text": "Quiero dos, por favor.",
+            "japanese": "Quiero dos, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, thank you.",
+            "target_text": "Aquí tiene, muchas gracias.",
+            "japanese": "Aquí tiene, muchas gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
