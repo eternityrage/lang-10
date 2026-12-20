@@ -14079,6 +14079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T16:43:39.731277",
+      "dialogue": {
+        "topic": "Tteokbokki street snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want tteokbokki with me?",
+            "korean": "우리 떡볶이 먹을래?",
+            "romaja": "Uri tteokbokki meogeullae?",
+            "japanese": "우리 떡볶이 먹을래?",
+            "romaji": "Uri tteokbokki meogeullae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love it!",
+            "korean": "좋아, 진짜 좋아!",
+            "romaja": "Joa, jinjja joa!",
+            "japanese": "좋아, 진짜 좋아!",
+            "romaji": "Joa, jinjja joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is spicy okay?",
+            "korean": "매운 거 괜찮아?",
+            "romaja": "Maeun geo gwaenchana?",
+            "japanese": "매운 거 괜찮아?",
+            "romaji": "Maeun geo gwaenchana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is water!",
+            "korean": "응, 물도 있어!",
+            "romaja": "Eung, muldo isseo!",
+            "japanese": "응, 물도 있어!",
+            "romaji": "Eung, muldo isseo!"
+          }
+        ]
+      }
     }
   ]
 }
