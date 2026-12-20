@@ -14039,6 +14039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T01:58:22.277558",
+      "dialogue": {
+        "topic": "Shopping for a Dress",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have a red dress?",
+            "target_text": "שלום, יש שמלה אדומה?",
+            "transliteration": "Shalom, yesh simla aduma?",
+            "japanese": "שלום, יש שמלה אדומה?",
+            "romaji": "Shalom, yesh simla aduma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's here!",
+            "target_text": "כן, יש כאן!",
+            "transliteration": "Ken, yesh kan!",
+            "japanese": "כן, יש כאן!",
+            "romaji": "Ken, yesh kan!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much does it cost?",
+            "target_text": "כמה זה עולה?",
+            "transliteration": "Kama ze ole?",
+            "japanese": "כמה זה עולה?",
+            "romaji": "Kama ze ole?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only fifty shekels.",
+            "target_text": "רק חמישים שקלים.",
+            "transliteration": "Rak chamishim shkalim.",
+            "japanese": "רק חמישים שקלים.",
+            "romaji": "Rak chamishim shkalim."
+          }
+        ]
+      }
     }
   ]
 }
