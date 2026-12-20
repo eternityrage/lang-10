@@ -14119,6 +14119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T16:12:09.635990",
+      "dialogue": {
+        "topic": "Bus to Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the bus?",
+            "target_text": "היי, איפה האוטובוס?",
+            "transliteration": "Hay, eifo ha-otobus?",
+            "japanese": "היי, איפה האוטובוס?",
+            "romaji": "Hay, eifo ha-otobus?"
+          },
+          {
+            "speaker": "B",
+            "english": "Here, line five!",
+            "target_text": "הנה, קו חמש!",
+            "transliteration": "Hine, kav chamesh!",
+            "japanese": "הנה, קו חמש!",
+            "romaji": "Hine, kav chamesh!"
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go to the market?",
+            "target_text": "הוא נוסע לשוק?",
+            "transliteration": "Hu nose'a la-shuk?",
+            "japanese": "הוא נוסע לשוק?",
+            "romaji": "Hu nose'a la-shuk?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, to Carmel Market.",
+            "target_text": "כן, לשוק הכרמל.",
+            "transliteration": "Ken, le-shuk HaKarmel.",
+            "japanese": "כן, לשוק הכרמל.",
+            "romaji": "Ken, le-shuk HaKarmel."
+          }
+        ]
+      }
     }
   ]
 }
