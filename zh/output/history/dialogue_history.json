@@ -14239,6 +14239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T11:28:46.936829",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening!",
+            "chinese": "晚上好！",
+            "pinyin": "Wǎnshang hǎo!",
+            "japanese": "晚上好！",
+            "romaji": "Wǎnshang hǎo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Good evening!",
+            "chinese": "晚上好呀！",
+            "pinyin": "Wǎnshang hǎo ya!",
+            "japanese": "晚上好呀！",
+            "romaji": "Wǎnshang hǎo ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you going home?",
+            "chinese": "你回家吗？",
+            "pinyin": "Nǐ huí jiā ma?",
+            "japanese": "你回家吗？",
+            "romaji": "Nǐ huí jiā ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you tomorrow!",
+            "chinese": "对，明天见！",
+            "pinyin": "Duì, míngtiān jiàn!",
+            "japanese": "对，明天见！",
+            "romaji": "Duì, míngtiān jiàn!"
+          }
+        ]
+      }
     }
   ]
 }
