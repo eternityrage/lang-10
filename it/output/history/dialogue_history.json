@@ -12779,6 +12779,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T21:04:52.928604",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, do you have pistachio?",
+            "target_text": "Buongiorno, avete il pistacchio?",
+            "japanese": "Buongiorno, avete il pistacchio?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, it’s delicious!",
+            "target_text": "Certo, è buonissimo!",
+            "japanese": "Certo, è buonissimo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A small cup, please.",
+            "target_text": "Una coppetta piccola, grazie.",
+            "japanese": "Una coppetta piccola, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, it’s three euros.",
+            "target_text": "Subito, sono tre euro.",
+            "japanese": "Subito, sono tre euro.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
