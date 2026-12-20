@@ -12671,6 +12671,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T02:23:58.917906",
+      "dialogue": {
+        "topic": "Slang: dai",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what does “dai” mean?",
+            "target_text": "Ciao, che vuol dire “dai”?",
+            "japanese": "Ciao, che vuol dire “dai”?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: come on!",
+            "target_text": "Vuol dire: forza!",
+            "japanese": "Vuol dire: forza!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I use it today?",
+            "target_text": "Posso usarlo oggi?",
+            "japanese": "Posso usarlo oggi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, come on, let’s go!",
+            "target_text": "Certo, dai, andiamo!",
+            "japanese": "Certo, dai, andiamo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
