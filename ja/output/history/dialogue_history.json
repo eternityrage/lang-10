@@ -11391,6 +11391,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T20:32:56.559295",
+      "dialogue": {
+        "topic": "Anime quote: Let's go together",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you okay?",
+            "japanese": "マグ、だいじょうぶですか？",
+            "romaji": "Magu, daijoubu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am okay!",
+            "japanese": "はい、だいじょうぶです！",
+            "romaji": "Hai, daijoubu desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Let's go together!",
+            "japanese": "いっしょに いきましょう！",
+            "romaji": "Issho ni ikimashou!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I won't cry!",
+            "japanese": "はい！なきません！",
+            "romaji": "Hai! Nakimasen!"
+          }
+        ]
+      }
     }
   ]
 }
