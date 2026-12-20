@@ -14119,6 +14119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T21:23:47.417084",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this tea hot?",
+            "russian": "Этот чай горячий?",
+            "translit": "Etot chay goryachiy?",
+            "japanese": "Этот чай горячий?",
+            "romaji": "Etot chay goryachiy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very hot!",
+            "russian": "Да, он очень горячий!",
+            "translit": "Da, on ochen goryachiy!",
+            "japanese": "Да, он очень горячий!",
+            "romaji": "Da, on ochen goryachiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have lemon?",
+            "russian": "Можно с лимоном?",
+            "translit": "Mozhno s limonom?",
+            "japanese": "Можно с лимоном?",
+            "romaji": "Mozhno s limonom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, one minute!",
+            "russian": "Конечно, одну минуту!",
+            "translit": "Konechno, odnu minutu!",
+            "japanese": "Конечно, одну минуту!",
+            "romaji": "Konechno, odnu minutu!"
+          }
+        ]
+      }
     }
   ]
 }
