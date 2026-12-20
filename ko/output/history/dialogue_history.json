@@ -14119,6 +14119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T21:10:58.838840",
+      "dialogue": {
+        "topic": "Tteokbokki snack time",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to eat tteokbokki?",
+            "korean": "우리 떡볶이 먹을래?",
+            "romaja": "Uri tteokbokki meogeullae?",
+            "japanese": "우리 떡볶이 먹을래?",
+            "romaji": "Uri tteokbokki meogeullae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love it!",
+            "korean": "응, 정말 좋아!",
+            "romaja": "Eung, jeongmal joa!",
+            "japanese": "응, 정말 좋아!",
+            "romaji": "Eung, jeongmal joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Please make it not spicy.",
+            "korean": "맵지 않게 주세요.",
+            "romaja": "Maepji anke juseyo.",
+            "japanese": "맵지 않게 주세요.",
+            "romaji": "Maepji anke juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s eat together!",
+            "korean": "좋아, 같이 먹자!",
+            "romaja": "Joa, gachi meokja!",
+            "japanese": "좋아, 같이 먹자!",
+            "romaji": "Joa, gachi meokja!"
+          }
+        ]
+      }
     }
   ]
 }
