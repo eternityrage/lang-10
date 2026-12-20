@@ -12851,6 +12851,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T20:51:42.110541",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how are you?",
+            "target_text": "Bonjour, ça va ?",
+            "japanese": "Bonjour, ça va ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, great, thanks!",
+            "target_text": "Oui, super, merci !",
+            "japanese": "Oui, super, merci !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you taking a walk?",
+            "target_text": "Tu te promènes ?",
+            "japanese": "Tu te promènes ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you soon!",
+            "target_text": "Oui, à bientôt !",
+            "japanese": "Oui, à bientôt !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
