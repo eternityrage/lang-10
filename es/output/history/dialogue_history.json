@@ -12707,6 +12707,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T16:18:21.513082",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we have coffee?",
+            "target_text": "Hola, ¿tomamos un café?",
+            "japanese": "Hola, ¿tomamos un café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, and olives!",
+            "target_text": "¡Sí, y aceitunas!",
+            "japanese": "¡Sí, y aceitunas!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With milk or black?",
+            "target_text": "¿Con leche o solo?",
+            "japanese": "¿Con leche o solo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With milk, please.",
+            "target_text": "Con leche, por favor.",
+            "japanese": "Con leche, por favor.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
