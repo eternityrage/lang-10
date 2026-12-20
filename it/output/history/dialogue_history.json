@@ -12707,6 +12707,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T11:16:06.141869",
+      "dialogue": {
+        "topic": "Train Station & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the train here?",
+            "target_text": "Ciao, il treno è qui?",
+            "japanese": "Ciao, il treno è qui?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it arrives soon!",
+            "target_text": "Sì, arriva tra poco!",
+            "japanese": "Sì, arriva tra poco!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Perfect, shall we go together?",
+            "target_text": "Perfetto, andiamo insieme?",
+            "japanese": "Perfetto, andiamo insieme?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, have a good trip!",
+            "target_text": "Certo, buon viaggio!",
+            "japanese": "Certo, buon viaggio!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
