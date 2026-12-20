@@ -14039,6 +14039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T11:34:49.407756",
+      "dialogue": {
+        "topic": "Street Greetings & Friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is that you?",
+            "russian": "Привет, это ты?",
+            "translit": "Privet, eto ty?",
+            "japanese": "Привет, это ты?",
+            "romaji": "Privet, eto ty?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hi, friend!",
+            "russian": "Да, привет, друг!",
+            "translit": "Da, privet, drug!",
+            "japanese": "Да, привет, друг!",
+            "romaji": "Da, privet, drug!"
+          },
+          {
+            "speaker": "A",
+            "english": "Glad to see you!",
+            "russian": "Рад тебя видеть!",
+            "translit": "Rad tebya videt!",
+            "japanese": "Рад тебя видеть!",
+            "romaji": "Rad tebya videt!"
+          },
+          {
+            "speaker": "B",
+            "english": "Me too, hooray!",
+            "russian": "Я тоже, ура!",
+            "translit": "Ya tozhe, ura!",
+            "japanese": "Я тоже, ура!",
+            "romaji": "Ya tozhe, ura!"
+          }
+        ]
+      }
     }
   ]
 }
