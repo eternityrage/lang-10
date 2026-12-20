@@ -12779,6 +12779,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T16:30:47.463649",
+      "dialogue": {
+        "topic": "Cafe & Biergarten",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have pretzels?",
+            "target_text": "Hallo, haben Sie Brezeln?",
+            "japanese": "Hallo, haben Sie Brezeln?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Ja, natürlich, sehr gern!",
+            "japanese": "Ja, natürlich, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One with butter, please.",
+            "target_text": "Eine mit Butter, bitte.",
+            "japanese": "Eine mit Butter, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coming right up!",
+            "target_text": "Sehr gern, kommt sofort!",
+            "japanese": "Sehr gern, kommt sofort!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
