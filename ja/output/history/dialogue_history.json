@@ -11327,6 +11327,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T10:45:21.466842",
+      "dialogue": {
+        "topic": "Work is over",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is work over?",
+            "japanese": "しごとは おわりましたか？",
+            "romaji": "Shigoto wa owarimashita ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is over!",
+            "japanese": "はい、おわりました！",
+            "romaji": "Hai, owarimashita!"
+          },
+          {
+            "speaker": "A",
+            "english": "Let's drink tea.",
+            "japanese": "おちゃを のみましょう。",
+            "romaji": "Ocha o nomimashou."
+          },
+          {
+            "speaker": "B",
+            "english": "Nice. Let's rest!",
+            "japanese": "いいですね。やすみましょう！",
+            "romaji": "Ii desu ne. Yasumimashou!"
+          }
+        ]
+      }
     }
   ]
 }
