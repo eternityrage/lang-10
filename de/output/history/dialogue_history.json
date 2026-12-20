@@ -12743,6 +12743,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T11:09:54.325391",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Does this subway go to the zoo?",
+            "target_text": "Fährt diese U-Bahn zum Zoo?",
+            "japanese": "Fährt diese U-Bahn zum Zoo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, straight to the zoo!",
+            "target_text": "Ja, direkt zum Zoo!",
+            "japanese": "Ja, direkt zum Zoo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How many stops?",
+            "target_text": "Wie viele Stationen?",
+            "japanese": "Wie viele Stationen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two stops, then get off.",
+            "target_text": "Nur zwei Stationen, dann raus.",
+            "japanese": "Nur zwei Stationen, dann raus.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
