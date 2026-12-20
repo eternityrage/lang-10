@@ -11359,6 +11359,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T16:05:47.092245",
+      "dialogue": {
+        "topic": "Anime friendship power",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, let's go!",
+            "japanese": "マグさん、行きましょう！",
+            "romaji": "Magu-san, ikimashou!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I will try!",
+            "japanese": "はい！がんばります！",
+            "romaji": "Hai! Ganbarimasu!"
+          },
+          {
+            "speaker": "A",
+            "english": "We are friends.",
+            "japanese": "わたしたちは 友だちです。",
+            "romaji": "Watashitachi wa tomodachi desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Friends are strong!",
+            "japanese": "友だちは 強いです！",
+            "romaji": "Tomodachi wa tsuyoi desu!"
+          }
+        ]
+      }
     }
   ]
 }
