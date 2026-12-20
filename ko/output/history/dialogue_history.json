@@ -13999,6 +13999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T02:30:19.289371",
+      "dialogue": {
+        "topic": "Do you have water?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have water?",
+            "korean": "저기요, 물 있어요?",
+            "romaja": "Jeogiyo, mul isseoyo?",
+            "japanese": "저기요, 물 있어요?",
+            "romaji": "Jeogiyo, mul isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's here.",
+            "korean": "네, 여기 있어요.",
+            "romaja": "Ne, yeogi isseoyo.",
+            "japanese": "네, 여기 있어요.",
+            "romaji": "Ne, yeogi isseoyo."
+          },
+          {
+            "speaker": "A",
+            "english": "Can I drink it?",
+            "korean": "마셔도 돼요?",
+            "romaja": "Masyeodo dwaeyo?",
+            "japanese": "마셔도 돼요?",
+            "romaji": "Masyeodo dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, drink slowly.",
+            "korean": "네, 천천히 마셔요.",
+            "romaja": "Ne, cheoncheonhi masyeoyo.",
+            "japanese": "네, 천천히 마셔요.",
+            "romaji": "Ne, cheoncheonhi masyeoyo."
+          }
+        ]
+      }
     }
   ]
 }
