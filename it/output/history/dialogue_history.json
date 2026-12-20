@@ -12743,6 +12743,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T16:37:08.547878",
+      "dialogue": {
+        "topic": "Walking in Rome",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we walk to the Colosseum?",
+            "target_text": "Ciao, camminiamo verso il Colosseo?",
+            "japanese": "Ciao, camminiamo verso il Colosseo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, what a great idea!",
+            "target_text": "Sì, che bella idea!",
+            "japanese": "Sì, che bella idea!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then shall we see the river?",
+            "target_text": "Poi vediamo il fiume?",
+            "japanese": "Poi vediamo il fiume?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, Rome is magical!",
+            "target_text": "Perfetto, Roma è magica!",
+            "japanese": "Perfetto, Roma è magica!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
