@@ -12671,6 +12671,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T21:30:16.313341",
+      "dialogue": {
+        "topic": "Vitamina de manga",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have mango smoothie?",
+            "target_text": "Oi, tem vitamina de manga?",
+            "japanese": "Oi, tem vitamina de manga?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we do, very cold!",
+            "target_text": "Tem sim, bem gelada!",
+            "japanese": "Tem sim, bem gelada!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want a small one, please.",
+            "target_text": "Quero uma pequena, por favor.",
+            "japanese": "Quero uma pequena, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure! It’ll be ready soon.",
+            "target_text": "Claro! Fica pronta já.",
+            "japanese": "Claro! Fica pronta já.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
