@@ -12635,6 +12635,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-20T17:02:44.008017",
+      "dialogue": {
+        "topic": "Bakery Pão de Queijo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, I want cheese bread.",
+            "target_text": "Oi, quero pão de queijo.",
+            "japanese": "Oi, quero pão de queijo.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, it’s very warm!",
+            "target_text": "Claro, está bem quentinho!",
+            "japanese": "Claro, está bem quentinho!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want two, please.",
+            "target_text": "Quero dois, por favor.",
+            "japanese": "Quero dois, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, enjoy your food!",
+            "target_text": "Ótimo, bom apetite!",
+            "japanese": "Ótimo, bom apetite!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
