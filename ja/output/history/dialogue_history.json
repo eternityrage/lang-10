@@ -11487,6 +11487,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T20:11:54.590436",
+      "dialogue": {
+        "topic": "Work & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you working now?",
+            "japanese": "いま、しごとですか？",
+            "romaji": "Ima, shigoto desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little tired.",
+            "japanese": "はい、すこし つかれました。",
+            "romaji": "Hai, sukoshi tsukaremashita."
+          },
+          {
+            "speaker": "A",
+            "english": "Then, let’s rest a little.",
+            "japanese": "じゃあ、すこし やすみましょう。",
+            "romaji": "Jaa, sukoshi yasumimashou."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, coffee for you.",
+            "japanese": "はい、コーヒーを どうぞ。",
+            "romaji": "Hai, koohii o douzo."
+          }
+        ]
+      }
     }
   ]
 }
