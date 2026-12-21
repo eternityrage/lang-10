@@ -12995,6 +12995,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T23:50:09.653174",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, I’m looking for a bag.",
+            "target_text": "Bonjour, je cherche un sac.",
+            "japanese": "Bonjour, je cherche un sac.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, look here!",
+            "target_text": "Bien sûr, regardez ici !",
+            "japanese": "Bien sûr, regardez ici !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have it in black?",
+            "target_text": "Vous l’avez en noir ?",
+            "japanese": "Vous l’avez en noir ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here it is!",
+            "target_text": "Oui, le voilà !",
+            "japanese": "Oui, le voilà !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
