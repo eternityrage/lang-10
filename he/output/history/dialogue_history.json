@@ -14319,6 +14319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T23:37:37.266712",
+      "dialogue": {
+        "topic": "Buying strawberries at Shuk Carmel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are there strawberries?",
+            "target_text": "שלום, יש תותים?",
+            "transliteration": "Shalom, yesh tutim?",
+            "japanese": "שלום, יש תותים?",
+            "romaji": "Shalom, yesh tutim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very sweet strawberries!",
+            "target_text": "כן, תותים מתוקים מאוד!",
+            "transliteration": "Ken, tutim metukim me'od!",
+            "japanese": "כן, תותים מתוקים מאוד!",
+            "romaji": "Ken, tutim metukim me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much does it cost?",
+            "target_text": "כמה זה עולה?",
+            "transliteration": "Kama ze oleh?",
+            "japanese": "כמה זה עולה?",
+            "romaji": "Kama ze oleh?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten shekels, please.",
+            "target_text": "עשרה שקלים, בבקשה.",
+            "transliteration": "Asara shkalim, bevakasha.",
+            "japanese": "עשרה שקלים, בבקשה.",
+            "romaji": "Asara shkalim, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
