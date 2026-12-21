@@ -12851,6 +12851,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T02:49:26.288095",
+      "dialogue": {
+        "topic": "Polite request: open the window",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, can you help?",
+            "target_text": "Entschuldigung, können Sie helfen?",
+            "japanese": "Entschuldigung, können Sie helfen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can you open the window?",
+            "target_text": "Können Sie das Fenster öffnen?",
+            "japanese": "Können Sie das Fenster öffnen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, no problem.",
+            "target_text": "Natürlich, kein Problem.",
+            "japanese": "Natürlich, kein Problem.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
