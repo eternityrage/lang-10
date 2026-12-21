@@ -14199,6 +14199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T13:31:53.446197",
+      "dialogue": {
+        "topic": "Hongdae cafe with Gangnam vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this Hongdae cafe?",
+            "korean": "홍대 카페 여기야?",
+            "romaja": "Hongdae kape yeogiya?",
+            "japanese": "홍대 카페 여기야?",
+            "romaji": "Hongdae kape yeogiya?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the vibe is nice!",
+            "korean": "응, 분위기 좋아!",
+            "romaja": "Eung, bunwigi joa!",
+            "japanese": "응, 분위기 좋아!",
+            "romaji": "Eung, bunwigi joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Like a Gangnam cafe?",
+            "korean": "강남 카페 같아?",
+            "romaja": "Gangnam kape gata?",
+            "japanese": "강남 카페 같아?",
+            "romaji": "Gangnam kape gata?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's take photos!",
+            "korean": "응, 사진 찍자!",
+            "romaja": "Eung, sajin jjikja!",
+            "japanese": "응, 사진 찍자!",
+            "romaji": "Eung, sajin jjikja!"
+          }
+        ]
+      }
     }
   ]
 }
