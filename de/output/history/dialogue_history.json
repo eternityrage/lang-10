@@ -12887,6 +12887,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T13:19:13.022928",
+      "dialogue": {
+        "topic": "Borrowing a pen politely",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, do you have a pen?",
+            "target_text": "Entschuldigung, haben Sie einen Stift?",
+            "japanese": "Entschuldigung, haben Sie einen Stift?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly, here you go!",
+            "target_text": "Ja, gern, bitte sehr!",
+            "japanese": "Ja, gern, bitte sehr!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "May I write briefly?",
+            "target_text": "Darf ich kurz schreiben?",
+            "japanese": "Darf ich kurz schreiben?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, no problem.",
+            "target_text": "Ja, kein Problem.",
+            "japanese": "Ja, kein Problem.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
