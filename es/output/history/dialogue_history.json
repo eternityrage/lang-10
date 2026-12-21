@@ -12887,6 +12887,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T23:43:47.591820",
+      "dialogue": {
+        "topic": "Buying a metro ticket",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where do I buy tickets?",
+            "target_text": "Hola, ¿dónde compro billetes?",
+            "japanese": "Hola, ¿dónde compro billetes?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "There, at the machine!",
+            "target_text": "¡Allí, en la máquina!",
+            "japanese": "¡Allí, en la máquina!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I pay by card?",
+            "target_text": "¿Puedo pagar con tarjeta?",
+            "japanese": "¿Puedo pagar con tarjeta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very easy.",
+            "target_text": "Sí, muy fácil.",
+            "japanese": "Sí, muy fácil.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
