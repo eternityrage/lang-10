@@ -14239,6 +14239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T13:00:11.709302",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Going to the beach now?",
+            "target_text": "הולכים לחוף עכשיו?",
+            "transliteration": "Holkhim la-chof akhshav?",
+            "japanese": "הולכים לחוף עכשיו?",
+            "romaji": "Holkhim la-chof akhshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is sun!",
+            "target_text": "כן, יש שמש!",
+            "transliteration": "Ken, yesh shemesh!",
+            "japanese": "כן, יש שמש!",
+            "romaji": "Ken, yesh shemesh!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we take water too?",
+            "target_text": "ניקח גם מים?",
+            "transliteration": "Nikach gam mayim?",
+            "japanese": "ניקח גם מים?",
+            "romaji": "Nikach gam mayim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a perfect day!",
+            "target_text": "כן, יום מושלם!",
+            "transliteration": "Ken, yom mushlam!",
+            "japanese": "כן, יום מושלם!",
+            "romaji": "Ken, yom mushlam!"
+          }
+        ]
+      }
     }
   ]
 }
