@@ -11423,6 +11423,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T02:00:00.341458",
+      "dialogue": {
+        "topic": "Shopping for a blue hat",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this hat blue?",
+            "japanese": "マグさん、このぼうしは あおいですか？",
+            "romaji": "Magu-san, kono boushi wa aoi desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is blue.",
+            "japanese": "はい、あおいです。",
+            "romaji": "Hai, aoi desu."
+          },
+          {
+            "speaker": "A",
+            "english": "I’ll take this, please.",
+            "japanese": "これを ください。",
+            "romaji": "Kore o kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, douzo."
+          }
+        ]
+      }
     }
   ]
 }
