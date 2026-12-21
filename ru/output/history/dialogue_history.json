@@ -14159,6 +14159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T03:15:10.621702",
+      "dialogue": {
+        "topic": "Cafe & Hot Tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the tea hot?",
+            "russian": "Здравствуйте, чай горячий?",
+            "translit": "Zdravstvuyte, chay goryachiy?",
+            "japanese": "Здравствуйте, чай горячий?",
+            "romaji": "Zdravstvuyte, chay goryachiy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hot and tasty!",
+            "russian": "Да, горячий и вкусный!",
+            "translit": "Da, goryachiy i vkusnyy!",
+            "japanese": "Да, горячий и вкусный!",
+            "romaji": "Da, goryachiy i vkusnyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have sugar?",
+            "russian": "Можно с сахаром?",
+            "translit": "Mozhno s sakharom?",
+            "japanese": "Можно с сахаром?",
+            "romaji": "Mozhno s sakharom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here’s sugar.",
+            "russian": "Конечно, вот сахар.",
+            "translit": "Konechno, vot sakhar.",
+            "japanese": "Конечно, вот сахар.",
+            "romaji": "Konechno, vot sakhar."
+          }
+        ]
+      }
     }
   ]
 }
