@@ -14239,6 +14239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T21:04:57.670518",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you have a sweet voice!",
+            "russian": "Привет, у тебя милый голос!",
+            "translit": "Privet, u tebya milyy golos!",
+            "japanese": "Привет, у тебя милый голос!",
+            "romaji": "Privet, u tebya milyy golos!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, that's so nice!",
+            "russian": "Спасибо, мне очень приятно!",
+            "translit": "Spasibo, mne ochen' priyatno!",
+            "japanese": "Спасибо, мне очень приятно!",
+            "romaji": "Spasibo, mne ochen' priyatno!"
+          },
+          {
+            "speaker": "A",
+            "english": "It is like a little sun.",
+            "russian": "Он как маленькое солнце.",
+            "translit": "On kak malen'koye solntse.",
+            "japanese": "Он как маленькое солнце.",
+            "romaji": "On kak malen'koye solntse."
+          },
+          {
+            "speaker": "B",
+            "english": "You are very sweet too!",
+            "russian": "Ты тоже очень милый!",
+            "translit": "Ty tozhe ochen' milyy!",
+            "japanese": "Ты тоже очень милый!",
+            "romaji": "Ty tozhe ochen' milyy!"
+          }
+        ]
+      }
     }
   ]
 }
