@@ -14159,6 +14159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T03:02:25.011983",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Night pocha, how about it?",
+            "korean": "밤 포차 어때?",
+            "romaja": "Bam pocha eottae?",
+            "japanese": "밤 포차 어때?",
+            "romaji": "Bam pocha eottae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, I'm hungry!",
+            "korean": "좋아, 나 배고파!",
+            "romaja": "Joa, na baegopa!",
+            "japanese": "좋아, 나 배고파!",
+            "romaji": "Joa, na baegopa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we eat fish cake?",
+            "korean": "오뎅 하나 먹을까?",
+            "romaja": "Odeng hana meogeulkka?",
+            "japanese": "오뎅 하나 먹을까?",
+            "romaji": "Odeng hana meogeulkka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's eat together!",
+            "korean": "응, 같이 먹자!",
+            "romaja": "Eung, gachi meokja!",
+            "japanese": "응, 같이 먹자!",
+            "romaji": "Eung, gachi meokja!"
+          }
+        ]
+      }
     }
   ]
 }
