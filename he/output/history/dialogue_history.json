@@ -14279,6 +14279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T20:18:56.130633",
+      "dialogue": {
+        "topic": "Shuk Carmel Market - buying tomatoes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how much are the tomatoes?",
+            "target_text": "שלום, כמה העגבניות?",
+            "transliteration": "Shalom, kama ha'agvaniyot?",
+            "japanese": "שלום, כמה העגבניות?",
+            "romaji": "Shalom, kama ha'agvaniyot?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only ten shekels per kilo!",
+            "target_text": "רק עשרה שקלים לקילו!",
+            "transliteration": "Rak asara shkalim lekilo!",
+            "japanese": "רק עשרה שקלים לקילו!",
+            "romaji": "Rak asara shkalim lekilo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have two kilos?",
+            "target_text": "אפשר שני קילו?",
+            "transliteration": "Efshar shnei kilo?",
+            "japanese": "אפשר שני קילו?",
+            "romaji": "Efshar shnei kilo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is your bag!",
+            "target_text": "בטח, הנה השקית שלך!",
+            "transliteration": "Betach, hine hasakit shelkha!",
+            "japanese": "בטח, הנה השקית שלך!",
+            "romaji": "Betach, hine hasakit shelkha!"
+          }
+        ]
+      }
     }
   ]
 }
