@@ -12779,6 +12779,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T02:36:55.232228",
+      "dialogue": {
+        "topic": "Buying a metro ticket",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where do I buy a ticket?",
+            "target_text": "Hola, ¿dónde compro billete?",
+            "japanese": "Hola, ¿dónde compro billete?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here, at this machine!",
+            "target_text": "¡Aquí, en esta máquina!",
+            "japanese": "¡Aquí, en esta máquina!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much is a ticket?",
+            "target_text": "¿Cuánto cuesta un billete?",
+            "japanese": "¿Cuánto cuesta un billete?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two euros.",
+            "target_text": "Solo dos euros.",
+            "japanese": "Solo dos euros.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
