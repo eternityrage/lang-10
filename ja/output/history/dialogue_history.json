@@ -11519,6 +11519,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T23:31:27.081153",
+      "dialogue": {
+        "topic": "Hot day coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, it's hot today!",
+            "japanese": "マグ、きょう あついね！",
+            "romaji": "Magu, kyou atsui ne!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, seriously hot!",
+            "japanese": "うん、マジで あつい！",
+            "romaji": "Un, maji de atsui!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want cold coffee?",
+            "japanese": "つめたい コーヒー、いる？",
+            "romaji": "Tsumetai koohii, iru?"
+          },
+          {
+            "speaker": "B",
+            "english": "Nice! I'll drink!",
+            "japanese": "いいね！のむよ！",
+            "romaji": "Ii ne! Nomu yo!"
+          }
+        ]
+      }
     }
   ]
 }
