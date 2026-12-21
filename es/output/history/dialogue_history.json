@@ -12851,6 +12851,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T20:25:59.770949",
+      "dialogue": {
+        "topic": "Travel & Metro",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the ticket machine?",
+            "target_text": "¿Dónde está la máquina?",
+            "japanese": "¿Dónde está la máquina?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "There, very close!",
+            "target_text": "¡Allí, muy cerca!",
+            "japanese": "¡Allí, muy cerca!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I pay by card?",
+            "target_text": "¿Puedo pagar con tarjeta?",
+            "japanese": "¿Puedo pagar con tarjeta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, have a good trip.",
+            "target_text": "Sí, buen viaje.",
+            "japanese": "Sí, buen viaje.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
