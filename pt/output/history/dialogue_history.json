@@ -12779,6 +12779,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T21:11:40.710886",
+      "dialogue": {
+        "topic": "Travel & Uber in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you going to Moema?",
+            "target_text": "Oi, vai para Moema?",
+            "japanese": "Oi, vai para Moema?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go!",
+            "target_text": "Sim, vamos lá!",
+            "japanese": "Sim, vamos lá!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can we take Marginal?",
+            "target_text": "Pode ir pela Marginal?",
+            "japanese": "Pode ir pela Marginal?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, it’s faster.",
+            "target_text": "Claro, é mais rápido.",
+            "japanese": "Claro, é mais rápido.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
