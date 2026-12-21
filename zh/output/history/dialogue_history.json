@@ -14399,6 +14399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T13:38:12.887818",
+      "dialogue": {
+        "topic": "Night Market Noodles",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have noodles?",
+            "chinese": "有面吗？",
+            "pinyin": "Yǒu miàn ma?",
+            "japanese": "有面吗？",
+            "romaji": "Yǒu miàn ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hot ones!",
+            "chinese": "有，热的！",
+            "pinyin": "Yǒu, rè de!",
+            "japanese": "有，热的！",
+            "romaji": "Yǒu, rè de!"
+          },
+          {
+            "speaker": "A",
+            "english": "One bowl, please.",
+            "chinese": "要一碗。",
+            "pinyin": "Yào yì wǎn.",
+            "japanese": "要一碗。",
+            "romaji": "Yào yì wǎn."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, right away!",
+            "chinese": "好，马上！",
+            "pinyin": "Hǎo, mǎshàng!",
+            "japanese": "好，马上！",
+            "romaji": "Hǎo, mǎshàng!"
+          }
+        ]
+      }
     }
   ]
 }
