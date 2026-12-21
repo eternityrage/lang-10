@@ -12887,6 +12887,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T20:45:48.594671",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you today?",
+            "target_text": "Ciao, come stai oggi?",
+            "japanese": "Ciao, come stai oggi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I am well, thanks, and you?",
+            "target_text": "Sto bene, grazie, e tu?",
+            "japanese": "Sto bene, grazie, e tu?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Very well, shall we walk?",
+            "target_text": "Molto bene, facciamo un giro?",
+            "japanese": "Molto bene, facciamo un giro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go to the square!",
+            "target_text": "Sì, andiamo in piazza!",
+            "japanese": "Sì, andiamo in piazza!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
