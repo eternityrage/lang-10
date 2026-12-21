@@ -14199,6 +14199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T02:06:21.709494",
+      "dialogue": {
+        "topic": "Tel Aviv bike ride",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, are the bikes free?",
+            "target_text": "סליחה, האופניים פנויים?",
+            "transliteration": "Slicha, ha-ofanayim pnuyim?",
+            "japanese": "סליחה, האופניים פנויים?",
+            "romaji": "Slicha, ha-ofanayim pnuyim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are free!",
+            "target_text": "כן, הם פנויים!",
+            "transliteration": "Ken, hem pnuyim!",
+            "japanese": "כן, הם פנויים!",
+            "romaji": "Ken, hem pnuyim!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, ride to the promenade?",
+            "target_text": "יופי, נוסעים לטיילת?",
+            "transliteration": "Yofi, nos'im la-tayelet?",
+            "japanese": "יופי, נוסעים לטיילת?",
+            "romaji": "Yofi, nos'im la-tayelet?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "target_text": "כן, קדימה!",
+            "transliteration": "Ken, kadima!",
+            "japanese": "כן, קדימה!",
+            "romaji": "Ken, kadima!"
+          }
+        ]
+      }
     }
   ]
 }
