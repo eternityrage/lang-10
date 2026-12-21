@@ -12959,6 +12959,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T20:33:02.048900",
+      "dialogue": {
+        "topic": "Daily Life - Snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you eating now?",
+            "target_text": "Tu manges maintenant ?",
+            "japanese": "Tu manges maintenant ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am very hungry!",
+            "target_text": "Oui, j’ai très faim !",
+            "japanese": "Oui, j’ai très faim !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want an apple?",
+            "target_text": "Tu veux une pomme ?",
+            "japanese": "Tu veux une pomme ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thank you very much!",
+            "target_text": "Oui, merci beaucoup !",
+            "japanese": "Oui, merci beaucoup !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
