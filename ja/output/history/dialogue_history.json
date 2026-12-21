@@ -11455,6 +11455,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-21T12:53:54.163678",
+      "dialogue": {
+        "topic": "Hot coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the coffee hot?",
+            "japanese": "コーヒー、あついですか？",
+            "romaji": "Koohii, atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little hot.",
+            "japanese": "はい、すこし あついです。",
+            "romaji": "Hai, sukoshi atsui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "May I drink too?",
+            "japanese": "わたしも のんでいいですか？",
+            "romaji": "Watashi mo nonde ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, drink slowly.",
+            "japanese": "どうぞ、ゆっくり のんでください。",
+            "romaji": "Douzo, yukkuri nonde kudasai."
+          }
+        ]
+      }
     }
   ]
 }
