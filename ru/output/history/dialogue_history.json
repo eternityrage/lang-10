@@ -14439,6 +14439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T22:43:51.406516",
+      "dialogue": {
+        "topic": "Cute scarf compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this your scarf?",
+            "russian": "Привет, это твой шарф?",
+            "translit": "Privet, eto tvoy sharf?",
+            "japanese": "Привет, это твой шарф?",
+            "romaji": "Privet, eto tvoy sharf?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks, it is new!",
+            "russian": "Да, спасибо, он новый!",
+            "translit": "Da, spasibo, on novyy!",
+            "japanese": "Да, спасибо, он новый!",
+            "romaji": "Da, spasibo, on novyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "It really suits you.",
+            "russian": "Он тебе очень идёт.",
+            "translit": "On tebe ochen' idyot.",
+            "japanese": "Он тебе очень идёт.",
+            "romaji": "On tebe ochen' idyot."
+          },
+          {
+            "speaker": "B",
+            "english": "How sweet, thank you!",
+            "russian": "Как мило, спасибо тебе!",
+            "translit": "Kak milo, spasibo tebe!",
+            "japanese": "Как мило, спасибо тебе!",
+            "romaji": "Kak milo, spasibo tebe!"
+          }
+        ]
+      }
     }
   ]
 }
