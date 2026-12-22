@@ -12923,6 +12923,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T04:06:09.762049",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what pretty eyes!",
+            "target_text": "¡Hola, qué bonitos ojos!",
+            "japanese": "¡Hola, qué bonitos ojos!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! How kind.",
+            "target_text": "¡Gracias! Qué amable.",
+            "japanese": "¡Gracias! Qué amable.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You look very happy.",
+            "target_text": "Te ves muy feliz.",
+            "japanese": "Te ves muy feliz.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's a good day.",
+            "target_text": "Sí, es un buen día.",
+            "japanese": "Sí, es un buen día.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
