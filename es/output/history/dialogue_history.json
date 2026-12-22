@@ -12959,6 +12959,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T12:52:42.614661",
+      "dialogue": {
+        "topic": "Madrid & Barcelona",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you like Barcelona?",
+            "target_text": "Hola, ¿te gusta Barcelona?",
+            "japanese": "Hola, ¿te gusta Barcelona?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very pretty.",
+            "target_text": "Sí, es muy bonita.",
+            "japanese": "Sí, es muy bonita.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And Madrid too?",
+            "target_text": "¿Y Madrid también?",
+            "japanese": "¿Y Madrid también?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, I love Madrid.",
+            "target_text": "Claro, me encanta Madrid.",
+            "japanese": "Claro, me encanta Madrid.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
