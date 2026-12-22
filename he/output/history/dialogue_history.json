@@ -14439,6 +14439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T18:05:41.351945",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What's up, bro?",
+            "target_text": "מה קורה, אחי?",
+            "transliteration": "Ma kore, achi?",
+            "japanese": "מה קורה, אחי?",
+            "romaji": "Ma kore, achi?"
+          },
+          {
+            "speaker": "B",
+            "english": "All good, thanks!",
+            "target_text": "הכול סבבה, תודה!",
+            "transliteration": "Hakol sababa, toda!",
+            "japanese": "הכול סבבה, תודה!",
+            "romaji": "Hakol sababa, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really? How nice!",
+            "target_text": "באמת? איזה יופי!",
+            "transliteration": "Be'emet? Eize yofi!",
+            "japanese": "באמת? איזה יופי!",
+            "romaji": "Be'emet? Eize yofi!"
+          },
+          {
+            "speaker": "B",
+            "english": "Alright, have a good day!",
+            "target_text": "יאללה, יום טוב!",
+            "transliteration": "Yalla, yom tov!",
+            "japanese": "יאללה, יום טוב!",
+            "romaji": "Yalla, yom tov!"
+          }
+        ]
+      }
     }
   ]
 }
