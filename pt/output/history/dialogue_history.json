@@ -12815,6 +12815,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T00:28:03.284853",
+      "dialogue": {
+        "topic": "Greeting a friend on the street",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, my friend!",
+            "target_text": "Fala, meu amigo!",
+            "japanese": "Fala, meu amigo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm great, thanks!",
+            "target_text": "Tô de boa, valeu!",
+            "japanese": "Tô de boa, valeu!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we take a walk?",
+            "target_text": "Bora dar uma volta?",
+            "japanese": "Bora dar uma volta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go, right now!",
+            "target_text": "Bora, partiu agora!",
+            "japanese": "Bora, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
