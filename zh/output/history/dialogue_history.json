@@ -14519,6 +14519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T04:37:06.461379",
+      "dialogue": {
+        "topic": "Hotpot Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the hotpot spicy?",
+            "chinese": "火锅辣吗？",
+            "pinyin": "Huǒguō là ma?",
+            "japanese": "火锅辣吗？",
+            "romaji": "Huǒguō là ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not spicy, tasty!",
+            "chinese": "不辣，好吃！",
+            "pinyin": "Bù là, hǎochī!",
+            "japanese": "不辣，好吃！",
+            "romaji": "Bù là, hǎochī!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want water?",
+            "chinese": "你要水吗？",
+            "pinyin": "Nǐ yào shuǐ ma?",
+            "japanese": "你要水吗？",
+            "romaji": "Nǐ yào shuǐ ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, thanks!",
+            "chinese": "要，谢谢！",
+            "pinyin": "Yào, xièxie!",
+            "japanese": "要，谢谢！",
+            "romaji": "Yào, xièxie!"
+          }
+        ]
+      }
     }
   ]
 }
