@@ -13067,6 +13067,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T12:59:34.066745",
+      "dialogue": {
+        "topic": "Metro to the Louvre",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, which metro goes to the Louvre?",
+            "target_text": "Bonjour, quel métro va au Louvre ?",
+            "japanese": "Bonjour, quel métro va au Louvre ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Line one, of course!",
+            "target_text": "La ligne un, bien sûr !",
+            "japanese": "La ligne un, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far from here?",
+            "target_text": "C'est loin d'ici ?",
+            "japanese": "C'est loin d'ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, only two stops.",
+            "target_text": "Non, deux arrêts seulement.",
+            "japanese": "Non, deux arrêts seulement.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
