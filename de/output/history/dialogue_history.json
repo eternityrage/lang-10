@@ -13103,6 +13103,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T22:18:31.183550",
+      "dialogue": {
+        "topic": "Bakery & Pretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the pretzel fresh?",
+            "target_text": "Hallo, ist die Brezel frisch?",
+            "japanese": "Hallo, ist die Brezel frisch?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh and warm!",
+            "target_text": "Ja, ganz frisch und warm!",
+            "japanese": "Ja, ganz frisch und warm!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, what does it cost?",
+            "target_text": "Super, was kostet sie?",
+            "japanese": "Super, was kostet sie?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two euros, please.",
+            "target_text": "Nur zwei Euro, bitte.",
+            "japanese": "Nur zwei Euro, bitte.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
