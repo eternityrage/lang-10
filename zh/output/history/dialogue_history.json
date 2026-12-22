@@ -14559,6 +14559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T13:25:30.012947",
+      "dialogue": {
+        "topic": "Asking for a Small Discount",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this expensive?",
+            "chinese": "这件贵吗？",
+            "pinyin": "Zhè jiàn guì ma?",
+            "japanese": "这件贵吗？",
+            "romaji": "Zhè jiàn guì ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not expensive!",
+            "chinese": "不贵呀！",
+            "pinyin": "Bù guì ya!",
+            "japanese": "不贵呀！",
+            "romaji": "Bù guì ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "A little less?",
+            "chinese": "少一点？",
+            "pinyin": "Shǎo yì diǎn?",
+            "japanese": "少一点？",
+            "romaji": "Shǎo yì diǎn?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, a bit less!",
+            "chinese": "好，少点！",
+            "pinyin": "Hǎo, shǎo diǎn!",
+            "japanese": "好，少点！",
+            "romaji": "Hǎo, shǎo diǎn!"
+          }
+        ]
+      }
     }
   ]
 }
