@@ -13031,6 +13031,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T13:06:16.581805",
+      "dialogue": {
+        "topic": "Bakery & Brezel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, is the pretzel fresh?",
+            "target_text": "Guten Morgen, ist die Brezel frisch?",
+            "japanese": "Guten Morgen, ist die Brezel frisch?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh!",
+            "target_text": "Ja, ganz frisch!",
+            "japanese": "Ja, ganz frisch!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then I’ll take one.",
+            "target_text": "Dann nehme ich eine.",
+            "japanese": "Dann nehme ich eine.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, here you go!",
+            "target_text": "Gern, bitte schön!",
+            "japanese": "Gern, bitte schön!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
