@@ -14639,6 +14639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T22:37:42.935153",
+      "dialogue": {
+        "topic": "Compliments & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can you sing?",
+            "chinese": "你会唱歌吗？",
+            "pinyin": "Nǐ huì chàng gē ma?",
+            "japanese": "你会唱歌吗？",
+            "romaji": "Nǐ huì chàng gē ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little!",
+            "chinese": "会，一点儿！",
+            "pinyin": "Huì, yì diǎnr!",
+            "japanese": "会，一点儿！",
+            "romaji": "Huì, yì diǎnr!"
+          },
+          {
+            "speaker": "A",
+            "english": "You’re awesome!",
+            "chinese": "你真牛！",
+            "pinyin": "Nǐ zhēn niú!",
+            "japanese": "你真牛！",
+            "romaji": "Nǐ zhēn niú!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you too!",
+            "chinese": "谢谢，你也牛！",
+            "pinyin": "Xièxie, nǐ yě niú!",
+            "japanese": "谢谢，你也牛！",
+            "romaji": "Xièxie, nǐ yě niú!"
+          }
+        ]
+      }
     }
   ]
 }
