@@ -12923,6 +12923,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T00:02:52.152989",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, do you have pizza?",
+            "target_text": "Buonasera, avete la pizza?",
+            "japanese": "Buonasera, avete la pizza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, margherita pizza!",
+            "target_text": "Certo, pizza margherita!",
+            "japanese": "Certo, pizza margherita!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'll take one, thanks.",
+            "target_text": "Ne prendo una, grazie.",
+            "japanese": "Ne prendo una, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, enjoy!",
+            "target_text": "Subito, buon appetito!",
+            "japanese": "Subito, buon appetito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
