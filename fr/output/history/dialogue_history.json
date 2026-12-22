@@ -13103,6 +13103,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T18:18:35.239704",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, which line for the Louvre?",
+            "target_text": "Bonjour, quelle ligne pour le Louvre ?",
+            "japanese": "Bonjour, quelle ligne pour le Louvre ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, line 1!",
+            "target_text": "Bien sûr, la ligne 1 !",
+            "japanese": "Bien sûr, la ligne 1 !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far from here?",
+            "target_text": "C’est loin d’ici ?",
+            "japanese": "C’est loin d’ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, only two stops.",
+            "target_text": "Non, deux arrêts seulement.",
+            "japanese": "Non, deux arrêts seulement.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
