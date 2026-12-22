@@ -12959,6 +12959,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T04:24:46.071298",
+      "dialogue": {
+        "topic": "Italian gesture and slang: “dai”",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what does “dai” mean?",
+            "target_text": "Ciao, cosa vuol dire “dai”?",
+            "japanese": "Ciao, cosa vuol dire “dai”?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: come on!",
+            "target_text": "Vuol dire: forza!",
+            "japanese": "Vuol dire: forza!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And with the hand?",
+            "target_text": "E con la mano?",
+            "japanese": "E con la mano?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Like this: come here!",
+            "target_text": "Così: dai, vieni!",
+            "japanese": "Così: dai, vieni!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
