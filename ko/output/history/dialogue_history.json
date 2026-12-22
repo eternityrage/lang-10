@@ -14319,6 +14319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T04:30:56.569976",
+      "dialogue": {
+        "topic": "Can I hold your hand?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I hold your hand?",
+            "korean": "손 잡아도 돼?",
+            "romaja": "Son jabado dwae?",
+            "japanese": "손 잡아도 돼?",
+            "romaji": "Son jabado dwae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I like it too!",
+            "korean": "응, 나도 좋아!",
+            "romaja": "Eung, nado joa!",
+            "japanese": "응, 나도 좋아!",
+            "romaji": "Eung, nado joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really? My heart flutters.",
+            "korean": "진짜? 나 설렌다.",
+            "romaja": "Jinjja? Na seollenda.",
+            "japanese": "진짜? 나 설렌다.",
+            "romaji": "Jinjja? Na seollenda."
+          },
+          {
+            "speaker": "B",
+            "english": "Mine flutters right now.",
+            "korean": "나도 지금 설레.",
+            "romaja": "Nado jigeum seolle.",
+            "japanese": "나도 지금 설레.",
+            "romaji": "Nado jigeum seolle."
+          }
+        ]
+      }
     }
   ]
 }
