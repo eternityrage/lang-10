@@ -14359,6 +14359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T13:19:01.119450",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "korean": "이거 얼마예요?",
+            "romaja": "Igeo eolmayeyo?",
+            "japanese": "이거 얼마예요?",
+            "romaji": "Igeo eolmayeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "It’s five thousand won!",
+            "korean": "오천 원이에요!",
+            "romaja": "Ocheon won-ieyo!",
+            "japanese": "오천 원이에요!",
+            "romaji": "Ocheon won-ieyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Please lower the price.",
+            "korean": "깎아 주세요.",
+            "romaja": "Kkakka juseyo.",
+            "japanese": "깎아 주세요.",
+            "romaji": "Kkakka juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, four thousand won!",
+            "korean": "좋아요, 사천 원이에요!",
+            "romaja": "Joayo, sacheon won-ieyo!",
+            "japanese": "좋아요, 사천 원이에요!",
+            "romaji": "Joayo, sacheon won-ieyo!"
+          }
+        ]
+      }
     }
   ]
 }
