@@ -14359,6 +14359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T03:59:31.565748",
+      "dialogue": {
+        "topic": "Greetings & Slang: Falafel Plan",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want falafel?",
+            "target_text": "אהלן, בא לך פלאפל?",
+            "transliteration": "Ahalan, ba lecha falafel?",
+            "japanese": "אהלן, בא לך פלאפל?",
+            "romaji": "Ahalan, ba lecha falafel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, that’s perfect!",
+            "target_text": "בטח, זה מושלם!",
+            "transliteration": "Betach, ze mushlam!",
+            "japanese": "בטח, זה מושלם!",
+            "romaji": "Betach, ze mushlam!"
+          },
+          {
+            "speaker": "A",
+            "english": "Yalla, going now?",
+            "target_text": "יאללה, הולכים עכשיו?",
+            "transliteration": "Yalla, holchim achshav?",
+            "japanese": "יאללה, הולכים עכשיו?",
+            "romaji": "Yalla, holchim achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, I’m coming!",
+            "target_text": "סבבה, אני בא!",
+            "transliteration": "Sababa, ani ba!",
+            "japanese": "סבבה, אני בא!",
+            "romaji": "Sababa, ani ba!"
+          }
+        ]
+      }
     }
   ]
 }
