@@ -14279,6 +14279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T00:09:03.112220",
+      "dialogue": {
+        "topic": "Sharing an umbrella",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to share my umbrella?",
+            "korean": "우산 같이 쓸래요?",
+            "romaja": "Usan gachi sseullaeyo?",
+            "japanese": "우산 같이 쓸래요?",
+            "romaji": "Usan gachi sseullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love that!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "May I come closer?",
+            "korean": "가까이 가도 돼요?",
+            "romaja": "Gakkai gado dwaeyo?",
+            "japanese": "가까이 가도 돼요?",
+            "romaji": "Gakkai gado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, come next to me.",
+            "korean": "네, 옆에 와요.",
+            "romaja": "Ne, yeope wayo.",
+            "japanese": "네, 옆에 와요.",
+            "romaji": "Ne, yeope wayo."
+          }
+        ]
+      }
     }
   ]
 }
