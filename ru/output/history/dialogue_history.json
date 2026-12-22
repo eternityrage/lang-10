@@ -14359,6 +14359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T13:32:11.620718",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this your cat?",
+            "russian": "Привет, это твой кот?",
+            "translit": "Privet, eto tvoy kot?",
+            "japanese": "Привет, это твой кот?",
+            "romaji": "Privet, eto tvoy kot?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, he is very cute!",
+            "russian": "Да, он очень милый!",
+            "translit": "Da, on ochen' milyy!",
+            "japanese": "Да, он очень милый!",
+            "romaji": "Da, on ochen' milyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "You have a cute cat!",
+            "russian": "У тебя милый кот!",
+            "translit": "U tebya milyy kot!",
+            "japanese": "У тебя милый кот!",
+            "romaji": "U tebya milyy kot!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you are pure gold!",
+            "russian": "Спасибо, ты просто золото!",
+            "translit": "Spasibo, ty prosto zoloto!",
+            "japanese": "Спасибо, ты просто золото!",
+            "romaji": "Spasibo, ty prosto zoloto!"
+          }
+        ]
+      }
     }
   ]
 }
