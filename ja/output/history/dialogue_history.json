@@ -11615,6 +11615,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T17:58:00.777202",
+      "dialogue": {
+        "topic": "Mug smiles",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, you are smiling!",
+            "japanese": "マグさん、にこにこです！",
+            "romaji": "Magu-san, niko niko desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I'm happy!",
+            "japanese": "はい、うれしいです！",
+            "romaji": "Hai, ureshii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Wow, so cute!",
+            "japanese": "わあ、かわいいです！",
+            "romaji": "Waa, kawaii desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, Cupcake!",
+            "japanese": "ありがとう、カップケーキさん！",
+            "romaji": "Arigatou, Kappukeeki-san!"
+          }
+        ]
+      }
     }
   ]
 }
