@@ -12995,6 +12995,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T18:12:24.371819",
+      "dialogue": {
+        "topic": "Ordering churros at a café",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are there churros?",
+            "target_text": "Hola, ¿hay churros?",
+            "japanese": "Hola, ¿hay churros?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are delicious.",
+            "target_text": "Sí, están muy ricos.",
+            "japanese": "Sí, están muy ricos.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want two, please.",
+            "target_text": "Quiero dos, por favor.",
+            "japanese": "Quiero dos, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here you go.",
+            "target_text": "Claro, aquí tienes.",
+            "japanese": "Claro, aquí tienes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
