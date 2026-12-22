@@ -14479,6 +14479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T21:59:21.346261",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there cake?",
+            "target_text": "שלום, יש עוגה?",
+            "transliteration": "Shalom, yesh ugah?",
+            "japanese": "שלום, יש עוגה?",
+            "romaji": "Shalom, yesh ugah?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is chocolate cake!",
+            "target_text": "כן, יש עוגת שוקולד!",
+            "transliteration": "Ken, yesh ugat shokolad!",
+            "japanese": "כן, יש עוגת שוקולד!",
+            "romaji": "Ken, yesh ugat shokolad!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have a small piece?",
+            "target_text": "אפשר חתיכה קטנה?",
+            "transliteration": "Efshar chatichah ktanah?",
+            "japanese": "אפשר חתיכה קטנה?",
+            "romaji": "Efshar chatichah ktanah?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, please, enjoy!",
+            "target_text": "בטח, בבקשה, בתיאבון!",
+            "transliteration": "Betach, bevakashah, bete'avon!",
+            "japanese": "בטח, בבקשה, בתיאבון!",
+            "romaji": "Betach, bevakashah, bete'avon!"
+          }
+        ]
+      }
     }
   ]
 }
