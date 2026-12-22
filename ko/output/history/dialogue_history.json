@@ -14439,6 +14439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T22:31:20.950313",
+      "dialogue": {
+        "topic": "Holding Hands",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can I hold your hand?",
+            "korean": "손 잡아도 돼요?",
+            "romaja": "Son jabado dwaeyo?",
+            "japanese": "손 잡아도 돼요?",
+            "romaji": "Son jabado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like it!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "I feel a little nervous.",
+            "korean": "나 조금 떨려요.",
+            "romaja": "Na jogeum tteollyeoyo.",
+            "japanese": "나 조금 떨려요.",
+            "romaji": "Na jogeum tteollyeoyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Today is our first day.",
+            "korean": "오늘부터 우리 1일이에요.",
+            "romaja": "Oneulbuteo uri iririeyo.",
+            "japanese": "오늘부터 우리 1일이에요.",
+            "romaji": "Oneulbuteo uri iririeyo."
+          }
+        ]
+      }
     }
   ]
 }
