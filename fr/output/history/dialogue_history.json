@@ -13139,6 +13139,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T22:12:10.336360",
+      "dialogue": {
+        "topic": "Breakfast at home",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you hungry?",
+            "target_text": "Tu as faim ?",
+            "japanese": "Tu as faim ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hungry!",
+            "target_text": "Oui, très faim !",
+            "japanese": "Oui, très faim !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "What are we eating?",
+            "target_text": "On mange quoi ?",
+            "japanese": "On mange quoi ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Eggs, quickly!",
+            "target_text": "Des œufs, vite !",
+            "japanese": "Des œufs, vite !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
