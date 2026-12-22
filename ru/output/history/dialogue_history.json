@@ -14319,6 +14319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T04:43:21.861323",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we walk?",
+            "russian": "Привет, пойдём гулять?",
+            "translit": "Privet, poydyom gulyat'?",
+            "japanese": "Привет, пойдём гулять?",
+            "romaji": "Privet, poydyom gulyat'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, snow is very pretty!",
+            "russian": "Да, снег очень красивый!",
+            "translit": "Da, sneg ochen' krasivyy!",
+            "japanese": "Да, снег очень красивый!",
+            "romaji": "Da, sneg ochen' krasivyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you cold now?",
+            "russian": "Тебе сейчас холодно?",
+            "translit": "Tebe seychas kholodno?",
+            "japanese": "Тебе сейчас холодно?",
+            "romaji": "Tebe seychas kholodno?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, I am very warm!",
+            "russian": "Нет, мне очень тепло!",
+            "translit": "Net, mne ochen' teplo!",
+            "japanese": "Нет, мне очень тепло!",
+            "romaji": "Net, mne ochen' teplo!"
+          }
+        ]
+      }
     }
   ]
 }
