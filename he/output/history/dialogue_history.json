@@ -14399,6 +14399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T12:43:55.560727",
+      "dialogue": {
+        "topic": "Tel Aviv boulevard",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this Rothschild?",
+            "target_text": "שלום, זה רוטשילד?",
+            "transliteration": "Shalom, ze Rothschild?",
+            "japanese": "שלום, זה רוטשילד?",
+            "romaji": "Shalom, ze Rothschild?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very nice here!",
+            "target_text": "כן, יפה פה מאוד!",
+            "transliteration": "Ken, yafe po me'od!",
+            "japanese": "כן, יפה פה מאוד!",
+            "romaji": "Ken, yafe po me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is there a bench here?",
+            "target_text": "יש פה ספסל?",
+            "transliteration": "Yesh po safsal?",
+            "japanese": "יש פה ספסל?",
+            "romaji": "Yesh po safsal?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, come sit a moment.",
+            "target_text": "כן, בוא נשב רגע.",
+            "transliteration": "Ken, bo neshev rega.",
+            "japanese": "כן, בוא נשב רגע.",
+            "romaji": "Ken, bo neshev rega."
+          }
+        ]
+      }
     }
   ]
 }
