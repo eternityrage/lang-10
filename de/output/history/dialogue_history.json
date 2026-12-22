@@ -13067,6 +13067,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T18:25:25.468774",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, long time no see!",
+            "target_text": "Hallo, lange nicht gesehen!",
+            "japanese": "Hallo, lange nicht gesehen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, nice to see you!",
+            "target_text": "Ja, schön dich zu sehen!",
+            "japanese": "Ja, schön dich zu sehen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have a moment?",
+            "target_text": "Hast du kurz Zeit?",
+            "japanese": "Hast du kurz Zeit?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
