@@ -11647,6 +11647,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T21:53:02.844638",
+      "dialogue": {
+        "topic": "Work break with coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, break time?",
+            "japanese": "マグさん、きゅうけいですか？",
+            "romaji": "Magu-san, kyuukei desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little break.",
+            "japanese": "はい、すこし きゅうけいです。",
+            "romaji": "Hai, sukoshi kyuukei desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee smells nice.",
+            "japanese": "コーヒー、いい においです。",
+            "romaji": "Koohii, ii nioi desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Please relax, Cupcake.",
+            "japanese": "カップケーキさん、ゆっくり してね。",
+            "romaji": "Kappukeeki-san, yukkuri shite ne."
+          }
+        ]
+      }
     }
   ]
 }
