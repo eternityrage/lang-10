@@ -12851,6 +12851,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T04:49:34.530140",
+      "dialogue": {
+        "topic": "Street slang greeting on the street",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey! How are you?",
+            "target_text": "Salve! Como vai?",
+            "japanese": "Salve! Como vai?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'm really good!",
+            "target_text": "Tô bem demais!",
+            "japanese": "Tô bem demais!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Wanna take a walk?",
+            "target_text": "Bora dar uma volta?",
+            "japanese": "Bora dar uma volta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, let's go now!",
+            "target_text": "Bora, partiu agora!",
+            "japanese": "Bora, partiu agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
