@@ -11551,6 +11551,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-22T03:53:01.588584",
+      "dialogue": {
+        "topic": "Buying hot tea",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this hot?",
+            "japanese": "マグ、これ あついですか？",
+            "romaji": "Magu, kore atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is hot.",
+            "japanese": "はい、あついです。",
+            "romaji": "Hai, atsui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "One tea, please.",
+            "japanese": "おちゃ ひとつ ください。",
+            "romaji": "Ocha hitotsu kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, douzo."
+          }
+        ]
+      }
     }
   ]
 }
