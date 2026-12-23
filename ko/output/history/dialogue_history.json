@@ -14479,6 +14479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T03:56:24.107428",
+      "dialogue": {
+        "topic": "Gangnam cafe seat",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this Gangnam cafe good?",
+            "korean": "강남 카페 좋아요?",
+            "romaja": "Gangnam kape joayo?",
+            "japanese": "강남 카페 좋아요?",
+            "romaji": "Gangnam kape joayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it’s really good!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is there a seat here?",
+            "korean": "여기 자리 있어요?",
+            "romaja": "Yeogi jari isseoyo?",
+            "japanese": "여기 자리 있어요?",
+            "romaji": "Yeogi jari isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s sit together!",
+            "korean": "네, 같이 앉아요!",
+            "romaja": "Ne, gachi anjayo!",
+            "japanese": "네, 같이 앉아요!",
+            "romaji": "Ne, gachi anjayo!"
+          }
+        ]
+      }
     }
   ]
 }
