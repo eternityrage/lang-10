@@ -13247,6 +13247,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T21:07:05.235683",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you live here?",
+            "target_text": "Salut, tu habites ici ?",
+            "japanese": "Salut, tu habites ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right over there!",
+            "target_text": "Oui, juste là !",
+            "japanese": "Oui, juste là !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "See you soon?",
+            "target_text": "On se voit bientôt ?",
+            "japanese": "On se voit bientôt ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
