@@ -13067,6 +13067,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T03:30:33.696177",
+      "dialogue": {
+        "topic": "Fiesta chill en el patio",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is there music here?",
+            "target_text": "¿Hay música aquí?",
+            "japanese": "¿Hay música aquí?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good music!",
+            "target_text": "¡Sí, muy buena música!",
+            "japanese": "¡Sí, muy buena música!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we have something cold?",
+            "target_text": "¿Tomamos algo frío?",
+            "japanese": "¿Tomamos algo frío?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go to the patio!",
+            "target_text": "¡Sí, vamos al patio!",
+            "japanese": "¡Sí, vamos al patio!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
