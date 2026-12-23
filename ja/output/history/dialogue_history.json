@@ -11775,6 +11775,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T21:54:11.565014",
+      "dialogue": {
+        "topic": "Buying a hat",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this hat?",
+            "japanese": "このぼうし、いくらですか？",
+            "romaji": "Kono boushi, ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's 500 yen.",
+            "japanese": "ごひゃくえんです。",
+            "romaji": "Gohyaku en desu."
+          },
+          {
+            "speaker": "A",
+            "english": "I'll take this.",
+            "japanese": "これをください。",
+            "romaji": "Kore o kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          }
+        ]
+      }
     }
   ]
 }
