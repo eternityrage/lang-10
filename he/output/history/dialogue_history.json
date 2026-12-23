@@ -14599,6 +14599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T20:54:26.885530",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the sun nice?",
+            "target_text": "היי, השמש נעימה?",
+            "transliteration": "Hai, ha-shemesh ne'ima?",
+            "japanese": "היי, השמש נעימה?",
+            "romaji": "Hai, ha-shemesh ne'ima?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, today is beautiful!",
+            "target_text": "כן, היום יפה!",
+            "transliteration": "Ken, ha-yom yafe!",
+            "japanese": "כן, היום יפה!",
+            "romaji": "Ken, ha-yom yafe!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we sit on the sand?",
+            "target_text": "נשב על החול?",
+            "transliteration": "Neshev al ha-chol?",
+            "japanese": "נשב על החול?",
+            "romaji": "Neshev al ha-chol?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's sit in the sun.",
+            "target_text": "כן, בוא נשב בשמש.",
+            "transliteration": "Ken, bo neshev ba-shemesh.",
+            "japanese": "כן, בוא נשב בשמש.",
+            "romaji": "Ken, bo neshev ba-shemesh."
+          }
+        ]
+      }
     }
   ]
 }
