@@ -13211,6 +13211,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T12:32:12.180061",
+      "dialogue": {
+        "topic": "Ordering an éclair at a Paris bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one éclair, please?",
+            "target_text": "Bonjour, un éclair, s'il vous plaît ?",
+            "japanese": "Bonjour, un éclair, s'il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it chocolate?",
+            "target_text": "Il est au chocolat ?",
+            "japanese": "Il est au chocolat ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, enjoy!",
+            "target_text": "Oui, bon appétit !",
+            "japanese": "Oui, bon appétit !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
