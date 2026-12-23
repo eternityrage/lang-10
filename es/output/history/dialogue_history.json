@@ -13139,6 +13139,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T21:00:45.500271",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are there spicy potatoes?",
+            "target_text": "Hola, ¿hay patatas bravas?",
+            "japanese": "Hola, ¿hay patatas bravas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are very good!",
+            "target_text": "¡Sí, están muy buenas!",
+            "japanese": "¡Sí, están muy buenas!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One tapa, please.",
+            "target_text": "Una tapa, por favor.",
+            "japanese": "Una tapa, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, I’ll bring it now.",
+            "target_text": "Perfecto, ahora la traigo.",
+            "japanese": "Perfecto, ahora la traigo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
