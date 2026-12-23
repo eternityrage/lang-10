@@ -14519,6 +14519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T03:24:18.453436",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what’s up?",
+            "target_text": "היי, מה קורה?",
+            "transliteration": "Hai, ma kore?",
+            "japanese": "היי, מה קורה?",
+            "romaji": "Hai, ma kore?"
+          },
+          {
+            "speaker": "B",
+            "english": "Totally cool, thanks!",
+            "target_text": "סבבה לגמרי, תודה!",
+            "transliteration": "Sababa legamrei, toda!",
+            "japanese": "סבבה לגמרי, תודה!",
+            "romaji": "Sababa legamrei, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, meet today?",
+            "target_text": "יופי, ניפגש היום?",
+            "transliteration": "Yofi, nifgash hayom?",
+            "japanese": "יופי, ניפגש היום?",
+            "romaji": "Yofi, nifgash hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you later!",
+            "target_text": "כן, נתראה אחר כך!",
+            "transliteration": "Ken, nitra'e achar kach!",
+            "japanese": "כן, נתראה אחר כך!",
+            "romaji": "Ken, nitra'e achar kach!"
+          }
+        ]
+      }
     }
   ]
 }
