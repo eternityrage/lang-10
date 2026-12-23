@@ -14799,6 +14799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T22:46:16.699792",
+      "dialogue": {
+        "topic": "Buying a Cup",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "This cup?",
+            "chinese": "这个杯子？",
+            "pinyin": "Zhège bēizi?",
+            "japanese": "这个杯子？",
+            "romaji": "Zhège bēizi?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very nice!",
+            "chinese": "很好看！",
+            "pinyin": "Hěn hǎokàn!",
+            "japanese": "很好看！",
+            "romaji": "Hěn hǎokàn!"
+          },
+          {
+            "speaker": "A",
+            "english": "Cheaper?",
+            "chinese": "便宜点？",
+            "pinyin": "Piányi diǎn?",
+            "japanese": "便宜点？",
+            "romaji": "Piányi diǎn?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, eight yuan.",
+            "chinese": "好，八块。",
+            "pinyin": "Hǎo, bā kuài.",
+            "japanese": "好，八块。",
+            "romaji": "Hǎo, bā kuài."
+          }
+        ]
+      }
     }
   ]
 }
