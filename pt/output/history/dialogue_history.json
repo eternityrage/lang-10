@@ -13103,6 +13103,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T22:58:52.088730",
+      "dialogue": {
+        "topic": "Rio Beach & Coconut Water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want coconut water?",
+            "target_text": "Oi, quer água de coco?",
+            "japanese": "Oi, quer água de coco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I do, very cold!",
+            "target_text": "Quero, bem gelada!",
+            "japanese": "Quero, bem gelada!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "On Copacabana Beach?",
+            "target_text": "Na praia de Copacabana?",
+            "japanese": "Na praia de Copacabana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with a beautiful view!",
+            "target_text": "Sim, com vista linda!",
+            "japanese": "Sim, com vista linda!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
