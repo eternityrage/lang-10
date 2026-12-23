@@ -11679,6 +11679,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T03:17:43.319544",
+      "dialogue": {
+        "topic": "Tokyo vending machine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you cold?",
+            "japanese": "マグさん、さむいですか？",
+            "romaji": "Magu-san, samui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little cold.",
+            "japanese": "はい、すこし さむいです。",
+            "romaji": "Hai, sukoshi samui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Hot coffee?",
+            "japanese": "あたたかい コーヒーは？",
+            "romaji": "Atatakai koohii wa?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great. Let’s buy it!",
+            "japanese": "いいですね。かいましょう！",
+            "romaji": "Ii desu ne. Kaimashou!"
+          }
+        ]
+      }
     }
   ]
 }
