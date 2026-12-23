@@ -11743,6 +11743,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T20:48:05.118449",
+      "dialogue": {
+        "topic": "Tokyo crepe stand",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "One crepe, please.",
+            "japanese": "クレープ ひとつ ください。",
+            "romaji": "Kureepu hitotsu kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go.",
+            "japanese": "はい、どうぞ。",
+            "romaji": "Hai, douzo."
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "japanese": "いくらですか？",
+            "romaji": "Ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is 500 yen.",
+            "japanese": "ごひゃくえんです。",
+            "romaji": "Gohyaku en desu."
+          }
+        ]
+      }
     }
   ]
 }
