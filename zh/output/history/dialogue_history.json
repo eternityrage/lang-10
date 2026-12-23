@@ -14759,6 +14759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T21:32:42.924933",
+      "dialogue": {
+        "topic": "Bargaining for a small item",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this cheap?",
+            "chinese": "这个便宜吗？",
+            "pinyin": "Zhège piányi ma?",
+            "japanese": "这个便宜吗？",
+            "romaji": "Zhège piányi ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very cheap!",
+            "chinese": "很便宜！",
+            "pinyin": "Hěn piányi!",
+            "japanese": "很便宜！",
+            "romaji": "Hěn piányi!"
+          },
+          {
+            "speaker": "A",
+            "english": "Eight yuan, okay?",
+            "chinese": "八元，可以吗？",
+            "pinyin": "Bā yuán, kěyǐ ma?",
+            "japanese": "八元，可以吗？",
+            "romaji": "Bā yuán, kěyǐ ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, for you!",
+            "chinese": "好，给你！",
+            "pinyin": "Hǎo, gěi nǐ!",
+            "japanese": "好，给你！",
+            "romaji": "Hǎo, gěi nǐ!"
+          }
+        ]
+      }
     }
   ]
 }
