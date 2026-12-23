@@ -14559,6 +14559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T12:19:34.878455",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is it sunny?",
+            "target_text": "היי, יש שמש?",
+            "transliteration": "Hai, yesh shemesh?",
+            "japanese": "היי, יש שמש?",
+            "romaji": "Hai, yesh shemesh?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very sunny!",
+            "target_text": "כן, שמש מאוד!",
+            "transliteration": "Ken, shemesh me'od!",
+            "japanese": "כן, שמש מאוד!",
+            "romaji": "Ken, shemesh me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is there shade here?",
+            "target_text": "יש כאן צל?",
+            "transliteration": "Yesh kan tzel?",
+            "japanese": "יש כאן צל?",
+            "romaji": "Yesh kan tzel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's sit here.",
+            "target_text": "כן, בוא נשב כאן.",
+            "transliteration": "Ken, bo neshev kan.",
+            "japanese": "כן, בוא נשב כאן.",
+            "romaji": "Ken, bo neshev kan."
+          }
+        ]
+      }
     }
   ]
 }
