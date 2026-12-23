@@ -14719,6 +14719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T12:57:44.270849",
+      "dialogue": {
+        "topic": "Morning Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "You’re here?",
+            "chinese": "你来啦？",
+            "pinyin": "Nǐ lái la?",
+            "japanese": "你来啦？",
+            "romaji": "Nǐ lái la?"
+          },
+          {
+            "speaker": "B",
+            "english": "I’m here!",
+            "chinese": "我来啦！",
+            "pinyin": "Wǒ lái la!",
+            "japanese": "我来啦！",
+            "romaji": "Wǒ lái la!"
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee is ready.",
+            "chinese": "咖啡好了。",
+            "pinyin": "Kāfēi hǎo le.",
+            "japanese": "咖啡好了。",
+            "romaji": "Kāfēi hǎo le."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, smells great!",
+            "chinese": "谢谢，真香！",
+            "pinyin": "Xièxie, zhēn xiāng!",
+            "japanese": "谢谢，真香！",
+            "romaji": "Xièxie, zhēn xiāng!"
+          }
+        ]
+      }
     }
   ]
 }
