@@ -13139,6 +13139,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T12:44:56.929763",
+      "dialogue": {
+        "topic": "Ordinare una pizza in trattoria",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, do you have margherita pizza?",
+            "target_text": "Buonasera, avete la margherita?",
+            "japanese": "Buonasera, avete la margherita?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is just made!",
+            "target_text": "Sì, è appena fatta!",
+            "japanese": "Sì, è appena fatta!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Perfect, I’ll take one.",
+            "target_text": "Perfetto, ne prendo una.",
+            "japanese": "Perfetto, ne prendo una.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, enjoy your meal!",
+            "target_text": "Subito, buon appetito!",
+            "japanese": "Subito, buon appetito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
