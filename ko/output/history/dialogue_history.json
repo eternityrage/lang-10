@@ -14599,6 +14599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T22:39:47.958158",
+      "dialogue": {
+        "topic": "Subway T-money card at a convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have T-money cards?",
+            "korean": "티머니 카드 있어요?",
+            "romaja": "Timeoni kadeu isseoyo?",
+            "japanese": "티머니 카드 있어요?",
+            "romaji": "Timeoni kadeu isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go!",
+            "korean": "네, 여기 있어요!",
+            "romaja": "Ne, yeogi isseoyo!",
+            "japanese": "네, 여기 있어요!",
+            "romaji": "Ne, yeogi isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Please add five thousand won.",
+            "korean": "오천 원 충전해 주세요.",
+            "romaja": "Ocheon won chungjeonhae juseyo.",
+            "japanese": "오천 원 충전해 주세요.",
+            "romaji": "Ocheon won chungjeonhae juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, all charged!",
+            "korean": "네, 충전 다 됐어요!",
+            "romaja": "Ne, chungjeon da dwaesseoyo!",
+            "japanese": "네, 충전 다 됐어요!",
+            "romaji": "Ne, chungjeon da dwaesseoyo!"
+          }
+        ]
+      }
     }
   ]
 }
