@@ -14599,6 +14599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T22:52:33.058280",
+      "dialogue": {
+        "topic": "Moscow Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, is the metro nearby?",
+            "russian": "Скажите, метро рядом?",
+            "translit": "Skazhite, metro ryadom?",
+            "japanese": "Скажите, метро рядом?",
+            "romaji": "Skazhite, metro ryadom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the metro is very close!",
+            "russian": "Да, метро очень близко!",
+            "translit": "Da, metro ochen' blizko!",
+            "japanese": "Да, метро очень близко!",
+            "romaji": "Da, metro ochen' blizko!"
+          },
+          {
+            "speaker": "A",
+            "english": "How do I get there?",
+            "russian": "Как пройти туда?",
+            "translit": "Kak proyti tuda?",
+            "japanese": "Как пройти туда?",
+            "romaji": "Kak proyti tuda?"
+          },
+          {
+            "speaker": "B",
+            "english": "Go straight, then right.",
+            "russian": "Идите прямо, потом направо.",
+            "translit": "Idite pryamo, potom napravo.",
+            "japanese": "Идите прямо, потом направо.",
+            "romaji": "Idite pryamo, potom napravo."
+          }
+        ]
+      }
     }
   ]
 }
