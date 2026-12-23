@@ -13031,6 +13031,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T13:12:16.980519",
+      "dialogue": {
+        "topic": "Uber para Congonhas em São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is it to Congonhas?",
+            "target_text": "Oi, é para Congonhas?",
+            "japanese": "Oi, é para Congonhas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "target_text": "Sim, vamos agora!",
+            "japanese": "Sim, vamos agora!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How long to get there?",
+            "target_text": "Quanto tempo até lá?",
+            "japanese": "Quanto tempo até lá?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Just twenty minutes.",
+            "target_text": "Só vinte minutos.",
+            "japanese": "Só vinte minutos.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
