@@ -13175,6 +13175,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T21:20:02.955912",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, all good?",
+            "target_text": "Ciao, tutto bene?",
+            "japanese": "Ciao, tutto bene?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good!",
+            "target_text": "Sì, molto bene!",
+            "japanese": "Sì, molto bene!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Beautiful day, right?",
+            "target_text": "Bella giornata, vero?",
+            "japanese": "Bella giornata, vero?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you later!",
+            "target_text": "Sì, ci vediamo dopo!",
+            "japanese": "Sì, ci vediamo dopo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
