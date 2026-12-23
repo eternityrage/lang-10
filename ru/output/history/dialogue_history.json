@@ -14519,6 +14519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T13:05:53.525384",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is it cold today?",
+            "russian": "Привет, сегодня холодно?",
+            "translit": "Privet, segodnya holodno?",
+            "japanese": "Привет, сегодня холодно?",
+            "romaji": "Privet, segodnya holodno?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, but it's beautiful!",
+            "russian": "Да, но красиво!",
+            "translit": "Da, no krasivo!",
+            "japanese": "Да, но красиво!",
+            "romaji": "Da, no krasivo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk in the park?",
+            "russian": "Пойдём гулять в парк?",
+            "translit": "Poydom gulyat v park?",
+            "japanese": "Пойдём гулять в парк?",
+            "romaji": "Poydom gulyat v park?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the snow is so soft!",
+            "russian": "Да, снег такой мягкий!",
+            "translit": "Da, sneg takoy myagkiy!",
+            "japanese": "Да, снег такой мягкий!",
+            "romaji": "Da, sneg takoy myagkiy!"
+          }
+        ]
+      }
     }
   ]
 }
