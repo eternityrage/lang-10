@@ -13175,6 +13175,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T12:38:36.338526",
+      "dialogue": {
+        "topic": "Morning greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, Lea!",
+            "target_text": "Guten Morgen, Lea!",
+            "japanese": "Guten Morgen, Lea!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Good morning, Tom!",
+            "target_text": "Guten Morgen, Tom!",
+            "japanese": "Guten Morgen, Tom!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Have a nice day!",
+            "target_text": "Schönen Tag dir!",
+            "japanese": "Schönen Tag dir!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you too!",
+            "target_text": "Danke, dir auch!",
+            "japanese": "Danke, dir auch!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
