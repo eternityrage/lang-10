@@ -14679,6 +14679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T04:02:33.799011",
+      "dialogue": {
+        "topic": "Night Market Noodles",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are the noodles tasty?",
+            "chinese": "面好吃吗？",
+            "pinyin": "Miàn hǎochī ma?",
+            "japanese": "面好吃吗？",
+            "romaji": "Miàn hǎochī ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very tasty!",
+            "chinese": "很好吃呀！",
+            "pinyin": "Hěn hǎochī ya!",
+            "japanese": "很好吃呀！",
+            "romaji": "Hěn hǎochī ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "I want this.",
+            "chinese": "我要这个。",
+            "pinyin": "Wǒ yào zhège.",
+            "japanese": "我要这个。",
+            "romaji": "Wǒ yào zhège."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, here you go.",
+            "chinese": "好，给你。",
+            "pinyin": "Hǎo, gěi nǐ.",
+            "japanese": "好，给你。",
+            "romaji": "Hǎo, gěi nǐ."
+          }
+        ]
+      }
     }
   ]
 }
