@@ -12995,6 +12995,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T04:15:23.237988",
+      "dialogue": {
+        "topic": "Party & Samba Vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you dance samba?",
+            "target_text": "Oi, você dança samba?",
+            "japanese": "Oi, você dança samba?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, I love samba!",
+            "target_text": "Claro, eu amo samba!",
+            "japanese": "Claro, eu amo samba!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go to the dance floor?",
+            "target_text": "Vamos pra pista?",
+            "japanese": "Vamos pra pista?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go, the party started!",
+            "target_text": "Vamos, a festa começou!",
+            "japanese": "Vamos, a festa começou!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
