@@ -13211,6 +13211,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T21:13:38.062499",
+      "dialogue": {
+        "topic": "Bakery & Bretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, how much is that?",
+            "target_text": "Guten Morgen, was kostet das?",
+            "japanese": "Guten Morgen, was kostet das?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two euros!",
+            "target_text": "Nur zwei Euro!",
+            "japanese": "Nur zwei Euro!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'll take a pretzel.",
+            "target_text": "Ich nehme eine Brezel.",
+            "japanese": "Ich nehme eine Brezel.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly, here you go!",
+            "target_text": "Gern, bitte schön!",
+            "japanese": "Gern, bitte schön!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
