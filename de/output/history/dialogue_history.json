@@ -13247,6 +13247,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T22:19:41.865302",
+      "dialogue": {
+        "topic": "Ordering water politely",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, one water, please?",
+            "target_text": "Entschuldigung, ein Wasser, bitte?",
+            "japanese": "Entschuldigung, ein Wasser, bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With bubbles, please.",
+            "target_text": "Mit Sprudel, bitte.",
+            "japanese": "Mit Sprudel, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It is coming right away!",
+            "target_text": "Es kommt sofort!",
+            "japanese": "Es kommt sofort!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
