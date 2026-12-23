@@ -13139,6 +13139,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-23T03:43:23.667740",
+      "dialogue": {
+        "topic": "Berlin Street Art",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is that art?",
+            "target_text": "Hallo, ist das Kunst?",
+            "japanese": "Hallo, ist das Kunst?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very colorful art!",
+            "target_text": "Ja, sehr bunte Kunst!",
+            "japanese": "Ja, sehr bunte Kunst!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "May I take a photo?",
+            "target_text": "Darf ich ein Foto machen?",
+            "japanese": "Darf ich ein Foto machen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, have fun!",
+            "target_text": "Klar, viel Spaß!",
+            "japanese": "Klar, viel Spaß!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
