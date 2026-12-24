@@ -14719,6 +14719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T18:31:31.513868",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we walk?",
+            "russian": "Привет, пойдём гулять?",
+            "translit": "Privet, poydyom gulyat'?",
+            "japanese": "Привет, пойдём гулять?",
+            "romaji": "Privet, poydyom gulyat'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the weather is great!",
+            "russian": "Да, погода отличная!",
+            "translit": "Da, pogoda otlichnaya!",
+            "japanese": "Да, погода отличная!",
+            "romaji": "Da, pogoda otlichnaya!"
+          },
+          {
+            "speaker": "A",
+            "english": "The snow falls beautifully.",
+            "russian": "Снег красиво идёт.",
+            "translit": "Sneg krasivo idyot.",
+            "japanese": "Снег красиво идёт.",
+            "romaji": "Sneg krasivo idyot."
+          },
+          {
+            "speaker": "B",
+            "english": "Then let’s go to the park!",
+            "russian": "Тогда идём в парк!",
+            "translit": "Togda idyom v park!",
+            "japanese": "Тогда идём в парк!",
+            "romaji": "Togda idyom v park!"
+          }
+        ]
+      }
     }
   ]
 }
