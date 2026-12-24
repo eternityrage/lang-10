@@ -13211,6 +13211,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T18:37:54.698107",
+      "dialogue": {
+        "topic": "Açaí Bowl & Smoothies",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, which smoothie is good?",
+            "target_text": "Oi, qual smoothie é bom?",
+            "japanese": "Oi, qual smoothie é bom?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "The mango one is great!",
+            "target_text": "O de manga é ótimo!",
+            "japanese": "O de manga é ótimo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it come with banana?",
+            "target_text": "Vem com banana?",
+            "japanese": "Vem com banana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it gets very creamy!",
+            "target_text": "Sim, fica bem cremoso!",
+            "japanese": "Sim, fica bem cremoso!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
