@@ -14799,6 +14799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:05:17.416118",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where's taxi stand?",
+            "target_text": "סליחה, איפה תחנת מוניות?",
+            "transliteration": "Slikha, eifo takhanat moniyot?",
+            "japanese": "סליחה, איפה תחנת מוניות?",
+            "romaji": "Slikha, eifo takhanat moniyot?"
+          },
+          {
+            "speaker": "B",
+            "english": "There, near the mall!",
+            "target_text": "שם, ליד הקניון!",
+            "transliteration": "Sham, leyad ha-kenyon!",
+            "japanese": "שם, ליד הקניון!",
+            "romaji": "Sham, leyad ha-kenyon!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I walk?",
+            "target_text": "אפשר ללכת ברגל?",
+            "transliteration": "Efshar lalekhet ba-regel?",
+            "japanese": "אפשר ללכת ברגל?",
+            "romaji": "Efshar lalekhet ba-regel?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's very close.",
+            "target_text": "כן, זה קרוב מאוד.",
+            "transliteration": "Ken, ze karov me'od.",
+            "japanese": "כן, זה קרוב מאוד.",
+            "romaji": "Ken, ze karov me'od."
+          }
+        ]
+      }
     }
   ]
 }
