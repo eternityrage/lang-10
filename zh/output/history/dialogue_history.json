@@ -14959,6 +14959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:42:50.650730",
+      "dialogue": {
+        "topic": "Compliment: You’re awesome",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How are you?",
+            "chinese": "你好吗？",
+            "pinyin": "Nǐ hǎo ma?",
+            "japanese": "你好吗？",
+            "romaji": "Nǐ hǎo ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great!",
+            "chinese": "很好！",
+            "pinyin": "Hěn hǎo!",
+            "japanese": "很好！",
+            "romaji": "Hěn hǎo!"
+          },
+          {
+            "speaker": "A",
+            "english": "You’re awesome!",
+            "chinese": "你真棒！",
+            "pinyin": "Nǐ zhēn bàng!",
+            "japanese": "你真棒！",
+            "romaji": "Nǐ zhēn bàng!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you too!",
+            "chinese": "谢谢，你也棒！",
+            "pinyin": "Xièxie, nǐ yě bàng!",
+            "japanese": "谢谢，你也棒！",
+            "romaji": "Xièxie, nǐ yě bàng!"
+          }
+        ]
+      }
     }
   ]
 }
