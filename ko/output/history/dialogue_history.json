@@ -14639,6 +14639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T03:50:32.570045",
+      "dialogue": {
+        "topic": "Shopping in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have this in red?",
+            "korean": "이거 빨간색 있어요?",
+            "romaja": "Igeo ppalgansaek isseoyo?",
+            "japanese": "이거 빨간색 있어요?",
+            "romaji": "Igeo ppalgansaek isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we do!",
+            "korean": "네, 있어요!",
+            "romaja": "Ne, isseoyo!",
+            "japanese": "네, 있어요!",
+            "romaji": "Ne, isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I try it on?",
+            "korean": "입어 봐도 돼요?",
+            "romaja": "Ibeo bwado dwaeyo?",
+            "japanese": "입어 봐도 돼요?",
+            "romaji": "Ibeo bwado dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go!",
+            "korean": "네, 여기요!",
+            "romaja": "Ne, yeogiyo!",
+            "japanese": "네, 여기요!",
+            "romaji": "Ne, yeogiyo!"
+          }
+        ]
+      }
     }
   ]
 }
