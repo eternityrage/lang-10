@@ -14719,6 +14719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T12:28:16.997595",
+      "dialogue": {
+        "topic": "Taxi to the train station",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, to the train station?",
+            "target_text": "שלום, לתחנת הרכבת?",
+            "transliteration": "Shalom, le-takhanat ha-rakevet?",
+            "japanese": "שלום, לתחנת הרכבת?",
+            "romaji": "Shalom, le-takhanat ha-rakevet?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly, get in.",
+            "target_text": "כן, בשמחה, תיכנס.",
+            "transliteration": "Ken, besimcha, tikanes.",
+            "japanese": "כן, בשמחה, תיכנס.",
+            "romaji": "Ken, besimcha, tikanes."
+          },
+          {
+            "speaker": "A",
+            "english": "How much is the ride?",
+            "target_text": "כמה עולה הנסיעה?",
+            "transliteration": "Kama ola ha-nesi'a?",
+            "japanese": "כמה עולה הנסיעה?",
+            "romaji": "Kama ola ha-nesi'a?"
+          },
+          {
+            "speaker": "B",
+            "english": "Thirty shekels, let's go.",
+            "target_text": "שלושים שקל, נוסעים.",
+            "transliteration": "Shloshim shekel, nos'im.",
+            "japanese": "שלושים שקל, נוסעים.",
+            "romaji": "Shloshim shekel, nos'im."
+          }
+        ]
+      }
     }
   ]
 }
