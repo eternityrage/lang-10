@@ -14759,6 +14759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T17:48:00.940968",
+      "dialogue": {
+        "topic": "Shuk Carmel Market - buying mangoes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how much is a mango?",
+            "target_text": "שלום, כמה עולה מנגו?",
+            "transliteration": "Shalom, kama oleh mango?",
+            "japanese": "שלום, כמה עולה מנגו?",
+            "romaji": "Shalom, kama oleh mango?"
+          },
+          {
+            "speaker": "B",
+            "english": "A mango is ten shekels!",
+            "target_text": "מנגו עולה עשרה שקלים!",
+            "transliteration": "Mango oleh asara shkalim!",
+            "japanese": "מנגו עולה עשרה שקלים!",
+            "romaji": "Mango oleh asara shkalim!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have two mangoes?",
+            "target_text": "אפשר שני מנגואים?",
+            "transliteration": "Efshar shney mango'im?",
+            "japanese": "אפשר שני מנגואים?",
+            "romaji": "Efshar shney mango'im?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, please! Good day!",
+            "target_text": "בטח, בבקשה! יום טוב!",
+            "transliteration": "Betach, bevakasha! Yom tov!",
+            "japanese": "בטח, בבקשה! יום טוב!",
+            "romaji": "Betach, bevakasha! Yom tov!"
+          }
+        ]
+      }
     }
   ]
 }
