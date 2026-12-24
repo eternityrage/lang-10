@@ -14839,6 +14839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T03:57:11.368850",
+      "dialogue": {
+        "topic": "Night Market Candied Hawthorn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What is this?",
+            "chinese": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "japanese": "这是什么？",
+            "romaji": "Zhè shì shénme?"
+          },
+          {
+            "speaker": "B",
+            "english": "Candied hawthorn!",
+            "chinese": "糖葫芦！",
+            "pinyin": "Tánghúlu!",
+            "japanese": "糖葫芦！",
+            "romaji": "Tánghúlu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it sweet?",
+            "chinese": "甜不甜？",
+            "pinyin": "Tián bu tián?",
+            "japanese": "甜不甜？",
+            "romaji": "Tián bu tián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very tasty!",
+            "chinese": "很好吃！",
+            "pinyin": "Hěn hǎochī!",
+            "japanese": "很好吃！",
+            "romaji": "Hěn hǎochī!"
+          }
+        ]
+      }
     }
   ]
 }
