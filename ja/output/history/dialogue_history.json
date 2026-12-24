@@ -11871,6 +11871,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T17:41:36.797658",
+      "dialogue": {
+        "topic": "Coffee with Milk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the coffee hot?",
+            "japanese": "コーヒーは あついですか？",
+            "romaji": "Koohii wa atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's hot.",
+            "japanese": "はい、あついです。",
+            "romaji": "Hai, atsui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is there milk?",
+            "japanese": "ミルクは ありますか？",
+            "romaji": "Miruku wa arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here is milk.",
+            "japanese": "はい、ミルクを どうぞ。",
+            "romaji": "Hai, miruku o douzo."
+          }
+        ]
+      }
     }
   ]
 }
