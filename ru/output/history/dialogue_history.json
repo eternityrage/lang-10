@@ -14679,6 +14679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T13:13:12.138669",
+      "dialogue": {
+        "topic": "Street Greetings & Friends",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where are you going?",
+            "russian": "Привет, куда ты идёшь?",
+            "translit": "Privet, kuda ty idyosh'?",
+            "japanese": "Привет, куда ты идёшь?",
+            "romaji": "Privet, kuda ty idyosh'?"
+          },
+          {
+            "speaker": "B",
+            "english": "Hi, I am going home!",
+            "russian": "Привет, я иду домой!",
+            "translit": "Privet, ya idu domoy!",
+            "japanese": "Привет, я иду домой!",
+            "romaji": "Privet, ya idu domoy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go home together?",
+            "russian": "Пойдём домой вместе?",
+            "translit": "Poydyom domoy vmeste?",
+            "japanese": "Пойдём домой вместе?",
+            "romaji": "Poydyom domoy vmeste?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, let's go together!",
+            "russian": "Да, конечно, пойдём вместе!",
+            "translit": "Da, konechno, poydyom vmeste!",
+            "japanese": "Да, конечно, пойдём вместе!",
+            "romaji": "Da, konechno, poydyom vmeste!"
+          }
+        ]
+      }
     }
   ]
 }
