@@ -13319,6 +13319,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T18:12:44.118993",
+      "dialogue": {
+        "topic": "Piazza Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, all good?",
+            "target_text": "Ciao, tutto bene?",
+            "japanese": "Ciao, tutto bene?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, great, thanks!",
+            "target_text": "Sì, benissimo, grazie!",
+            "japanese": "Sì, benissimo, grazie!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Beautiful square, right?",
+            "target_text": "Bella piazza, vero?",
+            "japanese": "Bella piazza, vero?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is beautiful!",
+            "target_text": "Sì, è bellissima!",
+            "japanese": "Sì, è bellissima!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
