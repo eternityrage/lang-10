@@ -13427,6 +13427,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:17:51.843594",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the metro here?",
+            "target_text": "Bonjour, le métro est ici ?",
+            "japanese": "Bonjour, le métro est ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, just downstairs!",
+            "target_text": "Oui, juste en bas !",
+            "japanese": "Oui, juste en bas !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Which line is it?",
+            "target_text": "C'est quelle ligne ?",
+            "japanese": "C'est quelle ligne ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Line two, this way!",
+            "target_text": "La ligne deux, par ici !",
+            "japanese": "La ligne deux, par ici !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
