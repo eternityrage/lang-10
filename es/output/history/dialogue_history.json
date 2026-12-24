@@ -13247,6 +13247,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T12:35:01.932004",
+      "dialogue": {
+        "topic": "Música y baile",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we play music now?",
+            "target_text": "¿Ponemos música ahora?",
+            "japanese": "¿Ponemos música ahora?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love it!",
+            "target_text": "¡Sí, me encanta!",
+            "japanese": "¡Sí, me encanta!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want to dance a little?",
+            "target_text": "¿Quieres bailar un poco?",
+            "japanese": "¿Quieres bailar un poco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, and then we rest.",
+            "target_text": "Sí, y luego descansamos.",
+            "japanese": "Sí, y luego descansamos.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
