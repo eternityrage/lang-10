@@ -13355,6 +13355,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T12:41:19.069349",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, which line is it?",
+            "target_text": "Bonjour, c’est quelle ligne ?",
+            "japanese": "Bonjour, c’est quelle ligne ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It’s line two!",
+            "target_text": "C’est la ligne deux !",
+            "japanese": "C’est la ligne deux !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go downtown?",
+            "target_text": "Elle va au centre ?",
+            "japanese": "Elle va au centre ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in three stops!",
+            "target_text": "Oui, dans trois arrêts !",
+            "japanese": "Oui, dans trois arrêts !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
