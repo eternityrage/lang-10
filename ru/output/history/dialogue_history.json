@@ -14759,6 +14759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:48:59.307534",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello! Is the baguette warm?",
+            "russian": "Здравствуйте! Багет тёплый?",
+            "translit": "Zdravstvuyte! Baget tyoplyy?",
+            "japanese": "Здравствуйте! Багет тёплый?",
+            "romaji": "Zdravstvuyte! Baget tyoplyy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh and warm!",
+            "russian": "Да, свежий и тёплый!",
+            "translit": "Da, svezhiy i tyoplyy!",
+            "japanese": "Да, свежий и тёплый!",
+            "romaji": "Da, svezhiy i tyoplyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "One baguette, please.",
+            "russian": "Один багет, пожалуйста.",
+            "translit": "Odin baget, pozhaluysta.",
+            "japanese": "Один багет, пожалуйста.",
+            "romaji": "Odin baget, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here it is!",
+            "russian": "Конечно, вот он!",
+            "translit": "Konechno, vot on!",
+            "japanese": "Конечно, вот он!",
+            "romaji": "Konechno, vot on!"
+          }
+        ]
+      }
     }
   ]
 }
