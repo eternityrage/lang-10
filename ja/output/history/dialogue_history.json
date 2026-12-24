@@ -11903,6 +11903,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T21:58:45.116297",
+      "dialogue": {
+        "topic": "Asking for the station in Tokyo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the station?",
+            "japanese": "えきは どこですか？",
+            "romaji": "Eki wa doko desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "The station is over there.",
+            "japanese": "えきは あそこです。",
+            "romaji": "Eki wa asoko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is it close?",
+            "japanese": "ちかいですか？",
+            "romaji": "Chikai desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very close!",
+            "japanese": "はい、とても ちかいです！",
+            "romaji": "Hai, totemo chikai desu!"
+          }
+        ]
+      }
     }
   ]
 }
