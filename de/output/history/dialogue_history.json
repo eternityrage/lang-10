@@ -13391,6 +13391,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:24:04.328409",
+      "dialogue": {
+        "topic": "Berlin Currywurst Stand",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the currywurst good?",
+            "target_text": "Hallo, schmeckt die Currywurst?",
+            "japanese": "Hallo, schmeckt die Currywurst?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very tasty!",
+            "target_text": "Ja, sehr lecker!",
+            "japanese": "Ja, sehr lecker!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Where is the stand?",
+            "target_text": "Wo ist der Stand?",
+            "japanese": "Wo ist der Stand?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right there on the corner.",
+            "target_text": "Gleich dort an der Ecke.",
+            "japanese": "Gleich dort an der Ecke.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
