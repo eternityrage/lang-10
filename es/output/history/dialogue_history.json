@@ -13211,6 +13211,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T03:25:57.124336",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! Nice haircut.",
+            "target_text": "¡Hola! Bonito corte de pelo.",
+            "japanese": "¡Hola! Bonito corte de pelo.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I like it.",
+            "target_text": "¡Gracias! Me gusta mucho.",
+            "japanese": "¡Gracias! Me gusta mucho.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It suits you well.",
+            "target_text": "Te queda muy bien.",
+            "japanese": "Te queda muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You are so kind!",
+            "target_text": "¡Qué amable eres!",
+            "japanese": "¡Qué amable eres!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
