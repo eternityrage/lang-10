@@ -13247,6 +13247,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:55:10.399217",
+      "dialogue": {
+        "topic": "Ordering Coxinha & Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, one coxinha, please?",
+            "target_text": "Oi, uma coxinha, por favor?",
+            "japanese": "Oi, uma coxinha, por favor?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coffee too?",
+            "target_text": "Claro, e café também?",
+            "japanese": "Claro, e café também?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, small coffee, please.",
+            "target_text": "Sim, café pequeno, por favor.",
+            "japanese": "Sim, café pequeno, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here is your order!",
+            "target_text": "Aqui está seu pedido!",
+            "japanese": "Aqui está seu pedido!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
