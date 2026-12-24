@@ -11839,6 +11839,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T12:21:32.804051",
+      "dialogue": {
+        "topic": "Sprinkle Surprise",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, look!",
+            "japanese": "マグさん、みてください！",
+            "romaji": "Magu-san, mite kudasai!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow, amazing!",
+            "japanese": "わあ、すごいです！",
+            "romaji": "Waa, sugoi desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really?",
+            "japanese": "ほんとうですか？",
+            "romaji": "Hontou desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very pretty!",
+            "japanese": "はい、とても きれいです！",
+            "romaji": "Hai, totemo kirei desu!"
+          }
+        ]
+      }
     }
   ]
 }
