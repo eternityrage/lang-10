@@ -14679,6 +14679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T03:19:29.994806",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, to the airport now?",
+            "target_text": "שלום, לשדה התעופה עכשיו?",
+            "transliteration": "Shalom, le-sdeh ha-te'ufah akhshav?",
+            "japanese": "שלום, לשדה התעופה עכשיו?",
+            "romaji": "Shalom, le-sdeh ha-te'ufah akhshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, happily, it’s close.",
+            "target_text": "כן, בשמחה, זה קרוב.",
+            "transliteration": "Ken, be-simcha, ze karov.",
+            "japanese": "כן, בשמחה, זה קרוב.",
+            "romaji": "Ken, be-simcha, ze karov."
+          },
+          {
+            "speaker": "A",
+            "english": "How long does it take?",
+            "target_text": "כמה זמן זה לוקח?",
+            "transliteration": "Kama zman ze loke'ach?",
+            "japanese": "כמה זמן זה לוקח?",
+            "romaji": "Kama zman ze loke'ach?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten minutes, we go now!",
+            "target_text": "עשר דקות, נוסעים עכשיו!",
+            "transliteration": "Eser dakot, nos'im akhshav!",
+            "japanese": "עשר דקות, נוסעים עכשיו!",
+            "romaji": "Eser dakot, nos'im akhshav!"
+          }
+        ]
+      }
     }
   ]
 }
