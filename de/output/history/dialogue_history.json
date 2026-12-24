@@ -13355,6 +13355,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T18:06:35.856866",
+      "dialogue": {
+        "topic": "U-Bahn platform and time",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, which platform?",
+            "target_text": "Entschuldigung, welches Gleis?",
+            "japanese": "Entschuldigung, welches Gleis?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Platform two, very easy!",
+            "target_text": "Gleis zwei, ganz einfach!",
+            "japanese": "Gleis zwei, ganz einfach!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the subway coming soon?",
+            "target_text": "Kommt die U-Bahn bald?",
+            "japanese": "Kommt die U-Bahn bald?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes.",
+            "target_text": "Ja, in zwei Minuten.",
+            "japanese": "Ja, in zwei Minuten.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
