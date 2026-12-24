@@ -13319,6 +13319,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:11:36.936620",
+      "dialogue": {
+        "topic": "Complimenting hair",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what pretty hair!",
+            "target_text": "¡Hola, qué pelo bonito!",
+            "japanese": "¡Hola, qué pelo bonito!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks a lot, I love it.",
+            "target_text": "Muchas gracias, me encanta.",
+            "japanese": "Muchas gracias, me encanta.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it your natural color?",
+            "target_text": "¿Es tu color natural?",
+            "japanese": "¿Es tu color natural?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is natural, thanks.",
+            "target_text": "Sí, es natural, gracias.",
+            "japanese": "Sí, es natural, gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
