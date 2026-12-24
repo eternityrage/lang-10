@@ -13319,6 +13319,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T03:32:05.629408",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, which line is this?",
+            "target_text": "Bonjour, c'est quelle ligne ?",
+            "japanese": "Bonjour, c'est quelle ligne ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's line two!",
+            "target_text": "C'est la ligne deux !",
+            "japanese": "C'est la ligne deux !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go to Bastille?",
+            "target_text": "Elle va à Bastille ?",
+            "japanese": "Elle va à Bastille ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "target_text": "Oui, allons-y !",
+            "japanese": "Oui, allons-y !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
