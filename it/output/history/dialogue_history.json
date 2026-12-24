@@ -13355,6 +13355,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T22:30:14.389666",
+      "dialogue": {
+        "topic": "Rome & Florence Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is Ponte Vecchio?",
+            "target_text": "Ciao, dov'è Ponte Vecchio?",
+            "japanese": "Ciao, dov'è Ponte Vecchio?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's close, let's go!",
+            "target_text": "È vicino, andiamo!",
+            "japanese": "È vicino, andiamo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do we pass by the river?",
+            "target_text": "Passiamo dal fiume?",
+            "japanese": "Passiamo dal fiume?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, how beautiful!",
+            "target_text": "Sì, che bello!",
+            "japanese": "Sì, che bello!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
