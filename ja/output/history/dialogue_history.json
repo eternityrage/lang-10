@@ -11807,6 +11807,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T03:12:57.583900",
+      "dialogue": {
+        "topic": "Travel & Transit - Finding the Station",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, where is the station?",
+            "japanese": "マグ、えきは どこですか？",
+            "romaji": "Magu, eki wa doko desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "The station is there.",
+            "japanese": "えきは あそこです。",
+            "romaji": "Eki wa asoko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is the train soon?",
+            "japanese": "でんしゃは すぐですか？",
+            "romaji": "Densha wa sugu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go!",
+            "japanese": "はい、いきましょう！",
+            "romaji": "Hai, ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
