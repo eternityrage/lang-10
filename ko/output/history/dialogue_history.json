@@ -14719,6 +14719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-24T18:18:58.602701",
+      "dialogue": {
+        "topic": "Window seat and cake at a Gangnam cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is there a window seat?",
+            "korean": "창가 자리 있어요?",
+            "romaja": "Changga jari isseoyo?",
+            "japanese": "창가 자리 있어요?",
+            "romaji": "Changga jari isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's right here!",
+            "korean": "네, 여기 있어요!",
+            "romaja": "Ne, yeogi isseoyo!",
+            "japanese": "네, 여기 있어요!",
+            "romaji": "Ne, yeogi isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is the dessert good here?",
+            "korean": "여기 디저트도 맛있어요?",
+            "romaja": "Yeogi dijeoteudo masisseoyo?",
+            "japanese": "여기 디저트도 맛있어요?",
+            "romaji": "Yeogi dijeoteudo masisseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the cake is delicious!",
+            "korean": "네, 케이크 정말 맛있어요!",
+            "romaja": "Ne, keikeu jeongmal masisseoyo!",
+            "japanese": "네, 케이크 정말 맛있어요!",
+            "romaji": "Ne, keikeu jeongmal masisseoyo!"
+          }
+        ]
+      }
     }
   ]
 }
