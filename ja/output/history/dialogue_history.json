@@ -11935,6 +11935,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T03:02:36.770679",
+      "dialogue": {
+        "topic": "Tiny spoon reaction",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, look!",
+            "japanese": "マグさん、みて！",
+            "romaji": "Magu-san, mite!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow! It's tiny.",
+            "japanese": "わあ！ちいさいです。",
+            "romaji": "Waa! Chiisai desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is it cute?",
+            "japanese": "かわいいですか？",
+            "romaji": "Kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Very cute.",
+            "japanese": "はい！とても かわいいです。",
+            "romaji": "Hai! Totemo kawaii desu."
+          }
+        ]
+      }
     }
   ]
 }
