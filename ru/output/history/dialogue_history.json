@@ -14919,6 +14919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T22:46:42.313727",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have warm bread?",
+            "russian": "У вас есть тёплый хлеб?",
+            "translit": "U vas yest' tyoplyy khleb?",
+            "japanese": "У вас есть тёплый хлеб?",
+            "romaji": "U vas yest' tyoplyy khleb?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very soft.",
+            "russian": "Да, он очень мягкий.",
+            "translit": "Da, on ochen' myagkiy.",
+            "japanese": "Да, он очень мягкий.",
+            "romaji": "Da, on ochen' myagkiy."
+          },
+          {
+            "speaker": "A",
+            "english": "Give me one small loaf.",
+            "russian": "Дайте один маленький батон.",
+            "translit": "Dayte odin malen'kiy baton.",
+            "japanese": "Дайте один маленький батон.",
+            "romaji": "Dayte odin malen'kiy baton."
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, enjoy!",
+            "russian": "Конечно, приятного аппетита!",
+            "translit": "Konechno, priyatnogo appetita!",
+            "japanese": "Конечно, приятного аппетита!",
+            "romaji": "Konechno, priyatnogo appetita!"
+          }
+        ]
+      }
     }
   ]
 }
