@@ -13571,6 +13571,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T22:15:43.561127",
+      "dialogue": {
+        "topic": "Boutique Shopping - Shoes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have shoes?",
+            "target_text": "Bonjour, vous avez des chaussures ?",
+            "japanese": "Bonjour, vous avez des chaussures ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are here!",
+            "target_text": "Oui, elles sont ici !",
+            "japanese": "Oui, elles sont ici !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want black.",
+            "target_text": "Je cherche du noir.",
+            "japanese": "Je cherche du noir.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, try these!",
+            "target_text": "Parfait, essayez celles-ci !",
+            "japanese": "Parfait, essayez celles-ci !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
