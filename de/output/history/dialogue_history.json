@@ -13535,6 +13535,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T22:21:44.663524",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is the subway?",
+            "target_text": "Entschuldigung, wo ist die U-Bahn?",
+            "japanese": "Entschuldigung, wo ist die U-Bahn?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right here, down the stairs.",
+            "target_text": "Gleich hier, die Treppe runter.",
+            "japanese": "Gleich hier, die Treppe runter.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go to the main station?",
+            "target_text": "Fährt sie zum Hauptbahnhof?",
+            "japanese": "Fährt sie zum Hauptbahnhof?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, only three stops.",
+            "target_text": "Ja, nur drei Stationen.",
+            "japanese": "Ja, nur drei Stationen.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
