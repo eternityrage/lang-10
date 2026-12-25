@@ -14879,6 +14879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T18:19:14.966101",
+      "dialogue": {
+        "topic": "Gangnam cafe vibe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this cafe nice?",
+            "korean": "강남 카페 좋아요?",
+            "romaja": "Gangnam kape joayo?",
+            "japanese": "강남 카페 좋아요?",
+            "romaji": "Gangnam kape joayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is pretty!",
+            "korean": "네, 정말 예뻐요!",
+            "romaja": "Ne, jeongmal yeppeoyo!",
+            "japanese": "네, 정말 예뻐요!",
+            "romaji": "Ne, jeongmal yeppeoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is the coffee good too?",
+            "korean": "여기 커피도 맛있어요?",
+            "romaja": "Yeogi keopido masisseoyo?",
+            "japanese": "여기 커피도 맛있어요?",
+            "romaji": "Yeogi keopido masisseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good!",
+            "korean": "네, 아주 맛있어요!",
+            "romaja": "Ne, aju masisseoyo!",
+            "japanese": "네, 아주 맛있어요!",
+            "romaji": "Ne, aju masisseoyo!"
+          }
+        ]
+      }
     }
   ]
 }
