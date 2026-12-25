@@ -11999,6 +11999,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T17:41:11.825718",
+      "dialogue": {
+        "topic": "A sweet first date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is this a date?",
+            "japanese": "マグさん、デートですか？",
+            "romaji": "Magu-san, deeto desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is a date.",
+            "japanese": "はい、デートです。",
+            "romaji": "Hai, deeto desu."
+          },
+          {
+            "speaker": "A",
+            "english": "I am happy.",
+            "japanese": "うれしいです。",
+            "romaji": "Ureshii desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Me too.",
+            "japanese": "ぼくもです。",
+            "romaji": "Boku mo desu."
+          }
+        ]
+      }
     }
   ]
 }
