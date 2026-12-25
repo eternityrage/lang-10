@@ -14799,6 +14799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T03:53:35.789439",
+      "dialogue": {
+        "topic": "Street Greeting With a Friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, Anna! How are you?",
+            "russian": "Привет, Анна! Как дела?",
+            "translit": "Privet, Anna! Kak dela?",
+            "japanese": "Привет, Анна! Как дела?",
+            "romaji": "Privet, Anna! Kak dela?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great! Glad to see you.",
+            "russian": "Отлично! Рада тебя видеть.",
+            "translit": "Otlichno! Rada tebya videt'.",
+            "japanese": "Отлично! Рада тебя видеть.",
+            "romaji": "Otlichno! Rada tebya videt'."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk together?",
+            "russian": "Пойдём гулять вместе?",
+            "translit": "Poydyom gulyat' vmeste?",
+            "japanese": "Пойдём гулять вместе?",
+            "romaji": "Poydyom gulyat' vmeste?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "russian": "Да, с радостью!",
+            "translit": "Da, s radost'yu!",
+            "japanese": "Да, с радостью!",
+            "romaji": "Da, s radost'yu!"
+          }
+        ]
+      }
     }
   ]
 }
