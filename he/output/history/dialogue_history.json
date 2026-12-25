@@ -14879,6 +14879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T12:13:13.785101",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there a croissant?",
+            "target_text": "שלום, יש קרואסון?",
+            "transliteration": "Shalom, yesh kruason?",
+            "japanese": "שלום, יש קרואסון?",
+            "romaji": "Shalom, yesh kruason?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a warm croissant!",
+            "target_text": "כן, קרואסון חם!",
+            "transliteration": "Ken, kruason kham!",
+            "japanese": "כן, קרואסון חם!",
+            "romaji": "Ken, kruason kham!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I also have coffee?",
+            "target_text": "אפשר גם קפה?",
+            "transliteration": "Efshar gam kafe?",
+            "japanese": "אפשר גם קפה?",
+            "romaji": "Efshar gam kafe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, coffee right away!",
+            "target_text": "בטח, קפה מיד!",
+            "transliteration": "Betach, kafe miyad!",
+            "japanese": "בטח, קפה מיד!",
+            "romaji": "Betach, kafe miyad!"
+          }
+        ]
+      }
     }
   ]
 }
