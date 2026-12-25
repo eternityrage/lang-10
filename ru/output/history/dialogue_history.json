@@ -14879,6 +14879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T18:31:56.330756",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we walk in snow?",
+            "russian": "Привет, пойдём гулять по снегу?",
+            "translit": "Privet, poydyom gulyat' po snegu?",
+            "japanese": "Привет, пойдём гулять по снегу?",
+            "romaji": "Privet, poydyom gulyat' po snegu?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the weather is lovely!",
+            "russian": "Да, погода сегодня чудесная!",
+            "translit": "Da, pogoda segodnya chudesnaya!",
+            "japanese": "Да, погода сегодня чудесная!",
+            "romaji": "Da, pogoda segodnya chudesnaya!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is the wind strong today?",
+            "russian": "Ветер сегодня очень сильный?",
+            "translit": "Veter segodnya ochen' sil'nyy?",
+            "japanese": "Ветер сегодня очень сильный?",
+            "romaji": "Veter segodnya ochen' sil'nyy?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, it is calm now.",
+            "russian": "Нет, сейчас совсем тихо.",
+            "translit": "Net, seychas sovsem tikho.",
+            "japanese": "Нет, сейчас совсем тихо.",
+            "romaji": "Net, seychas sovsem tikho."
+          }
+        ]
+      }
     }
   ]
 }
