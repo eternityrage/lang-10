@@ -12031,6 +12031,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T21:55:49.659056",
+      "dialogue": {
+        "topic": "Anime Hero Moment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, it's our turn!",
+            "japanese": "マグさん、でばんです！",
+            "romaji": "Magu-san, deban desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "I can do it!",
+            "japanese": "わたしは できます！",
+            "romaji": "Watashi wa dekimasu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Please don't lose!",
+            "japanese": "まけないで ください！",
+            "romaji": "Makenaide kudasai!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I am a hero!",
+            "japanese": "はい！ヒーローです！",
+            "romaji": "Hai! Hīrō desu!"
+          }
+        ]
+      }
     }
   ]
 }
