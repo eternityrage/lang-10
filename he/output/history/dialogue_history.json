@@ -14959,6 +14959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T22:02:47.725543",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there fresh cake?",
+            "target_text": "שלום, יש עוגה טרייה?",
+            "transliteration": "Shalom, yesh uga triya?",
+            "japanese": "שלום, יש עוגה טרייה?",
+            "romaji": "Shalom, yesh uga triya?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, tasty chocolate cake!",
+            "target_text": "כן, עוגת שוקולד טעימה!",
+            "transliteration": "Ken, ugat shokolad te'ima!",
+            "japanese": "כן, עוגת שוקולד טעימה!",
+            "romaji": "Ken, ugat shokolad te'ima!"
+          },
+          {
+            "speaker": "A",
+            "english": "One slice, please?",
+            "target_text": "אפשר פרוסה אחת, בבקשה?",
+            "transliteration": "Efshar prusa achat, bevakasha?",
+            "japanese": "אפשר פרוסה אחת, בבקשה?",
+            "romaji": "Efshar prusa achat, bevakasha?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is the slice.",
+            "target_text": "בטח, הנה הפרוסה.",
+            "transliteration": "Betach, hine haprusa.",
+            "japanese": "בטח, הנה הפרוסה.",
+            "romaji": "Betach, hine haprusa."
+          }
+        ]
+      }
     }
   ]
 }
