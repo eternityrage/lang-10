@@ -14839,6 +14839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T03:08:45.382656",
+      "dialogue": {
+        "topic": "Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are there fresh tomatoes?",
+            "target_text": "שלום, יש עגבניות טריות?",
+            "transliteration": "Shalom, yesh agvaniyot triyot?",
+            "japanese": "שלום, יש עגבניות טריות?",
+            "romaji": "Shalom, yesh agvaniyot triyot?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, they are very tasty!",
+            "target_text": "כן, הן ממש טעימות!",
+            "transliteration": "Ken, hen mamash te'imot!",
+            "japanese": "כן, הן ממש טעימות!",
+            "romaji": "Ken, hen mamash te'imot!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is a kilo?",
+            "target_text": "כמה עולה קילו?",
+            "transliteration": "Kama oleh kilo?",
+            "japanese": "כמה עולה קילו?",
+            "romaji": "Kama oleh kilo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten shekels, please.",
+            "target_text": "עשרה שקלים, בבקשה.",
+            "transliteration": "Asara shkalim, bevakasha.",
+            "japanese": "עשרה שקלים, בבקשה.",
+            "romaji": "Asara shkalim, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
