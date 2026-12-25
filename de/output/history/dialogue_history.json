@@ -13463,6 +13463,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T12:32:27.355880",
+      "dialogue": {
+        "topic": "Polite request: close the window",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, is the window open?",
+            "target_text": "Entschuldigung, ist das Fenster offen?",
+            "japanese": "Entschuldigung, ist das Fenster offen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is open.",
+            "target_text": "Ja, es ist offen.",
+            "japanese": "Ja, es ist offen.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can you close it, please?",
+            "target_text": "Können Sie es bitte schließen?",
+            "japanese": "Können Sie es bitte schließen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly.",
+            "target_text": "Ja, sehr gern.",
+            "japanese": "Ja, sehr gern.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
