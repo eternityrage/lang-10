@@ -13391,6 +13391,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T03:34:26.413657",
+      "dialogue": {
+        "topic": "Sweet Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you look great today!",
+            "target_text": "Ciao, stai benissimo oggi!",
+            "japanese": "Ciao, stai benissimo oggi!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, you are very kind!",
+            "target_text": "Grazie, sei molto gentile!",
+            "japanese": "Grazie, sei molto gentile!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You have a beautiful smile.",
+            "target_text": "Hai un sorriso bellissimo.",
+            "japanese": "Hai un sorriso bellissimo.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "How sweet, thank you so much!",
+            "target_text": "Che dolce, grazie mille!",
+            "japanese": "Che dolce, grazie mille!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
