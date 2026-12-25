@@ -14919,6 +14919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T22:34:04.554333",
+      "dialogue": {
+        "topic": "Late-night pocha: fish cake soup",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Cold, right? Pocha?",
+            "korean": "춥죠? 포차 갈까요?",
+            "romaja": "Chupjyo? Pocha galkkayo?",
+            "japanese": "춥죠? 포차 갈까요?",
+            "romaji": "Chupjyo? Pocha galkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great! Let’s eat soup.",
+            "korean": "좋아요! 어묵탕 먹어요.",
+            "romaja": "Joayo! Eomuktang meogeoyo.",
+            "japanese": "좋아요! 어묵탕 먹어요.",
+            "romaji": "Joayo! Eomuktang meogeoyo."
+          },
+          {
+            "speaker": "A",
+            "english": "Soju too?",
+            "korean": "소주도 마실까요?",
+            "romaja": "Sojudo masilkkayo?",
+            "japanese": "소주도 마실까요?",
+            "romaji": "Sojudo masilkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, just a little.",
+            "korean": "네, 조금만 마셔요.",
+            "romaja": "Ne, jogeumman masyeoyo.",
+            "japanese": "네, 조금만 마셔요.",
+            "romaji": "Ne, jogeumman masyeoyo."
+          }
+        ]
+      }
     }
   ]
 }
