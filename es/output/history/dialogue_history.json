@@ -13463,6 +13463,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T22:09:28.062633",
+      "dialogue": {
+        "topic": "Madrid & Barcelona",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Madrid or Barcelona today?",
+            "target_text": "¿Madrid o Barcelona hoy?",
+            "japanese": "¿Madrid o Barcelona hoy?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Barcelona, please!",
+            "target_text": "¡Barcelona, por favor!",
+            "japanese": "¡Barcelona, por favor!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And tomorrow, Madrid?",
+            "target_text": "¿Y mañana, Madrid?",
+            "japanese": "¿Y mañana, Madrid?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, perfect plan!",
+            "target_text": "¡Sí, plan perfecto!",
+            "japanese": "¡Sí, plan perfecto!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
