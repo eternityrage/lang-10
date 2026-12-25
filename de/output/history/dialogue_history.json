@@ -13427,6 +13427,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T03:27:43.304274",
+      "dialogue": {
+        "topic": "Currywurst in Berlin",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the currywurst good?",
+            "target_text": "Hallo, schmeckt die Currywurst?",
+            "japanese": "Hallo, schmeckt die Currywurst?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is great!",
+            "target_text": "Ja, sie ist super!",
+            "japanese": "Ja, sie ist super!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then I’ll take one.",
+            "target_text": "Dann nehme ich eine.",
+            "japanese": "Dann nehme ich eine.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coming right up!",
+            "target_text": "Gern, kommt sofort!",
+            "japanese": "Gern, kommt sofort!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
