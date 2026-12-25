@@ -14839,6 +14839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T12:57:29.669826",
+      "dialogue": {
+        "topic": "Convenience Store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have water?",
+            "russian": "Здравствуйте, есть вода?",
+            "translit": "Zdravstvuyte, yest voda?",
+            "japanese": "Здравствуйте, есть вода?",
+            "romaji": "Zdravstvuyte, yest voda?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, water is here!",
+            "russian": "Конечно, вода здесь!",
+            "translit": "Konechno, voda zdes!",
+            "japanese": "Конечно, вода здесь!",
+            "romaji": "Konechno, voda zdes!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "russian": "Сколько это стоит?",
+            "translit": "Skolko eto stoit?",
+            "japanese": "Сколько это стоит?",
+            "romaji": "Skolko eto stoit?"
+          },
+          {
+            "speaker": "B",
+            "english": "Fifty rubles, please.",
+            "russian": "Пятьдесят рублей, пожалуйста.",
+            "translit": "Pyatdesyat rubley, pozhaluysta.",
+            "japanese": "Пятьдесят рублей, пожалуйста.",
+            "romaji": "Pyatdesyat rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
