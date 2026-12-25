@@ -11967,6 +11967,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T12:06:58.848661",
+      "dialogue": {
+        "topic": "Sugar at the Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is there sugar?",
+            "japanese": "マグさん、さとうはありますか？",
+            "romaji": "Magu-san, satou wa arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there is.",
+            "japanese": "はい、ありますよ。",
+            "romaji": "Hai, arimasu yo."
+          },
+          {
+            "speaker": "A",
+            "english": "A little, please.",
+            "japanese": "すこしください。",
+            "romaji": "Sukoshi kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          }
+        ]
+      }
     }
   ]
 }
