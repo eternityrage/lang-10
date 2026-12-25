@@ -13499,6 +13499,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T22:27:58.849066",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, do you have chocolate?",
+            "target_text": "Buongiorno, avete cioccolato?",
+            "japanese": "Buongiorno, avete cioccolato?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is delicious!",
+            "target_text": "Sì, è buonissimo!",
+            "japanese": "Sì, è buonissimo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A small cup, please.",
+            "target_text": "Una coppetta, per favore.",
+            "japanese": "Una coppetta, per favore.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go.",
+            "target_text": "Certo, ecco a lei.",
+            "japanese": "Certo, ecco a lei.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
