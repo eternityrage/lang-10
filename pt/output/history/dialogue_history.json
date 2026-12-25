@@ -13283,6 +13283,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T03:59:54.680119",
+      "dialogue": {
+        "topic": "Making plans for a walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want to go for a walk?",
+            "target_text": "Oi, bora passear?",
+            "japanese": "Oi, bora passear?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I’m free now.",
+            "target_text": "Bora! Tô livre agora.",
+            "japanese": "Bora! Tô livre agora.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "At the park today?",
+            "target_text": "No parque hoje?",
+            "japanese": "No parque hoje?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, let’s go!",
+            "target_text": "Perfeito, vamos lá!",
+            "japanese": "Perfeito, vamos lá!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
