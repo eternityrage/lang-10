@@ -13499,6 +13499,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-25T12:26:11.068923",
+      "dialogue": {
+        "topic": "Ordering at a Parisian café bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, what would you like?",
+            "target_text": "Bonjour, vous désirez ?",
+            "japanese": "Bonjour, vous désirez ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "A coffee, please.",
+            "target_text": "Un café, s'il vous plaît.",
+            "japanese": "Un café, s'il vous plaît.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a croissant?",
+            "target_text": "Et un croissant ?",
+            "japanese": "Et un croissant ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, perfect, thank you!",
+            "target_text": "Oui, parfait, merci !",
+            "japanese": "Oui, parfait, merci !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
