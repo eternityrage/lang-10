@@ -15039,6 +15039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T17:28:22.571377",
+      "dialogue": {
+        "topic": "Trying Sweet Hotteok",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want a hotteok?",
+            "korean": "호떡 하나 먹을래?",
+            "romaja": "Hotteok hana meogeullae?",
+            "japanese": "호떡 하나 먹을래?",
+            "romaji": "Hotteok hana meogeullae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great! It looks warm.",
+            "korean": "좋아! 따뜻해 보여.",
+            "romaja": "Joa! Ttatteutae boyeo.",
+            "japanese": "좋아! 따뜻해 보여.",
+            "romaji": "Joa! Ttatteutae boyeo."
+          },
+          {
+            "speaker": "A",
+            "english": "It tastes really sweet.",
+            "korean": "정말 달콤한 맛이야.",
+            "romaja": "Jeongmal dalkomhan masiya.",
+            "japanese": "정말 달콤한 맛이야.",
+            "romaji": "Jeongmal dalkomhan masiya."
+          },
+          {
+            "speaker": "B",
+            "english": "Wow, it's really delicious!",
+            "korean": "와, 진짜 맛있어!",
+            "romaja": "Wa, jinjja masisseo!",
+            "japanese": "와, 진짜 맛있어!",
+            "romaji": "Wa, jinjja masisseo!"
+          }
+        ]
+      }
     }
   ]
 }
