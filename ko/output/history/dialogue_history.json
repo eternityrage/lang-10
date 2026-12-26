@@ -14959,6 +14959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T03:37:09.289839",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the pocha still open?",
+            "korean": "포차 아직 열었어요?",
+            "romaja": "Pocha ajik yeoreosseoyo?",
+            "japanese": "포차 아직 열었어요?",
+            "romaji": "Pocha ajik yeoreosseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there are seats!",
+            "korean": "네, 자리 있어요!",
+            "romaja": "Ne, jari isseoyo!",
+            "japanese": "네, 자리 있어요!",
+            "romaji": "Ne, jari isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want one fish cake soup?",
+            "korean": "어묵탕 하나 먹을래요?",
+            "romaja": "Eomuktang hana meogeullaeyo?",
+            "japanese": "어묵탕 하나 먹을래요?",
+            "romaji": "Eomuktang hana meogeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's eat together!",
+            "korean": "좋아요, 같이 먹어요!",
+            "romaja": "Joayo, gachi meogeoyo!",
+            "japanese": "좋아요, 같이 먹어요!",
+            "romaji": "Joayo, gachi meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
