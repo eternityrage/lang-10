@@ -13571,6 +13571,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T03:21:55.112995",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is the subway?",
+            "target_text": "Entschuldigung, wo ist die U-Bahn?",
+            "japanese": "Entschuldigung, wo ist die U-Bahn?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Gladly! Right there on the left.",
+            "target_text": "Gern! Gleich dort links.",
+            "japanese": "Gern! Gleich dort links.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Which line to the main station?",
+            "target_text": "Welche Linie zum Hauptbahnhof?",
+            "japanese": "Welche Linie zum Hauptbahnhof?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Take the U5 to the main station.",
+            "target_text": "Nimm die U5 zum Hauptbahnhof.",
+            "japanese": "Nimm die U5 zum Hauptbahnhof.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
