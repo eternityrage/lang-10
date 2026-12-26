@@ -13643,6 +13643,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T11:56:26.045913",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you taking a walk?",
+            "target_text": "Bonjour, tu te promènes ?",
+            "japanese": "Bonjour, tu te promènes ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it’s sunny!",
+            "target_text": "Oui, il fait beau !",
+            "japanese": "Oui, il fait beau !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are you going to the park?",
+            "target_text": "Tu vas au parc ?",
+            "japanese": "Tu vas au parc ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you later!",
+            "target_text": "Oui, à plus tard !",
+            "japanese": "Oui, à plus tard !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
