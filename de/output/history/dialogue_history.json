@@ -13679,6 +13679,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T21:13:02.333489",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, platform two?",
+            "target_text": "Entschuldigung, Gleis zwei?",
+            "japanese": "Entschuldigung, Gleis zwei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right over there.",
+            "target_text": "Ja, gleich dort rechts.",
+            "japanese": "Ja, gleich dort rechts.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does U2 stop here?",
+            "target_text": "Hält die U2 hier?",
+            "japanese": "Hält die U2 hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in five minutes.",
+            "target_text": "Ja, in fünf Minuten.",
+            "japanese": "Ja, in fünf Minuten.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
