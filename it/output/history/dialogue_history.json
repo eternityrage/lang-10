@@ -13571,6 +13571,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T12:08:26.578370",
+      "dialogue": {
+        "topic": "Italian shrug: “boh”",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what does “boh” mean?",
+            "target_text": "Ciao, che significa “boh”?",
+            "japanese": "Ciao, che significa “boh”?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: I don’t know!",
+            "target_text": "Significa: non lo so!",
+            "japanese": "Significa: non lo so!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And the gesture?",
+            "target_text": "E il gesto?",
+            "japanese": "E il gesto?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Raise your shoulders. Easy!",
+            "target_text": "Alza le spalle. Facile!",
+            "japanese": "Alza le spalle. Facile!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
