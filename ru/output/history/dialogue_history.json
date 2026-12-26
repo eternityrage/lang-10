@@ -14959,6 +14959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T03:49:44.608263",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello! Smells like fresh bread?",
+            "russian": "Здравствуйте! Пахнет свежим хлебом?",
+            "translit": "Zdravstvuyte! Pakhnet svezhim khlebom?",
+            "japanese": "Здравствуйте! Пахнет свежим хлебом?",
+            "romaji": "Zdravstvuyte! Pakhnet svezhim khlebom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, straight from the oven!",
+            "russian": "Да, хлеб только из печи!",
+            "translit": "Da, khleb tolko iz pechi!",
+            "japanese": "Да, хлеб только из печи!",
+            "romaji": "Da, khleb tolko iz pechi!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have one loaf?",
+            "russian": "Можно один батон?",
+            "translit": "Mozhno odin baton?",
+            "japanese": "Можно один батон?",
+            "romaji": "Mozhno odin baton?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here is your loaf!",
+            "russian": "Конечно, вот ваш батон!",
+            "translit": "Konechno, vot vash baton!",
+            "japanese": "Конечно, вот ваш батон!",
+            "romaji": "Konechno, vot vash baton!"
+          }
+        ]
+      }
     }
   ]
 }
