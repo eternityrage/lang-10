@@ -12063,6 +12063,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T02:56:53.696750",
+      "dialogue": {
+        "topic": "Cute sticker reaction",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, look at this!",
+            "japanese": "マグさん、これ みて！",
+            "romaji": "Magu-san, kore mite!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow, it's cute!",
+            "japanese": "わあ、かわいいです！",
+            "romaji": "Waa, kawaii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really? I'm happy!",
+            "japanese": "ほんとうですか？うれしいです！",
+            "romaji": "Hontou desu ka? Ureshii desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cute!",
+            "japanese": "はい、とても かわいいです！",
+            "romaji": "Hai, totemo kawaii desu!"
+          }
+        ]
+      }
     }
   ]
 }
