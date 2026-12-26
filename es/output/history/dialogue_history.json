@@ -13571,6 +13571,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T17:03:06.846151",
+      "dialogue": {
+        "topic": "Complimenting a shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what a nice shirt.",
+            "target_text": "Hola, qué bonita camiseta.",
+            "japanese": "Hola, qué bonita camiseta.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, I like it a lot.",
+            "target_text": "Gracias, me gusta mucho.",
+            "japanese": "Gracias, me gusta mucho.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It looks very good on you.",
+            "target_text": "Te queda muy bien.",
+            "japanese": "Te queda muy bien.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you are very kind.",
+            "target_text": "Gracias, eres muy amable.",
+            "japanese": "Gracias, eres muy amable.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
