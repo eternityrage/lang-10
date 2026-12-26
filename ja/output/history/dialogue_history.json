@@ -12159,6 +12159,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T20:47:08.559327",
+      "dialogue": {
+        "topic": "I Won't Give Up!",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you scared?",
+            "japanese": "マグさん、こわいですか？",
+            "romaji": "Magu-san, kowai desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, I'm not scared.",
+            "japanese": "いいえ、こわくないです。",
+            "romaji": "Iie, kowakunai desu."
+          },
+          {
+            "speaker": "A",
+            "english": "I won't give up!",
+            "japanese": "わたしは あきらめません！",
+            "romaji": "Watashi wa akiramemasen!"
+          },
+          {
+            "speaker": "B",
+            "english": "You are a hero!",
+            "japanese": "あなたは ヒーローです！",
+            "romaji": "Anata wa hiiroo desu!"
+          }
+        ]
+      }
     }
   ]
 }
