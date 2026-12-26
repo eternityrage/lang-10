@@ -13607,6 +13607,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T21:00:06.819842",
+      "dialogue": {
+        "topic": "Fiesta y baile",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we dance a little?",
+            "target_text": "¿Bailamos un poco?",
+            "japanese": "¿Bailamos un poco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love it!",
+            "target_text": "¡Sí, me encanta!",
+            "japanese": "¡Sí, me encanta!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "The music is good.",
+            "target_text": "La música está buena.",
+            "japanese": "La música está buena.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "What a fun night!",
+            "target_text": "¡Qué noche tan divertida!",
+            "japanese": "¡Qué noche tan divertida!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
