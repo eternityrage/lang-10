@@ -15239,6 +15239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T17:34:48.328850",
+      "dialogue": {
+        "topic": "Bargaining at a Shop",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "chinese": "这个多少钱？",
+            "pinyin": "Zhège duōshǎo qián?",
+            "japanese": "这个多少钱？",
+            "romaji": "Zhège duōshǎo qián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Five yuan!",
+            "chinese": "五块钱！",
+            "pinyin": "Wǔ kuài qián!",
+            "japanese": "五块钱！",
+            "romaji": "Wǔ kuài qián!"
+          },
+          {
+            "speaker": "A",
+            "english": "A little less?",
+            "chinese": "少一点？",
+            "pinyin": "Shǎo yìdiǎn?",
+            "japanese": "少一点？",
+            "romaji": "Shǎo yìdiǎn?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, four yuan!",
+            "chinese": "好，四块！",
+            "pinyin": "Hǎo, sì kuài!",
+            "japanese": "好，四块！",
+            "romaji": "Hǎo, sì kuài!"
+          }
+        ]
+      }
     }
   ]
 }
