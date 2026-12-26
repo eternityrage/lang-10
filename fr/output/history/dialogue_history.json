@@ -13715,6 +13715,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T21:06:50.793538",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, which line is it?",
+            "target_text": "Bonjour, c’est quelle ligne ?",
+            "japanese": "Bonjour, c’est quelle ligne ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, it’s line two!",
+            "target_text": "Super, c’est la ligne deux !",
+            "japanese": "Super, c’est la ligne deux !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go to Montmartre?",
+            "target_text": "Elle va à Montmartre ?",
+            "japanese": "Elle va à Montmartre ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, toward Anvers!",
+            "target_text": "Oui, direction Anvers !",
+            "japanese": "Oui, direction Anvers !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
