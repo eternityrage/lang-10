@@ -13535,6 +13535,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T11:50:17.538994",
+      "dialogue": {
+        "topic": "Fiesta & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you want to dance?",
+            "target_text": "Hola, ¿quieres bailar?",
+            "japanese": "Hola, ¿quieres bailar?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love dancing!",
+            "target_text": "¡Sí, me encanta bailar!",
+            "japanese": "¡Sí, me encanta bailar!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you prefer salsa or pop?",
+            "target_text": "¿Prefieres salsa o pop?",
+            "japanese": "¿Prefieres salsa o pop?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Salsa, let’s dance!",
+            "target_text": "Salsa, ¡vamos a bailar!",
+            "japanese": "Salsa, ¡vamos a bailar!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
