@@ -13535,6 +13535,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T21:44:20.507058",
+      "dialogue": {
+        "topic": "Street Slang & Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all good?",
+            "target_text": "Fala, tudo na paz?",
+            "japanese": "Fala, tudo na paz?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, all good, and you?",
+            "target_text": "Tudo sim, e você?",
+            "japanese": "Tudo sim, e você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we grab a coffee?",
+            "target_text": "Bora tomar um café?",
+            "japanese": "Bora tomar um café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go, it’ll be great!",
+            "target_text": "Bora, vai ser ótimo!",
+            "japanese": "Bora, vai ser ótimo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
