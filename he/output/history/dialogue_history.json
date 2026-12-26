@@ -15039,6 +15039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T11:44:08.531791",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, all good?",
+            "target_text": "אהלן, הכל טוב?",
+            "transliteration": "Ahlan, hakol tov?",
+            "japanese": "אהלן, הכל טוב?",
+            "romaji": "Ahlan, hakol tov?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, great, thanks!",
+            "target_text": "כן, מעולה, תודה!",
+            "transliteration": "Ken, me'uleh, toda!",
+            "japanese": "כן, מעולה, תודה!",
+            "romaji": "Ken, me'uleh, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, see you tonight?",
+            "target_text": "יופי, נתראה בערב?",
+            "transliteration": "Yofi, nitra'eh ba'erev?",
+            "japanese": "יופי, נתראה בערב?",
+            "romaji": "Yofi, nitra'eh ba'erev?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, bye!",
+            "target_text": "בטח, ביי!",
+            "transliteration": "Betach, bye!",
+            "japanese": "בטח, ביי!",
+            "romaji": "Betach, bye!"
+          }
+        ]
+      }
     }
   ]
 }
