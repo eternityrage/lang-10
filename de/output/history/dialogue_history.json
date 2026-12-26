@@ -13643,6 +13643,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T17:15:30.330334",
+      "dialogue": {
+        "topic": "Kaffee im Café",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you want coffee?",
+            "target_text": "Hallo, möchtest du Kaffee?",
+            "japanese": "Hallo, möchtest du Kaffee?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "With milk or sugar?",
+            "target_text": "Mit Milch oder Zucker?",
+            "japanese": "Mit Milch oder Zucker?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With milk, please.",
+            "target_text": "Mit Milch, bitte.",
+            "japanese": "Mit Milch, bitte.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
