@@ -13427,6 +13427,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T03:55:59.141656",
+      "dialogue": {
+        "topic": "Açaí Bowl & Smoothies",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have small açaí?",
+            "target_text": "Oi, tem açaí pequeno?",
+            "japanese": "Oi, tem açaí pequeno?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cold!",
+            "target_text": "Tem sim, bem gelado!",
+            "japanese": "Tem sim, bem gelado!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can you add banana?",
+            "target_text": "Pode pôr banana?",
+            "japanese": "Pode pôr banana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, it is delicious!",
+            "target_text": "Claro, fica uma delícia!",
+            "japanese": "Claro, fica uma delícia!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
