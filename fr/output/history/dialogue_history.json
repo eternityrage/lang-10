@@ -13679,6 +13679,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T17:09:16.025524",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have belts?",
+            "target_text": "Bonjour, vous avez des ceintures ?",
+            "japanese": "Bonjour, vous avez des ceintures ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right here!",
+            "target_text": "Oui, juste ici !",
+            "japanese": "Oui, juste ici !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How much is the black one?",
+            "target_text": "Combien coûte la noire ?",
+            "japanese": "Combien coûte la noire ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It costs ten euros.",
+            "target_text": "Elle coûte dix euros.",
+            "japanese": "Elle coûte dix euros.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
