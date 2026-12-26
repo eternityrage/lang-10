@@ -15079,6 +15079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T16:56:52.256689",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there sun today?",
+            "target_text": "היי, יש שמש היום?",
+            "transliteration": "Hi, yesh shemesh hayom?",
+            "japanese": "היי, יש שמש היום?",
+            "romaji": "Hi, yesh shemesh hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the sun is great!",
+            "target_text": "כן, השמש נהדרת!",
+            "transliteration": "Ken, ha-shemesh nehederet!",
+            "japanese": "כן, השמש נהדרת!",
+            "romaji": "Ken, ha-shemesh nehederet!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go to the sea now?",
+            "target_text": "נלך לים עכשיו?",
+            "transliteration": "Nelech la-yam achshav?",
+            "japanese": "נלך לים עכשיו?",
+            "romaji": "Nelech la-yam achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "target_text": "כן, נלך עכשיו!",
+            "transliteration": "Ken, nelech achshav!",
+            "japanese": "כן, נלך עכשיו!",
+            "romaji": "Ken, nelech achshav!"
+          }
+        ]
+      }
     }
   ]
 }
