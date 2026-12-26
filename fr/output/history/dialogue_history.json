@@ -13607,6 +13607,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T03:15:45.020676",
+      "dialogue": {
+        "topic": "Ordering coffee and apple tart at a Parisian café",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one coffee, please?",
+            "target_text": "Bonjour, un café, s’il vous plaît ?",
+            "japanese": "Bonjour, un café, s’il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, with pleasure!",
+            "target_text": "Bien sûr, avec plaisir !",
+            "japanese": "Bien sûr, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And an apple tart?",
+            "target_text": "Et une tarte aux pommes ?",
+            "japanese": "Et une tarte aux pommes ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, delicious!",
+            "target_text": "Voilà, c’est délicieux !",
+            "japanese": "Voilà, c’est délicieux !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
