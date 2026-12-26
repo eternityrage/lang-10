@@ -12127,6 +12127,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T16:50:30.657284",
+      "dialogue": {
+        "topic": "Shopping for a cute dress",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this dress cute?",
+            "japanese": "このワンピース、かわいいですか？",
+            "romaji": "Kono wanpiisu, kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cute!",
+            "japanese": "はい、とても かわいいです！",
+            "romaji": "Hai, totemo kawaii desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "japanese": "これ、いくらですか？",
+            "romaji": "Kore, ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is 1000 yen.",
+            "japanese": "せんえんです。",
+            "romaji": "Sen en desu."
+          }
+        ]
+      }
     }
   ]
 }
