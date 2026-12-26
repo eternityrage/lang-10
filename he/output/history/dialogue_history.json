@@ -15119,6 +15119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T20:53:32.440739",
+      "dialogue": {
+        "topic": "Buying mango at Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there sweet mango?",
+            "target_text": "שלום, יש מנגו מתוק?",
+            "transliteration": "Shalom, yesh mango matok?",
+            "japanese": "שלום, יש מנגו מתוק?",
+            "romaji": "Shalom, yesh mango matok?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very sweet mango!",
+            "target_text": "כן, מנגו מאוד מתוק!",
+            "transliteration": "Ken, mango me'od matok!",
+            "japanese": "כן, מנגו מאוד מתוק!",
+            "romaji": "Ken, mango me'od matok!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have two mangoes?",
+            "target_text": "אפשר שני מנגו?",
+            "transliteration": "Efshar shney mango?",
+            "japanese": "אפשר שני מנגו?",
+            "romaji": "Efshar shney mango?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, have a nice day!",
+            "target_text": "בטח, יום נעים!",
+            "transliteration": "Betach, yom na'im!",
+            "japanese": "בטח, יום נעים!",
+            "romaji": "Betach, yom na'im!"
+          }
+        ]
+      }
     }
   ]
 }
