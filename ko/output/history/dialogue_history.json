@@ -15079,6 +15079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T21:25:38.174797",
+      "dialogue": {
+        "topic": "Switching to Banmal",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is banmal okay?",
+            "korean": "반말 괜찮아요?",
+            "romaja": "Banmal gwaenchanayo?",
+            "japanese": "반말 괜찮아요?",
+            "romaji": "Banmal gwaenchanayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds good!",
+            "korean": "네, 좋아요!",
+            "romaja": "Ne, joayo!",
+            "japanese": "네, 좋아요!",
+            "romaji": "Ne, joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can we use banmal now?",
+            "korean": "이제 반말해?",
+            "romaja": "Ije banmalhae?",
+            "japanese": "이제 반말해?",
+            "romaji": "Ije banmalhae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, it’s comfy!",
+            "korean": "응, 편해!",
+            "romaja": "Eung, pyeonhae!",
+            "japanese": "응, 편해!",
+            "romaji": "Eung, pyeonhae!"
+          }
+        ]
+      }
     }
   ]
 }
