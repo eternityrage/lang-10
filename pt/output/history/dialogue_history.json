@@ -13463,6 +13463,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T12:33:31.058662",
+      "dialogue": {
+        "topic": "Uber em São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this my Uber?",
+            "target_text": "Oi, é meu Uber?",
+            "japanese": "Oi, é meu Uber?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, hop in!",
+            "target_text": "Sim, entra aí!",
+            "japanese": "Sim, entra aí!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are we going through downtown?",
+            "target_text": "Vai pelo centro?",
+            "japanese": "Vai pelo centro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, it's faster.",
+            "target_text": "Claro, é mais rápido.",
+            "japanese": "Claro, é mais rápido.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
