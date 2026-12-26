@@ -14999,6 +14999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-26T12:14:36.144700",
+      "dialogue": {
+        "topic": "Hotteok street snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want hotteok together?",
+            "korean": "호떡 같이 먹을래요?",
+            "romaja": "Hotteok gachi meogeullaeyo?",
+            "japanese": "호떡 같이 먹을래요?",
+            "romaji": "Hotteok gachi meogeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds great!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is this very hot?",
+            "korean": "이거 많이 뜨거워요?",
+            "romaja": "Igeo mani tteugeowoyo?",
+            "japanese": "이거 많이 뜨거워요?",
+            "romaji": "Igeo mani tteugeowoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, eat slowly!",
+            "korean": "네, 천천히 먹어요!",
+            "romaja": "Ne, cheoncheonhi meogeoyo!",
+            "japanese": "네, 천천히 먹어요!",
+            "romaji": "Ne, cheoncheonhi meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
