@@ -15119,6 +15119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T03:08:03.298999",
+      "dialogue": {
+        "topic": "Movie plan today",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to watch a movie today?",
+            "korean": "오늘 영화 볼래요?",
+            "romaja": "Oneul yeonghwa bollaeyo?",
+            "japanese": "오늘 영화 볼래요?",
+            "romaji": "Oneul yeonghwa bollaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Sounds fun.",
+            "korean": "네! 재미있겠어요.",
+            "romaja": "Ne! Jae-mi-itgetseoyo.",
+            "japanese": "네! 재미있겠어요.",
+            "romaji": "Ne! Jae-mi-itgetseoyo."
+          },
+          {
+            "speaker": "A",
+            "english": "Then meet at seven.",
+            "korean": "그럼 7시에 만나요.",
+            "romaja": "Geureom ilgopsie mannayo.",
+            "japanese": "그럼 7시에 만나요.",
+            "romaji": "Geureom ilgopsie mannayo."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, see you!",
+            "korean": "좋아요, 이따 봐요!",
+            "romaja": "Joayo, itta bwayo!",
+            "japanese": "좋아요, 이따 봐요!",
+            "romaji": "Joayo, itta bwayo!"
+          }
+        ]
+      }
     }
   ]
 }
