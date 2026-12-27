@@ -13751,6 +13751,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T21:35:42.669319",
+      "dialogue": {
+        "topic": "Greetings & Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "target_text": "Hola, ¿cómo estás?",
+            "japanese": "Hola, ¿cómo estás?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I am very well, thanks.",
+            "target_text": "Estoy muy bien, gracias.",
+            "japanese": "Estoy muy bien, gracias.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Your smile is pretty.",
+            "target_text": "Tu sonrisa es bonita.",
+            "japanese": "Tu sonrisa es bonita.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You are so kind.",
+            "target_text": "Qué amable eres.",
+            "japanese": "Qué amable eres.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
