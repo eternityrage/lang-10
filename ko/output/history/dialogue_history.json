@@ -15239,6 +15239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T23:17:38.030049",
+      "dialogue": {
+        "topic": "Taking photos at a Gangnam cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this cafe quiet?",
+            "korean": "이 카페 조용해요?",
+            "romaja": "I kape joyonghaeyo?",
+            "japanese": "이 카페 조용해요?",
+            "romaji": "I kape joyonghaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very cozy!",
+            "korean": "네, 아주 아늑해요!",
+            "romaja": "Ne, aju aneukhaeyo!",
+            "japanese": "네, 아주 아늑해요!",
+            "romaji": "Ne, aju aneukhaeyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I take photos?",
+            "korean": "사진 찍어도 돼요?",
+            "romaja": "Sajin jjigeodo dwaeyo?",
+            "japanese": "사진 찍어도 돼요?",
+            "romaji": "Sajin jjigeodo dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's take them!",
+            "korean": "네, 같이 찍어요!",
+            "romaja": "Ne, gachi jjigeoyo!",
+            "japanese": "네, 같이 찍어요!",
+            "romaji": "Ne, gachi jjigeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
