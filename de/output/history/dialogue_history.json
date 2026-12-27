@@ -13787,6 +13787,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T17:46:48.829267",
+      "dialogue": {
+        "topic": "Bakery & Bretzel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, one pretzel, please?",
+            "target_text": "Guten Morgen, eine Brezel bitte?",
+            "japanese": "Guten Morgen, eine Brezel bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "With pleasure, anything else?",
+            "target_text": "Sehr gern, noch etwas?",
+            "japanese": "Sehr gern, noch etwas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, one bread roll, please.",
+            "target_text": "Ja, ein Brötchen bitte.",
+            "japanese": "Ja, ein Brötchen bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All right, coming right away.",
+            "target_text": "Alles klar, kommt sofort.",
+            "japanese": "Alles klar, kommt sofort.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
