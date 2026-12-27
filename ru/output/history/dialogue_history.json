@@ -15239,6 +15239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T23:30:07.342466",
+      "dialogue": {
+        "topic": "Friends meet on the street",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "russian": "Привет, как дела?",
+            "translit": "Privet, kak dela?",
+            "japanese": "Привет, как дела?",
+            "romaji": "Privet, kak dela?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, happy to see you!",
+            "russian": "Отлично, рад тебя видеть!",
+            "translit": "Otlichno, rad tebya videt'!",
+            "japanese": "Отлично, рад тебя видеть!",
+            "romaji": "Otlichno, rad tebya videt'!"
+          },
+          {
+            "speaker": "A",
+            "english": "Go to the park?",
+            "russian": "Пойдём в парк?",
+            "translit": "Poydyom v park?",
+            "japanese": "Пойдём в парк?",
+            "romaji": "Poydyom v park?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, good idea!",
+            "russian": "Да, хорошая идея!",
+            "translit": "Da, khoroshaya ideya!",
+            "japanese": "Да, хорошая идея!",
+            "romaji": "Da, khoroshaya ideya!"
+          }
+        ]
+      }
     }
   ]
 }
