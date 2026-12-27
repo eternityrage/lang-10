@@ -13679,6 +13679,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T23:36:43.983383",
+      "dialogue": {
+        "topic": "Ordering Coxinha & Coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning! A coffee, please?",
+            "target_text": "Bom dia! Um café, por favor?",
+            "japanese": "Bom dia! Um café, por favor?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure! And a coxinha?",
+            "target_text": "Claro! E uma coxinha?",
+            "japanese": "Claro! E uma coxinha?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, one coxinha too.",
+            "target_text": "Sim, uma coxinha também.",
+            "japanese": "Sim, uma coxinha também.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Ready! That's ten reais.",
+            "target_text": "Pronto! Dá dez reais.",
+            "japanese": "Pronto! Dá dez reais.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
