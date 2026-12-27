@@ -15159,6 +15159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T12:56:16.662481",
+      "dialogue": {
+        "topic": "Sweet Walk Together",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "You look pretty today.",
+            "korean": "오늘 예쁘네요.",
+            "romaja": "Oneul yeppeuneyo.",
+            "japanese": "오늘 예쁘네요.",
+            "romaji": "Oneul yeppeuneyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Really? Thank you!",
+            "korean": "정말요? 고마워요!",
+            "romaja": "Jeongmallyo? Gomawoyo!",
+            "japanese": "정말요? 고마워요!",
+            "romaji": "Jeongmallyo? Gomawoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk together?",
+            "korean": "같이 걸을까요?",
+            "romaja": "Gachi georeulkkayo?",
+            "japanese": "같이 걸을까요?",
+            "romaji": "Gachi georeulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, my heart flutters.",
+            "korean": "네, 설레요.",
+            "romaja": "Ne, seolleyo.",
+            "japanese": "네, 설레요.",
+            "romaji": "Ne, seolleyo."
+          }
+        ]
+      }
     }
   ]
 }
