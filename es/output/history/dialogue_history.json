@@ -13679,6 +13679,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T12:30:52.667469",
+      "dialogue": {
+        "topic": "Greeting and complimenting a smile",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! What a pretty smile.",
+            "target_text": "¡Hola! Qué sonrisa bonita.",
+            "japanese": "¡Hola! Qué sonrisa bonita.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I am very happy.",
+            "target_text": "¡Gracias! Estoy muy feliz.",
+            "japanese": "¡Gracias! Estoy muy feliz.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'm glad to see you.",
+            "target_text": "Me alegra verte.",
+            "japanese": "Me alegra verte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Same here! See you later.",
+            "target_text": "¡Igualmente! Hasta luego.",
+            "japanese": "¡Igualmente! Hasta luego.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
