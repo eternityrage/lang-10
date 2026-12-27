@@ -12191,6 +12191,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T02:30:26.225735",
+      "dialogue": {
+        "topic": "Cafe Date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, free tomorrow?",
+            "japanese": "マグさん、あした ひまですか？",
+            "romaji": "Magu-san, ashita hima desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am free.",
+            "japanese": "はい、ひまです。",
+            "romaji": "Hai, hima desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Cafe together?",
+            "japanese": "いっしょに カフェへ 行きませんか？",
+            "romaji": "Issho ni kafe e ikimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is a date!",
+            "japanese": "はい、デートですね！",
+            "romaji": "Hai, deeto desu ne!"
+          }
+        ]
+      }
     }
   ]
 }
