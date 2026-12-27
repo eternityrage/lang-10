@@ -13787,6 +13787,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T12:37:19.861515",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have shoes?",
+            "target_text": "Bonjour, avez-vous des chaussures ?",
+            "japanese": "Bonjour, avez-vous des chaussures ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I wear size thirty-eight.",
+            "target_text": "Je fais du trente-huit.",
+            "japanese": "Je fais du trente-huit.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Great, they are here.",
+            "target_text": "Super, elles sont ici.",
+            "japanese": "Super, elles sont ici.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
