@@ -12255,6 +12255,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T17:21:35.133498",
+      "dialogue": {
+        "topic": "Shopping for a cute skirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this skirt cute?",
+            "japanese": "この スカート、かわいいですか？",
+            "romaji": "Kono sukaato, kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Very cute.",
+            "japanese": "はい！とても かわいいです。",
+            "romaji": "Hai! Totemo kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "japanese": "いくら ですか？",
+            "romaji": "Ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's 500 yen.",
+            "japanese": "ごひゃくえんです。",
+            "romaji": "Gohyaku-en desu."
+          }
+        ]
+      }
     }
   ]
 }
