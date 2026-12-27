@@ -15399,6 +15399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T18:05:35.658263",
+      "dialogue": {
+        "topic": "Bargaining & Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this?",
+            "chinese": "这个多少钱？",
+            "pinyin": "Zhège duōshǎo qián?",
+            "japanese": "这个多少钱？",
+            "romaji": "Zhège duōshǎo qián?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten yuan!",
+            "chinese": "十块钱！",
+            "pinyin": "Shí kuài qián!",
+            "japanese": "十块钱！",
+            "romaji": "Shí kuài qián!"
+          },
+          {
+            "speaker": "A",
+            "english": "A little less.",
+            "chinese": "少一点。",
+            "pinyin": "Shǎo yìdiǎn.",
+            "japanese": "少一点。",
+            "romaji": "Shǎo yìdiǎn."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, eight yuan.",
+            "chinese": "好，八块。",
+            "pinyin": "Hǎo, bā kuài.",
+            "japanese": "好，八块。",
+            "romaji": "Hǎo, bā kuài."
+          }
+        ]
+      }
     }
   ]
 }
