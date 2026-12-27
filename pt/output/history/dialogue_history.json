@@ -13571,6 +13571,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T03:26:57.031959",
+      "dialogue": {
+        "topic": "Travel & Uber in São Paulo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this the Uber?",
+            "target_text": "Oi, é o Uber?",
+            "japanese": "Oi, é o Uber?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, you can get in!",
+            "target_text": "Sim, pode entrar!",
+            "japanese": "Sim, pode entrar!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Going to Paulista Avenue?",
+            "target_text": "Vai pra Paulista?",
+            "japanese": "Vai pra Paulista?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's go now!",
+            "target_text": "Claro, vamos agora!",
+            "japanese": "Claro, vamos agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
