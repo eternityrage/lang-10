@@ -13751,6 +13751,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T12:43:37.405724",
+      "dialogue": {
+        "topic": "Ordering a Radler",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is there Radler?",
+            "target_text": "Hallo, gibt es Radler?",
+            "japanese": "Hallo, gibt es Radler?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, one glass please.",
+            "target_text": "Super, ein Glas bitte.",
+            "japanese": "Super, ein Glas bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Coming right away, cheers!",
+            "target_text": "Kommt sofort, Prost!",
+            "japanese": "Kommt sofort, Prost!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
