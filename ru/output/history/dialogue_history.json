@@ -15199,6 +15199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T18:11:56.411054",
+      "dialogue": {
+        "topic": "Friends meet on the street",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "russian": "Привет, как дела?",
+            "translit": "Privet, kak dela?",
+            "japanese": "Привет, как дела?",
+            "romaji": "Privet, kak dela?"
+          },
+          {
+            "speaker": "B",
+            "english": "I'm great, thank you!",
+            "russian": "У меня отлично, спасибо!",
+            "translit": "U menya otlichno, spasibo!",
+            "japanese": "У меня отлично, спасибо!",
+            "romaji": "U menya otlichno, spasibo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Where are you going?",
+            "russian": "Куда ты идёшь?",
+            "translit": "Kuda ty idyosh?",
+            "japanese": "Куда ты идёшь?",
+            "romaji": "Kuda ty idyosh?"
+          },
+          {
+            "speaker": "B",
+            "english": "To the park, with you!",
+            "russian": "В парк, с тобой!",
+            "translit": "V park, s toboy!",
+            "japanese": "В парк, с тобой!",
+            "romaji": "V park, s toboy!"
+          }
+        ]
+      }
     }
   ]
 }
