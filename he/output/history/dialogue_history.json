@@ -15159,6 +15159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T02:37:00.312381",
+      "dialogue": {
+        "topic": "Coffee & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, is there a croissant?",
+            "target_text": "בוקר טוב, יש קרואסון?",
+            "transliteration": "Boker tov, yesh kruason?",
+            "japanese": "בוקר טוב, יש קרואסון?",
+            "romaji": "Boker tov, yesh kruason?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is fresh and tasty!",
+            "target_text": "כן, הוא טרי וטעים!",
+            "transliteration": "Ken, hu tari ve-ta'im!",
+            "japanese": "כן, הוא טרי וטעים!",
+            "romaji": "Ken, hu tari ve-ta'im!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I also have tea?",
+            "target_text": "אפשר גם תה?",
+            "transliteration": "Efshar gam te?",
+            "japanese": "אפשר גם תה?",
+            "romaji": "Efshar gam te?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here is the tea.",
+            "target_text": "בטח, הנה התה.",
+            "transliteration": "Betakh, hine ha-te.",
+            "japanese": "בטח, הנה התה.",
+            "romaji": "Betakh, hine ha-te."
+          }
+        ]
+      }
     }
   ]
 }
