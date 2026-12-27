@@ -13823,6 +13823,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T23:04:52.892427",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is the U2?",
+            "target_text": "Entschuldigung, wo ist die U2?",
+            "japanese": "Entschuldigung, wo ist die U2?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Just left, very close!",
+            "target_text": "Gleich links, ganz nah!",
+            "japanese": "Gleich links, ganz nah!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Which platform, please?",
+            "target_text": "Welcher Bahnsteig, bitte?",
+            "japanese": "Welcher Bahnsteig, bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Platform two, good trip!",
+            "target_text": "Bahnsteig zwei, gute Fahrt!",
+            "japanese": "Bahnsteig zwei, gute Fahrt!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
