@@ -12223,6 +12223,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T11:44:39.816672",
+      "dialogue": {
+        "topic": "Work & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you check mail?",
+            "japanese": "メールを みますか？",
+            "romaji": "Meeru o mimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I check now.",
+            "japanese": "はい、いま みます。",
+            "romaji": "Hai, ima mimasu."
+          },
+          {
+            "speaker": "A",
+            "english": "After that, rest?",
+            "japanese": "そのあと、やすみますか？",
+            "romaji": "Sono ato, yasumimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little.",
+            "japanese": "はい、すこし やすみます。",
+            "romaji": "Hai, sukoshi yasumimasu."
+          }
+        ]
+      }
     }
   ]
 }
