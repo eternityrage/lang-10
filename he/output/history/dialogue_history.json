@@ -15199,6 +15199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T11:51:00.201608",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the taxi free now?",
+            "target_text": "שלום, המונית פנויה עכשיו?",
+            "transliteration": "Shalom, ha-monit pnuya achshav?",
+            "japanese": "שלום, המונית פנויה עכשיו?",
+            "romaji": "Shalom, ha-monit pnuya achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, happily, where are we going?",
+            "target_text": "כן, בשמחה, לאן נוסעים?",
+            "transliteration": "Ken, be-simcha, le'an nos'im?",
+            "japanese": "כן, בשמחה, לאן נוסעים?",
+            "romaji": "Ken, be-simcha, le'an nos'im?"
+          },
+          {
+            "speaker": "A",
+            "english": "To the Dan Hotel, please.",
+            "target_text": "למלון דן, בבקשה.",
+            "transliteration": "Le-malon Dan, be-vakasha.",
+            "japanese": "למלון דן, בבקשה.",
+            "romaji": "Le-malon Dan, be-vakasha."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, we'll arrive quickly.",
+            "target_text": "בטח, נגיע מהר.",
+            "transliteration": "Betach, nagi'a maher.",
+            "japanese": "בטח, נגיע מהר.",
+            "romaji": "Betach, nagi'a maher."
+          }
+        ]
+      }
     }
   ]
 }
