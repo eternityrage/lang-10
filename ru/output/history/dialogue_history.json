@@ -15119,6 +15119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T03:20:30.459859",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you are very cute!",
+            "russian": "Привет, ты очень милая!",
+            "translit": "Privet, ty ochen' milaya!",
+            "japanese": "Привет, ты очень милая!",
+            "romaji": "Privet, ty ochen' milaya!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, you are very kind!",
+            "russian": "Спасибо, ты очень добрый!",
+            "translit": "Spasibo, ty ochen' dobryy!",
+            "japanese": "Спасибо, ты очень добрый!",
+            "romaji": "Spasibo, ty ochen' dobryy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Your smile is beautiful.",
+            "russian": "У тебя красивая улыбка.",
+            "translit": "U tebya krasivaya ulybka.",
+            "japanese": "У тебя красивая улыбка.",
+            "romaji": "U tebya krasivaya ulybka."
+          },
+          {
+            "speaker": "B",
+            "english": "Aw, you are cute too!",
+            "russian": "Ой, ты тоже милый!",
+            "translit": "Oy, ty tozhe milyy!",
+            "japanese": "Ой, ты тоже милый!",
+            "romaji": "Oy, ty tozhe milyy!"
+          }
+        ]
+      }
     }
   ]
 }
