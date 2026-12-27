@@ -13715,6 +13715,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T02:55:30.836725",
+      "dialogue": {
+        "topic": "Asking for the menu",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, the menu please?",
+            "target_text": "Entschuldigung, die Karte bitte?",
+            "japanese": "Entschuldigung, die Karte bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very gladly.",
+            "target_text": "Ja, sehr gern.",
+            "japanese": "Ja, sehr gern.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, water too, please.",
+            "target_text": "Danke, auch Wasser bitte.",
+            "japanese": "Danke, auch Wasser bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, coming right away.",
+            "target_text": "Natürlich, kommt sofort.",
+            "japanese": "Natürlich, kommt sofort.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
