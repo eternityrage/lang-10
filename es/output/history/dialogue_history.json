@@ -13643,6 +13643,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T02:43:07.720283",
+      "dialogue": {
+        "topic": "Fiesta & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Will you dance with me now?",
+            "target_text": "¿Bailas conmigo ahora?",
+            "japanese": "¿Bailas conmigo ahora?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, let's go!",
+            "target_text": "¡Sí, claro, vamos!",
+            "japanese": "¡Sí, claro, vamos!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want water after?",
+            "target_text": "¿Quieres agua después?",
+            "japanese": "¿Quieres agua después?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, and then we rest.",
+            "target_text": "Sí, y luego descansamos.",
+            "japanese": "Sí, y luego descansamos.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
