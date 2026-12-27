@@ -15239,6 +15239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T17:28:04.427775",
+      "dialogue": {
+        "topic": "Morning greeting and slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, what’s new?",
+            "target_text": "בוקר טוב, מה חדש?",
+            "transliteration": "Boker tov, ma chadash?",
+            "japanese": "בוקר טוב, מה חדש?",
+            "romaji": "Boker tov, ma chadash?"
+          },
+          {
+            "speaker": "B",
+            "english": "Everything is great, thanks!",
+            "target_text": "הכול מעולה, תודה!",
+            "transliteration": "Hakol me'uleh, toda!",
+            "japanese": "הכול מעולה, תודה!",
+            "romaji": "Hakol me'uleh, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Cool, see you later?",
+            "target_text": "סבבה, נתראה אחר כך?",
+            "transliteration": "Sababa, nit'ra'eh achar kach?",
+            "japanese": "סבבה, נתראה אחר כך?",
+            "romaji": "Sababa, nit'ra'eh achar kach?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, yalla bye!",
+            "target_text": "כן, יאללה ביי!",
+            "transliteration": "Ken, yalla bye!",
+            "japanese": "כן, יאללה ביי!",
+            "romaji": "Ken, yalla bye!"
+          }
+        ]
+      }
     }
   ]
 }
