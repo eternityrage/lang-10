@@ -13715,6 +13715,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T17:34:11.201045",
+      "dialogue": {
+        "topic": "Metro al centro",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, does it go downtown?",
+            "target_text": "Hola, ¿va al centro?",
+            "japanese": "Hola, ¿va al centro?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it goes downtown!",
+            "target_text": "¡Sí, va al centro!",
+            "japanese": "¡Sí, va al centro!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How many stops left?",
+            "target_text": "¿Cuántas paradas faltan?",
+            "japanese": "¿Cuántas paradas faltan?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two stops, let's go.",
+            "target_text": "Solo dos paradas, vamos.",
+            "japanese": "Solo dos paradas, vamos.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
