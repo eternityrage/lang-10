@@ -12287,6 +12287,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T21:22:47.961206",
+      "dialogue": {
+        "topic": "Taking the Bus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Where is the bus?",
+            "japanese": "バスはどこですか？",
+            "romaji": "Basu wa doko desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It's over there.",
+            "japanese": "あそこです。",
+            "romaji": "Asoko desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we ride together?",
+            "japanese": "いっしょに のりますか？",
+            "romaji": "Issho ni norimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's ride!",
+            "japanese": "はい、のりましょう！",
+            "romaji": "Hai, norimashou!"
+          }
+        ]
+      }
     }
   ]
 }
