@@ -13679,6 +13679,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T03:01:45.685760",
+      "dialogue": {
+        "topic": "Espresso Bar & Cornetto",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, a croissant, please?",
+            "target_text": "Ciao, un cornetto, per favore?",
+            "japanese": "Ciao, un cornetto, per favore?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course! Do you want a cappuccino?",
+            "target_text": "Certo! Vuoi un cappuccino?",
+            "japanese": "Certo! Vuoi un cappuccino?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, thanks. How much is it?",
+            "target_text": "Sì, grazie. Quanto costa?",
+            "japanese": "Sì, grazie. Quanto costa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Three euros. Enjoy your breakfast!",
+            "target_text": "Tre euro. Buona colazione!",
+            "japanese": "Tre euro. Buona colazione!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
