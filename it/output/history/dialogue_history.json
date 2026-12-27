@@ -13751,6 +13751,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T17:53:01.554340",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, do you have a table?",
+            "target_text": "Buonasera, avete un tavolo?",
+            "japanese": "Buonasera, avete un tavolo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, for two?",
+            "target_text": "Certo, per due?",
+            "japanese": "Certo, per due?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, near the window?",
+            "target_text": "Sì, vicino alla finestra?",
+            "japanese": "Sì, vicino alla finestra?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, come on in.",
+            "target_text": "Perfetto, venite pure.",
+            "japanese": "Perfetto, venite pure.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
