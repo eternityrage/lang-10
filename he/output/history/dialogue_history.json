@@ -15279,6 +15279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T21:29:10.744953",
+      "dialogue": {
+        "topic": "Buying olives at Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are there olives?",
+            "target_text": "שלום, יש זיתים?",
+            "transliteration": "Shalom, yesh zeitim?",
+            "japanese": "שלום, יש זיתים?",
+            "romaji": "Shalom, yesh zeitim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, excellent olives!",
+            "target_text": "כן, זיתים מעולים!",
+            "transliteration": "Ken, zeitim me'ulim!",
+            "japanese": "כן, זיתים מעולים!",
+            "romaji": "Ken, zeitim me'ulim!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is a box?",
+            "target_text": "כמה עולה קופסה?",
+            "transliteration": "Kama ola kufsa?",
+            "japanese": "כמה עולה קופסה?",
+            "romaji": "Kama ola kufsa?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten shekels, please.",
+            "target_text": "עשרה שקלים, בבקשה.",
+            "transliteration": "Asara shkalim, bevakasha.",
+            "japanese": "עשרה שקלים, בבקשה.",
+            "romaji": "Asara shkalim, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
