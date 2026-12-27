@@ -15199,6 +15199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T17:59:14.128931",
+      "dialogue": {
+        "topic": "Buying a subway card at a convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have T-money cards?",
+            "korean": "티머니 카드 있어요?",
+            "romaja": "Timeoni kadeu isseoyo?",
+            "japanese": "티머니 카드 있어요?",
+            "romaji": "Timeoni kadeu isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we have them here!",
+            "korean": "네, 여기 있어요!",
+            "romaja": "Ne, yeogi isseoyo!",
+            "japanese": "네, 여기 있어요!",
+            "romaji": "Ne, yeogi isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I charge it here?",
+            "korean": "여기 충전도 돼요?",
+            "romaja": "Yeogi chungjeondo dwaeyo?",
+            "japanese": "여기 충전도 돼요?",
+            "romaji": "Yeogi chungjeondo dwaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "korean": "네, 물론 돼요!",
+            "romaja": "Ne, mullon dwaeyo!",
+            "japanese": "네, 물론 돼요!",
+            "romaji": "Ne, mullon dwaeyo!"
+          }
+        ]
+      }
     }
   ]
 }
