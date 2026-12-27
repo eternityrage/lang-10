@@ -13859,6 +13859,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T22:58:07.774364",
+      "dialogue": {
+        "topic": "Street Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you waiting for someone?",
+            "target_text": "Salut, tu attends quelqu’un ?",
+            "japanese": "Salut, tu attends quelqu’un ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, my friend is coming.",
+            "target_text": "Oui, mon ami arrive.",
+            "japanese": "Oui, mon ami arrive.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is he coming soon?",
+            "target_text": "Il arrive bientôt ?",
+            "japanese": "Il arrive bientôt ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes.",
+            "target_text": "Oui, dans deux minutes.",
+            "japanese": "Oui, dans deux minutes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
