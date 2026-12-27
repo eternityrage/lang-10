@@ -15159,6 +15159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-27T13:37:26.686710",
+      "dialogue": {
+        "topic": "Cute simple compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, you are so cute!",
+            "russian": "Привет, ты такая милая!",
+            "translit": "Privet, ty takaya milaya!",
+            "japanese": "Привет, ты такая милая!",
+            "romaji": "Privet, ty takaya milaya!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, you are cute too!",
+            "russian": "Спасибо, ты тоже милый!",
+            "translit": "Spasibo, ty tozhe milyy!",
+            "japanese": "Спасибо, ты тоже милый!",
+            "romaji": "Spasibo, ty tozhe milyy!"
+          },
+          {
+            "speaker": "A",
+            "english": "You have beautiful eyes.",
+            "russian": "У тебя красивые глаза.",
+            "translit": "U tebya krasivyye glaza.",
+            "japanese": "У тебя красивые глаза.",
+            "romaji": "U tebya krasivyye glaza."
+          },
+          {
+            "speaker": "B",
+            "english": "You are my sunshine!",
+            "russian": "Ты моё солнце!",
+            "translit": "Ty moyo solntse!",
+            "japanese": "Ты моё солнце!",
+            "romaji": "Ty moyo solntse!"
+          }
+        ]
+      }
     }
   ]
 }
