@@ -12319,6 +12319,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T02:49:08.785306",
+      "dialogue": {
+        "topic": "Finding the right bus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Which bus is it?",
+            "japanese": "どの バスですか？",
+            "romaji": "Dono basu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "That red bus.",
+            "japanese": "あの あかい バスです。",
+            "romaji": "Ano akai basu desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Does it go to Tokyo?",
+            "japanese": "とうきょうへ いきますか？",
+            "romaji": "Tōkyō e ikimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s ride!",
+            "japanese": "はい、のりましょう！",
+            "romaji": "Hai, norimashō!"
+          }
+        ]
+      }
     }
   ]
 }
