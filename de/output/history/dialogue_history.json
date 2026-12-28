@@ -13895,6 +13895,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T14:33:02.600646",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, how are you?",
+            "target_text": "Guten Abend, wie geht's?",
+            "japanese": "Guten Abend, wie geht's?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very good, thanks!",
+            "target_text": "Sehr gut, danke!",
+            "japanese": "Sehr gut, danke!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Nice to see you!",
+            "target_text": "Schön, dich zu sehen!",
+            "japanese": "Schön, dich zu sehen!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "You too, see you soon!",
+            "target_text": "Dich auch, bis bald!",
+            "japanese": "Dich auch, bis bald!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
