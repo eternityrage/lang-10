@@ -13895,6 +13895,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T22:00:48.461687",
+      "dialogue": {
+        "topic": "Rome & Florence Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the Colosseum?",
+            "target_text": "Ciao, dov'è il Colosseo?",
+            "japanese": "Ciao, dov'è il Colosseo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It’s nearby, let’s go!",
+            "target_text": "È vicino, andiamo!",
+            "japanese": "È vicino, andiamo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Tomorrow, shall we see Florence?",
+            "target_text": "Domani vediamo Firenze?",
+            "japanese": "Domani vediamo Firenze?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, on foot!",
+            "target_text": "Sì, a piedi!",
+            "japanese": "Sì, a piedi!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
