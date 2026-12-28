@@ -12351,6 +12351,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T14:07:24.013731",
+      "dialogue": {
+        "topic": "Buying a cute shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this shirt cute?",
+            "japanese": "この シャツ、かわいいですか？",
+            "romaji": "Kono shatsu, kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Very cute.",
+            "japanese": "はい！とても かわいいです。",
+            "romaji": "Hai! Totemo kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "This shirt, please.",
+            "japanese": "この シャツを ください。",
+            "romaji": "Kono shatsu o kudasai."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, dōzo!"
+          }
+        ]
+      }
     }
   ]
 }
