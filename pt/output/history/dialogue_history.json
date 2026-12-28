@@ -13787,6 +13787,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T22:26:34.628105",
+      "dialogue": {
+        "topic": "Bakery Pão de Queijo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the cheese bread ready?",
+            "target_text": "O pão de queijo saiu?",
+            "japanese": "O pão de queijo saiu?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, just now!",
+            "target_text": "Sim, saiu agorinha!",
+            "japanese": "Sim, saiu agorinha!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want three, please.",
+            "target_text": "Quero três, por favor.",
+            "japanese": "Quero três, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, very warm!",
+            "target_text": "Claro, bem quentinho!",
+            "japanese": "Claro, bem quentinho!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
