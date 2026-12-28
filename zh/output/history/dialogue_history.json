@@ -15479,6 +15479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T03:36:42.205821",
+      "dialogue": {
+        "topic": "Hotpot Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Shall we eat hotpot?",
+            "chinese": "我们吃火锅吗？",
+            "pinyin": "Wǒmen chī huǒguō ma?",
+            "japanese": "我们吃火锅吗？",
+            "romaji": "Wǒmen chī huǒguō ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Let’s go!",
+            "chinese": "好呀，走吧！",
+            "pinyin": "Hǎo ya, zǒu ba!",
+            "japanese": "好呀，走吧！",
+            "romaji": "Hǎo ya, zǒu ba!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want meat?",
+            "chinese": "要肉吗？",
+            "pinyin": "Yào ròu ma?",
+            "japanese": "要肉吗？",
+            "romaji": "Yào ròu ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s eat!",
+            "chinese": "要，吃吧！",
+            "pinyin": "Yào, chī ba!",
+            "japanese": "要，吃吧！",
+            "romaji": "Yào, chī ba!"
+          }
+        ]
+      }
     }
   ]
 }
