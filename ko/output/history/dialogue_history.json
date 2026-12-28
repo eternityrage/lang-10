@@ -15319,6 +15319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T14:46:11.137530",
+      "dialogue": {
+        "topic": "Heart-Fluttering K-Drama Moment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Are you excited today?",
+            "korean": "오늘 좀 설레요?",
+            "romaja": "Oneul jom seolleyo?",
+            "japanese": "오늘 좀 설레요?",
+            "romaji": "Oneul jom seolleyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I'm really excited!",
+            "korean": "네, 정말 설레요!",
+            "romaja": "Ne, jeongmal seolleyo!",
+            "japanese": "네, 정말 설레요!",
+            "romaji": "Ne, jeongmal seolleyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it because of me?",
+            "korean": "혹시 나 때문이에요?",
+            "romaja": "Hoksi na ttaemunieyo?",
+            "japanese": "혹시 나 때문이에요?",
+            "romaji": "Hoksi na ttaemunieyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, totally heart-fluttered!",
+            "korean": "네, 완전 심쿵했어요!",
+            "romaja": "Ne, wanjeon simkunghaesseoyo!",
+            "japanese": "네, 완전 심쿵했어요!",
+            "romaji": "Ne, wanjeon simkunghaesseoyo!"
+          }
+        ]
+      }
     }
   ]
 }
