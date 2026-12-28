@@ -13787,6 +13787,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T03:04:35.059304",
+      "dialogue": {
+        "topic": "Complimenting a shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi! What a pretty shirt.",
+            "target_text": "¡Hola! Qué bonita camisa.",
+            "japanese": "¡Hola! Qué bonita camisa.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks! I like it a lot.",
+            "target_text": "¡Gracias! Me gusta mucho.",
+            "japanese": "¡Gracias! Me gusta mucho.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it a new shirt?",
+            "target_text": "¿Es una camisa nueva?",
+            "japanese": "¿Es una camisa nueva?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is my favorite.",
+            "target_text": "Sí, es mi favorita.",
+            "japanese": "Sí, es mi favorita.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
