@@ -13967,6 +13967,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T21:48:02.866254",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have scarves?",
+            "target_text": "Bonjour, vous avez des écharpes ?",
+            "japanese": "Bonjour, vous avez des écharpes ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'll take this scarf.",
+            "target_text": "Je prends cette écharpe.",
+            "japanese": "Je prends cette écharpe.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very good, ten euros.",
+            "target_text": "Très bien, dix euros.",
+            "japanese": "Très bien, dix euros.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
