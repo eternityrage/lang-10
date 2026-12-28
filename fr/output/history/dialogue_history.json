@@ -13895,6 +13895,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T03:11:02.089367",
+      "dialogue": {
+        "topic": "Coffee break",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you want a coffee?",
+            "target_text": "Tu veux un café ?",
+            "japanese": "Tu veux un café ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Sugar or milk?",
+            "target_text": "Sucre ou lait ?",
+            "japanese": "Sucre ou lait ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Just milk, thanks.",
+            "target_text": "Juste du lait, merci.",
+            "japanese": "Juste du lait, merci.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
