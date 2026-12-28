@@ -15359,6 +15359,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T14:14:00.035726",
+      "dialogue": {
+        "topic": "Buying a blue shirt",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there a blue shirt?",
+            "target_text": "שלום, יש חולצה כחולה?",
+            "transliteration": "Shalom, yesh chultza kchula?",
+            "japanese": "שלום, יש חולצה כחולה?",
+            "romaji": "Shalom, yesh chultza kchula?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a nice shirt!",
+            "target_text": "כן, חולצה יפה!",
+            "transliteration": "Ken, chultza yafa!",
+            "japanese": "כן, חולצה יפה!",
+            "romaji": "Ken, chultza yafa!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "target_text": "כמה היא עולה?",
+            "transliteration": "Kama hi ola?",
+            "japanese": "כמה היא עולה?",
+            "romaji": "Kama hi ola?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only fifty shekels.",
+            "target_text": "רק חמישים שקלים.",
+            "transliteration": "Rak chamishim shkalim.",
+            "japanese": "רק חמישים שקלים.",
+            "romaji": "Rak chamishim shkalim."
+          }
+        ]
+      }
     }
   ]
 }
