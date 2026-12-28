@@ -13751,6 +13751,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T15:05:16.815416",
+      "dialogue": {
+        "topic": "Party & Samba Vibes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, did the party start?",
+            "target_text": "Oi, a festa começou?",
+            "japanese": "Oi, a festa começou?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very lively!",
+            "target_text": "Sim, está muito animada!",
+            "japanese": "Sim, está muito animada!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the music good?",
+            "target_text": "A música está boa?",
+            "japanese": "A música está boa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's dance now!",
+            "target_text": "Vamos dançar agora!",
+            "japanese": "Vamos dançar agora!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
