@@ -15279,6 +15279,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T03:30:13.553332",
+      "dialogue": {
+        "topic": "Buying socks in Myeongdong",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have socks?",
+            "korean": "안녕하세요, 양말 있어요?",
+            "romaja": "Annyeonghaseyo, yangmal isseoyo?",
+            "japanese": "안녕하세요, 양말 있어요?",
+            "romaji": "Annyeonghaseyo, yangmal isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we have lots!",
+            "korean": "네, 많이 있어요!",
+            "romaja": "Ne, mani isseoyo!",
+            "japanese": "네, 많이 있어요!",
+            "romaji": "Ne, mani isseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Two of these, please.",
+            "korean": "이거 두 개 주세요.",
+            "romaja": "Igeo du gae juseyo.",
+            "japanese": "이거 두 개 주세요.",
+            "romaji": "Igeo du gae juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, I’ll add a bag.",
+            "korean": "네, 봉투도 드릴게요.",
+            "romaja": "Ne, bongtudo deurilgeyo.",
+            "japanese": "네, 봉투도 드릴게요.",
+            "romaji": "Ne, bongtudo deurilgeyo."
+          }
+        ]
+      }
     }
   ]
 }
