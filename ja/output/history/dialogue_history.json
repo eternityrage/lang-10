@@ -12383,6 +12383,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T21:29:00.876832",
+      "dialogue": {
+        "topic": "Waiting for the bus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the bus soon?",
+            "japanese": "バスは もうすぐですか？",
+            "romaji": "Basu wa mou sugu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very soon.",
+            "japanese": "はい、すぐです。",
+            "romaji": "Hai, sugu desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Is this seat okay?",
+            "japanese": "この せき、いいですか？",
+            "romaji": "Kono seki, ii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please sit.",
+            "japanese": "はい、すわってください。",
+            "romaji": "Hai, suwatte kudasai."
+          }
+        ]
+      }
     }
   ]
 }
