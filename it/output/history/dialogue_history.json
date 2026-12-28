@@ -13859,6 +13859,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T14:39:31.481168",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have lemon?",
+            "target_text": "Ciao, avete il limone?",
+            "japanese": "Ciao, avete il limone?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's very fresh!",
+            "target_text": "Sì, è molto fresco!",
+            "japanese": "Sì, è molto fresco!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A small cup, please.",
+            "target_text": "Una coppetta, per favore.",
+            "japanese": "Una coppetta, per favore.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go!",
+            "target_text": "Certo, ecco a te!",
+            "japanese": "Certo, ecco a te!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
