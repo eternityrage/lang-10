@@ -15319,6 +15319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T14:58:44.478259",
+      "dialogue": {
+        "topic": "Street greeting with a friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, my friend!",
+            "russian": "Привет, мой друг!",
+            "translit": "Privet, moy drug!",
+            "japanese": "Привет, мой друг!",
+            "romaji": "Privet, moy drug!"
+          },
+          {
+            "speaker": "B",
+            "english": "Hi! All is great!",
+            "russian": "Привет! Всё отлично!",
+            "translit": "Privet! Vsyo otlichno!",
+            "japanese": "Привет! Всё отлично!",
+            "romaji": "Privet! Vsyo otlichno!"
+          },
+          {
+            "speaker": "A",
+            "english": "How are you?",
+            "russian": "Как твои дела?",
+            "translit": "Kak tvoi dela?",
+            "japanese": "Как твои дела?",
+            "romaji": "Kak tvoi dela?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, see you later!",
+            "russian": "Супер, до встречи!",
+            "translit": "Super, do vstrechi!",
+            "japanese": "Супер, до встречи!",
+            "romaji": "Super, do vstrechi!"
+          }
+        ]
+      }
     }
   ]
 }
