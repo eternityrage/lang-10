@@ -15399,6 +15399,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T21:35:35.135547",
+      "dialogue": {
+        "topic": "Tel Aviv bus to Jaffa",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this bus to Jaffa?",
+            "target_text": "היי, זה אוטובוס ליפו?",
+            "transliteration": "Hai, ze otobus le-Yafo?",
+            "japanese": "היי, זה אוטובוס ליפו?",
+            "romaji": "Hai, ze otobus le-Yafo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is coming now.",
+            "target_text": "כן, הוא בא עכשיו.",
+            "transliteration": "Ken, hu ba akhshav.",
+            "japanese": "כן, הוא בא עכשיו.",
+            "romaji": "Ken, hu ba akhshav."
+          },
+          {
+            "speaker": "A",
+            "english": "Great, I have a ticket.",
+            "target_text": "יופי, יש לי כרטיס.",
+            "transliteration": "Yofi, yesh li kartis.",
+            "japanese": "יופי, יש לי כרטיס.",
+            "romaji": "Yofi, yesh li kartis."
+          },
+          {
+            "speaker": "B",
+            "english": "Yalla, we ride together.",
+            "target_text": "יאללה, נוסעים יחד.",
+            "transliteration": "Yalla, nos'im yakhad.",
+            "japanese": "יאללה, נוסעים יחד.",
+            "romaji": "Yalla, nos'im yakhad."
+          }
+        ]
+      }
     }
   ]
 }
