@@ -15319,6 +15319,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T02:58:00.272258",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is the sea close?",
+            "target_text": "שלום, הים קרוב?",
+            "transliteration": "Shalom, ha-yam karov?",
+            "japanese": "שלום, הים קרוב?",
+            "romaji": "Shalom, ha-yam karov?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very close!",
+            "target_text": "כן, ממש קרוב!",
+            "transliteration": "Ken, mamash karov!",
+            "japanese": "כן, ממש קרוב!",
+            "romaji": "Ken, mamash karov!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have a hat?",
+            "target_text": "יש לך כובע?",
+            "transliteration": "Yesh lecha kova?",
+            "japanese": "יש לך כובע?",
+            "romaji": "Yesh lecha kova?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, and sunscreen too!",
+            "target_text": "כן, וגם קרם שמש!",
+            "transliteration": "Ken, ve-gam krem shemesh!",
+            "japanese": "כן, וגם קרם שמש!",
+            "romaji": "Ken, ve-gam krem shemesh!"
+          }
+        ]
+      }
     }
   ]
 }
