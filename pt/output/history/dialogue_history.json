@@ -13715,6 +13715,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T03:49:24.851880",
+      "dialogue": {
+        "topic": "Açaí Bowl & Smoothies",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, want açaí?",
+            "target_text": "Oi, quer açaí?",
+            "japanese": "Oi, quer açaí?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with banana!",
+            "target_text": "Sim, com banana!",
+            "japanese": "Sim, com banana!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And powdered milk?",
+            "target_text": "E leite em pó?",
+            "japanese": "E leite em pó?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, I love it!",
+            "target_text": "Perfeito, eu amo!",
+            "japanese": "Perfeito, eu amo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
