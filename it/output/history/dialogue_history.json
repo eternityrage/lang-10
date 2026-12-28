@@ -13823,6 +13823,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-28T03:23:47.346366",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, do you have strawberry?",
+            "target_text": "Buongiorno, avete la fragola?",
+            "japanese": "Buongiorno, avete la fragola?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's very good!",
+            "target_text": "Sì, è buonissima!",
+            "japanese": "Sì, è buonissima!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A small cup, thanks.",
+            "target_text": "Una coppetta piccola, grazie.",
+            "japanese": "Una coppetta piccola, grazie.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, coming right up!",
+            "target_text": "Certo, arriva subito!",
+            "japanese": "Certo, arriva subito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
