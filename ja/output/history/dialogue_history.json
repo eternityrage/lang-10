@@ -12447,6 +12447,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T04:38:28.184587",
+      "dialogue": {
+        "topic": "Convenience store checkout",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, need a bag?",
+            "japanese": "マグさん、ふくろは いりますか？",
+            "romaji": "Magu-san, fukuro wa irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, I'm okay.",
+            "japanese": "いいえ、だいじょうぶです。",
+            "romaji": "Iie, daijoubu desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Need chopsticks?",
+            "japanese": "おはしは いりますか？",
+            "romaji": "Ohashi wa irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, one please.",
+            "japanese": "はい、ひとつ おねがいします。",
+            "romaji": "Hai, hitotsu onegai shimasu."
+          }
+        ]
+      }
     }
   ]
 }
