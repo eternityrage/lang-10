@@ -13895,6 +13895,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T01:11:34.505181",
+      "dialogue": {
+        "topic": "Café con leche y tostada",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have coffee?",
+            "target_text": "Hola, ¿tiene café?",
+            "japanese": "Hola, ¿tiene café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very good.",
+            "target_text": "Sí, está muy rico.",
+            "japanese": "Sí, está muy rico.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a small toast?",
+            "target_text": "¿Y una tostada pequeña?",
+            "japanese": "¿Y una tostada pequeña?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, I’ll bring it now.",
+            "target_text": "Perfecto, ahora la traigo.",
+            "japanese": "Perfecto, ahora la traigo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
