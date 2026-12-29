@@ -14003,6 +14003,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T05:04:16.916515",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, how are you?",
+            "target_text": "Guten Abend, wie geht es?",
+            "japanese": "Guten Abend, wie geht es?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very good, thank you!",
+            "target_text": "Sehr gut, danke dir!",
+            "japanese": "Sehr gut, danke dir!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "What are you doing today?",
+            "target_text": "Was machst du heute?",
+            "japanese": "Was machst du heute?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I am going home now.",
+            "target_text": "Ich gehe jetzt heim.",
+            "japanese": "Ich gehe jetzt heim.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
