@@ -13967,6 +13967,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T13:41:03.169453",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, coffee with milk?",
+            "target_text": "Hola, ¿café con leche?",
+            "japanese": "Hola, ¿café con leche?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is tasty!",
+            "target_text": "¡Sí, está muy rico!",
+            "japanese": "¡Sí, está muy rico!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Are there small tapas?",
+            "target_text": "¿Hay tapas pequeñas?",
+            "japanese": "¿Hay tapas pequeñas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we have olives.",
+            "target_text": "Sí, tenemos aceitunas.",
+            "japanese": "Sí, tenemos aceitunas.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
