@@ -13967,6 +13967,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T23:37:38.348253",
+      "dialogue": {
+        "topic": "Street greeting: E aí?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all good?",
+            "target_text": "E aí, tudo bem?",
+            "japanese": "E aí, tudo bem?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All great, and you?",
+            "target_text": "Tudo ótimo, e você?",
+            "japanese": "Tudo ótimo, e você?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I'm good, thank God.",
+            "target_text": "Na paz, graças a Deus.",
+            "japanese": "Na paz, graças a Deus.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Cool, see you later!",
+            "target_text": "Fechou, até mais!",
+            "japanese": "Fechou, até mais!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
