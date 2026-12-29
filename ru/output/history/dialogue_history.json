@@ -15559,6 +15559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T23:31:32.410573",
+      "dialogue": {
+        "topic": "Winter Walk & Weather",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Look, is it snowing?",
+            "russian": "Смотри, идёт снег?",
+            "translit": "Smotri, idyot sneg?",
+            "japanese": "Смотри, идёт снег?",
+            "romaji": "Smotri, idyot sneg?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very beautiful!",
+            "russian": "Да, очень красиво!",
+            "translit": "Da, ochen' krasivo!",
+            "japanese": "Да, очень красиво!",
+            "romaji": "Da, ochen' krasivo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Let's go to the park?",
+            "russian": "Пойдём в парк?",
+            "translit": "Poydyom v park?",
+            "japanese": "Пойдём в парк?",
+            "romaji": "Poydyom v park?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, wear a hat.",
+            "russian": "Да, надень шапку.",
+            "translit": "Da, naden' shapku.",
+            "japanese": "Да, надень шапку.",
+            "romaji": "Da, naden' shapku."
+          }
+        ]
+      }
     }
   ]
 }
