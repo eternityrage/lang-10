@@ -15479,6 +15479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T14:19:25.983770",
+      "dialogue": {
+        "topic": "Convenience Store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have milk?",
+            "russian": "Здравствуйте, есть молоко?",
+            "translit": "Zdravstvuyte, yest' moloko?",
+            "japanese": "Здравствуйте, есть молоко?",
+            "romaji": "Zdravstvuyte, yest' moloko?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, milk is right here!",
+            "russian": "Да, молоко вот тут!",
+            "translit": "Da, moloko vot tut!",
+            "japanese": "Да, молоко вот тут!",
+            "romaji": "Da, moloko vot tut!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "russian": "Сколько оно стоит?",
+            "translit": "Skol'ko ono stoit?",
+            "japanese": "Сколько оно стоит?",
+            "romaji": "Skol'ko ono stoit?"
+          },
+          {
+            "speaker": "B",
+            "english": "One hundred rubles, please.",
+            "russian": "Сто рублей, пожалуйста.",
+            "translit": "Sto rubley, pozhaluysta.",
+            "japanese": "Сто рублей, пожалуйста.",
+            "romaji": "Sto rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
