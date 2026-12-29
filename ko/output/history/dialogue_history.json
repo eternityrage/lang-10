@@ -15559,6 +15559,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T23:18:45.851427",
+      "dialogue": {
+        "topic": "Cute K-Drama Expressions: I Missed You",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you miss me too?",
+            "korean": "너도 보고 싶었어?",
+            "romaja": "Neodo bogo sipeosseo?",
+            "japanese": "너도 보고 싶었어?",
+            "romaji": "Neodo bogo sipeosseo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I missed you a lot!",
+            "korean": "응, 많이 보고 싶었어!",
+            "romaja": "Eung, mani bogo sipeosseo!",
+            "japanese": "응, 많이 보고 싶었어!",
+            "romaji": "Eung, mani bogo sipeosseo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Really? Me too.",
+            "korean": "진짜? 나도 그랬어.",
+            "romaja": "Jinjja? Nado geuraesseo.",
+            "japanese": "진짜? 나도 그랬어.",
+            "romaji": "Jinjja? Nado geuraesseo."
+          },
+          {
+            "speaker": "B",
+            "english": "Then, let’s go together.",
+            "korean": "그럼, 우리 같이 가자.",
+            "romaja": "Geureom, uri gachi gaja.",
+            "japanese": "그럼, 우리 같이 가자.",
+            "romaji": "Geureom, uri gachi gaja."
+          }
+        ]
+      }
     }
   ]
 }
