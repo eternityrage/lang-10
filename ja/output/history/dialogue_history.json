@@ -12415,6 +12415,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T00:58:43.384416",
+      "dialogue": {
+        "topic": "Cute compliment",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, am I cute?",
+            "japanese": "マグさん、わたしは かわいいですか？",
+            "romaji": "Magu-san, watashi wa kawaii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! Very cute.",
+            "japanese": "はい！とても かわいいです。",
+            "romaji": "Hai! Totemo kawaii desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Wow, I'm happy!",
+            "japanese": "わあ、うれしいです！",
+            "romaji": "Waa, ureshii desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "I'm happy too!",
+            "japanese": "ぼくも うれしいです！",
+            "romaji": "Boku mo ureshii desu!"
+          }
+        ]
+      }
     }
   ]
 }
