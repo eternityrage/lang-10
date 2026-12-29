@@ -14003,6 +14003,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T01:18:03.076269",
+      "dialogue": {
+        "topic": "Buying a metro ticket",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one ticket, please?",
+            "target_text": "Bonjour, un ticket, s’il vous plaît ?",
+            "japanese": "Bonjour, un ticket, s’il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "It’s for Bastille.",
+            "target_text": "C’est pour Bastille.",
+            "japanese": "C’est pour Bastille.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very good, have a good trip!",
+            "target_text": "Très bien, bon voyage !",
+            "japanese": "Très bien, bon voyage !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
