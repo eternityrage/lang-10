@@ -14075,6 +14075,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T23:12:03.840687",
+      "dialogue": {
+        "topic": "Walking to the Colosseum",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the Colosseum?",
+            "target_text": "Ciao, dov'è il Colosseo?",
+            "japanese": "Ciao, dov'è il Colosseo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's close, let's go!",
+            "target_text": "È vicino, andiamo!",
+            "japanese": "È vicino, andiamo!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we walk?",
+            "target_text": "Andiamo a piedi?",
+            "japanese": "Andiamo a piedi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's beautiful!",
+            "target_text": "Sì, è bellissimo!",
+            "japanese": "Sì, è bellissimo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
