@@ -14039,6 +14039,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T19:17:54.874713",
+      "dialogue": {
+        "topic": "Rome walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we go to the Colosseum?",
+            "target_text": "Ciao, andiamo al Colosseo?",
+            "japanese": "Ciao, andiamo al Colosseo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very close!",
+            "target_text": "Sì, è molto vicino!",
+            "japanese": "Sì, è molto vicino!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Then shall we get a gelato?",
+            "target_text": "Poi prendiamo un gelato?",
+            "japanese": "Poi prendiamo un gelato?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, what a nice walk!",
+            "target_text": "Certo, che bella passeggiata!",
+            "japanese": "Certo, che bella passeggiata!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
