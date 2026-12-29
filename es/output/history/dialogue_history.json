@@ -13931,6 +13931,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T04:51:19.696647",
+      "dialogue": {
+        "topic": "Greeting and complimenting a smile",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how are you?",
+            "target_text": "Hola, ¿cómo estás?",
+            "japanese": "Hola, ¿cómo estás?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very well, thanks!",
+            "target_text": "¡Muy bien, gracias!",
+            "japanese": "¡Muy bien, gracias!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "You have a nice smile.",
+            "target_text": "Tienes una sonrisa bonita.",
+            "japanese": "Tienes una sonrisa bonita.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, how kind!",
+            "target_text": "¡Gracias, qué amable!",
+            "japanese": "¡Gracias, qué amable!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
