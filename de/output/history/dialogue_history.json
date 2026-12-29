@@ -14039,6 +14039,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T13:53:34.730812",
+      "dialogue": {
+        "topic": "Berlin flea market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is the flea market open?",
+            "target_text": "Hallo, ist der Flohmarkt offen?",
+            "japanese": "Hallo, ist der Flohmarkt offen?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, until five o'clock!",
+            "target_text": "Ja, bis fünf Uhr!",
+            "japanese": "Ja, bis fünf Uhr!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Great, I am coming along.",
+            "target_text": "Super, ich komme mit.",
+            "japanese": "Super, ich komme mit.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Have fun in Berlin!",
+            "target_text": "Viel Spaß in Berlin!",
+            "japanese": "Viel Spaß in Berlin!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
