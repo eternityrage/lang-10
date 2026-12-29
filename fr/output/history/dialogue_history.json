@@ -14075,6 +14075,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T13:47:25.160215",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how much is it?",
+            "target_text": "Bonjour, c'est combien ?",
+            "japanese": "Bonjour, c'est combien ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's ten euros!",
+            "target_text": "C'est dix euros !",
+            "japanese": "C'est dix euros !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can I try it on?",
+            "target_text": "Je peux essayer ?",
+            "japanese": "Je peux essayer ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, go ahead!",
+            "target_text": "Bien sûr, allez-y !",
+            "japanese": "Bien sûr, allez-y !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
