@@ -13931,6 +13931,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T19:44:12.830564",
+      "dialogue": {
+        "topic": "Bakery Pão de Queijo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning! Is it warm?",
+            "target_text": "Bom dia! Está quentinho?",
+            "japanese": "Bom dia! Está quentinho?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! It just came out.",
+            "target_text": "Sim! Saiu agora.",
+            "japanese": "Sim! Saiu agora.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want two, please.",
+            "target_text": "Quero dois, por favor.",
+            "japanese": "Quero dois, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course! Here it is.",
+            "target_text": "Claro! Aqui está.",
+            "japanese": "Claro! Aqui está.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
