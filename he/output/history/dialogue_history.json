@@ -15519,6 +15519,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T13:34:49.890178",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, beach today?",
+            "target_text": "היי, הולכים לים?",
+            "transliteration": "Hai, holkhim la-yam?",
+            "japanese": "היי, הולכים לים?",
+            "romaji": "Hai, holkhim la-yam?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, perfect day!",
+            "target_text": "כן, יום מושלם!",
+            "transliteration": "Ken, yom mushlam!",
+            "japanese": "כן, יום מושלם!",
+            "romaji": "Ken, yom mushlam!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is there sunscreen?",
+            "target_text": "יש קרם הגנה?",
+            "transliteration": "Yesh krem hagana?",
+            "japanese": "יש קרם הגנה?",
+            "romaji": "Yesh krem hagana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "target_text": "כן, בואו לים!",
+            "transliteration": "Ken, bo'u la-yam!",
+            "japanese": "כן, בואו לים!",
+            "romaji": "Ken, bo'u la-yam!"
+          }
+        ]
+      }
     }
   ]
 }
