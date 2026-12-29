@@ -15479,6 +15479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T14:06:08.231505",
+      "dialogue": {
+        "topic": "Cute K-Drama Expressions: Heart Fluttering",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is your heart fluttering?",
+            "korean": "너 지금 설레?",
+            "romaja": "Neo jigeum seolle?",
+            "japanese": "너 지금 설레?",
+            "romaji": "Neo jigeum seolle?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little fluttering.",
+            "korean": "응, 조금 설레.",
+            "romaja": "Eung, jogeum seolle.",
+            "japanese": "응, 조금 설레.",
+            "romaji": "Eung, jogeum seolle."
+          },
+          {
+            "speaker": "A",
+            "english": "I am fluttering too.",
+            "korean": "나도 많이 설레.",
+            "romaja": "Nado mani seolle.",
+            "japanese": "나도 많이 설레.",
+            "romaji": "Nado mani seolle."
+          },
+          {
+            "speaker": "B",
+            "english": "Then let’s go slowly.",
+            "korean": "그럼 천천히 가자.",
+            "romaja": "Geureom cheoncheonhi gaja.",
+            "japanese": "그럼 천천히 가자.",
+            "romaji": "Geureom cheoncheonhi gaja."
+          }
+        ]
+      }
     }
   ]
 }
