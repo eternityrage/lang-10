@@ -15719,6 +15719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T19:31:16.278932",
+      "dialogue": {
+        "topic": "Small Bargain",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Can it be cheaper?",
+            "chinese": "能便宜吗？",
+            "pinyin": "Néng piányi ma?",
+            "japanese": "能便宜吗？",
+            "romaji": "Néng piányi ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, nine yuan.",
+            "chinese": "可以，九块。",
+            "pinyin": "Kěyǐ, jiǔ kuài.",
+            "japanese": "可以，九块。",
+            "romaji": "Kěyǐ, jiǔ kuài."
+          },
+          {
+            "speaker": "A",
+            "english": "I want two.",
+            "chinese": "我要两个。",
+            "pinyin": "Wǒ yào liǎng ge.",
+            "japanese": "我要两个。",
+            "romaji": "Wǒ yào liǎng ge."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, here you go.",
+            "chinese": "好，给你。",
+            "pinyin": "Hǎo, gěi nǐ.",
+            "japanese": "好，给你。",
+            "romaji": "Hǎo, gěi nǐ."
+          }
+        ]
+      }
     }
   ]
 }
