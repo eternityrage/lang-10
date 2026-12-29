@@ -15439,6 +15439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T05:16:42.972432",
+      "dialogue": {
+        "topic": "Lunch talk: polite to casual",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you eat today?",
+            "korean": "오늘 밥 먹었어요?",
+            "romaja": "oneul bap meogeosseoyo?",
+            "japanese": "오늘 밥 먹었어요?",
+            "romaji": "oneul bap meogeosseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I ate well!",
+            "korean": "네, 맛있게 먹었어요!",
+            "romaja": "ne, masitge meogeosseoyo!",
+            "japanese": "네, 맛있게 먹었어요!",
+            "romaji": "ne, masitge meogeosseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "I did not eat yet.",
+            "korean": "나는 아직 안 먹었어.",
+            "romaja": "naneun ajik an meogeosseo.",
+            "japanese": "나는 아직 안 먹었어.",
+            "romaji": "naneun ajik an meogeosseo."
+          },
+          {
+            "speaker": "B",
+            "english": "Then let’s eat together!",
+            "korean": "그럼 같이 먹자!",
+            "romaja": "geureom gachi meokja!",
+            "japanese": "그럼 같이 먹자!",
+            "romaji": "geureom gachi meokja!"
+          }
+        ]
+      }
     }
   ]
 }
