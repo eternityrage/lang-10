@@ -12511,6 +12511,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T18:46:05.265488",
+      "dialogue": {
+        "topic": "Milk and cupcake order",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, do you need milk?",
+            "japanese": "マグさん、ミルクは いりますか？",
+            "romaji": "Magu-san, miruku wa irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little, please.",
+            "japanese": "はい、すこし ください。",
+            "romaji": "Hai, sukoshi kudasai."
+          },
+          {
+            "speaker": "A",
+            "english": "Want a cupcake too?",
+            "japanese": "カップケーキも いりますか？",
+            "romaji": "Kappukeeki mo irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, one, please!",
+            "japanese": "はい、ひとつ ください！",
+            "romaji": "Hai, hitotsu kudasai!"
+          }
+        ]
+      }
     }
   ]
 }
