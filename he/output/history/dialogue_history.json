@@ -15479,6 +15479,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T04:45:01.578216",
+      "dialogue": {
+        "topic": "Buying olives at Shuk Carmel Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are the olives fresh?",
+            "target_text": "שלום, הזיתים טריים?",
+            "transliteration": "Shalom, ha-zeytim triyim?",
+            "japanese": "שלום, הזיתים טריים?",
+            "romaji": "Shalom, ha-zeytim triyim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh!",
+            "target_text": "כן, הם טריים מאוד!",
+            "transliteration": "Ken, hem triyim me'od!",
+            "japanese": "כן, הם טריים מאוד!",
+            "romaji": "Ken, hem triyim me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I taste one?",
+            "target_text": "אפשר לטעום אחד?",
+            "transliteration": "Efshar lit'om echad?",
+            "japanese": "אפשר לטעום אחד?",
+            "romaji": "Efshar lit'om echad?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here, please!",
+            "target_text": "בטח, הנה, בבקשה!",
+            "transliteration": "Betach, hine, bevakasha!",
+            "japanese": "בטח, הנה, בבקשה!",
+            "romaji": "Betach, hine, bevakasha!"
+          }
+        ]
+      }
     }
   ]
 }
