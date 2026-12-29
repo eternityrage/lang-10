@@ -12479,6 +12479,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T13:28:32.769136",
+      "dialogue": {
+        "topic": "New pudding at the convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this new?",
+            "japanese": "これ、あたらしいですか？",
+            "romaji": "Kore, atarashii desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, new pudding.",
+            "japanese": "はい、あたらしい プリンです。",
+            "romaji": "Hai, atarashii purin desu."
+          },
+          {
+            "speaker": "A",
+            "english": "I want one.",
+            "japanese": "ひとつ ほしいです。",
+            "romaji": "Hitotsu hoshii desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, here you go!",
+            "japanese": "はい、どうぞ！",
+            "romaji": "Hai, douzo!"
+          }
+        ]
+      }
     }
   ]
 }
