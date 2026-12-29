@@ -14003,6 +14003,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T13:59:56.545956",
+      "dialogue": {
+        "topic": "Gelateria Orders",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, a small cup, please?",
+            "target_text": "Ciao, una coppetta, per favore?",
+            "japanese": "Ciao, una coppetta, per favore?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure! What flavor do you want?",
+            "target_text": "Certo! Che gusto vuoi?",
+            "japanese": "Certo! Che gusto vuoi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Strawberry, please.",
+            "target_text": "Fragola, per favore.",
+            "japanese": "Fragola, per favore.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, have a nice day!",
+            "target_text": "Ecco, buona giornata!",
+            "japanese": "Ecco, buona giornata!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
