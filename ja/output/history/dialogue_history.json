@@ -12543,6 +12543,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T22:40:52.891283",
+      "dialogue": {
+        "topic": "Taking a taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the bus here?",
+            "japanese": "バスは きましたか？",
+            "romaji": "Basu wa kimashita ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, not yet.",
+            "japanese": "いいえ、まだです。",
+            "romaji": "Iie, mada desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Taxi? Let's go?",
+            "japanese": "タクシーで いきますか？",
+            "romaji": "Takushii de ikimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "japanese": "はい、いきましょう！",
+            "romaji": "Hai, ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
