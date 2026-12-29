@@ -14075,6 +14075,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T19:11:15.984430",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, does the U2 run?",
+            "target_text": "Entschuldigung, fährt die U2?",
+            "japanese": "Entschuldigung, fährt die U2?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, in two minutes!",
+            "target_text": "Ja, in zwei Minuten!",
+            "japanese": "Ja, in zwei Minuten!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Toward Alexanderplatz, yes?",
+            "target_text": "Richtung Alexanderplatz, ja?",
+            "japanese": "Richtung Alexanderplatz, ja?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Exactly, platform two.",
+            "target_text": "Genau, Bahnsteig zwei.",
+            "japanese": "Genau, Bahnsteig zwei.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
