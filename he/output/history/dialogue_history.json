@@ -15439,6 +15439,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-29T01:05:09.531181",
+      "dialogue": {
+        "topic": "Morning greeting with slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, my friend!",
+            "target_text": "בוקר טוב, חבר!",
+            "transliteration": "Boker tov, chaver!",
+            "japanese": "בוקר טוב, חבר!",
+            "romaji": "Boker tov, chaver!"
+          },
+          {
+            "speaker": "B",
+            "english": "Morning, everything is great!",
+            "target_text": "בוקר אור, הכול סבבה!",
+            "transliteration": "Boker or, hakol sababa!",
+            "japanese": "בוקר אור, הכול סבבה!",
+            "romaji": "Boker or, hakol sababa!"
+          },
+          {
+            "speaker": "A",
+            "english": "Great, coffee today?",
+            "target_text": "מעולה, קפה היום?",
+            "transliteration": "Me'uleh, kafe hayom?",
+            "japanese": "מעולה, קפה היום?",
+            "romaji": "Me'uleh, kafe hayom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, see you!",
+            "target_text": "כן, בטח, נתראה!",
+            "transliteration": "Ken, betach, nitra'eh!",
+            "japanese": "כן, בטח, נתראה!",
+            "romaji": "Ken, betach, nitra'eh!"
+          }
+        ]
+      }
     }
   ]
 }
