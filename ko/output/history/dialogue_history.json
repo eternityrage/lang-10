@@ -15719,6 +15719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T23:22:57.210625",
+      "dialogue": {
+        "topic": "Subway station convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Subway station convenience store?",
+            "korean": "지하철역 편의점 갈래?",
+            "romaja": "jihacheollyeok pyeonuijeom gallae?",
+            "japanese": "지하철역 편의점 갈래?",
+            "romaji": "jihacheollyeok pyeonuijeom gallae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds great!",
+            "korean": "응, 정말 좋아!",
+            "romaja": "eung, jeongmal joa!",
+            "japanese": "응, 정말 좋아!",
+            "romaji": "eung, jeongmal joa!"
+          },
+          {
+            "speaker": "A",
+            "english": "What should we buy?",
+            "korean": "우리 뭐 살까?",
+            "romaja": "uri mwo salkka?",
+            "japanese": "우리 뭐 살까?",
+            "romaji": "uri mwo salkka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Let's buy one water.",
+            "korean": "물 하나 사자.",
+            "romaja": "mul hana saja.",
+            "japanese": "물 하나 사자.",
+            "romaji": "mul hana saja."
+          }
+        ]
+      }
     }
   ]
 }
