@@ -14219,6 +14219,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T23:16:39.196861",
+      "dialogue": {
+        "topic": "Espresso Bar & Cornetto",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, a croissant, please?",
+            "target_text": "Buongiorno, un cornetto, per favore?",
+            "japanese": "Buongiorno, un cornetto, per favore?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure! Do you want a coffee too?",
+            "target_text": "Certo! Vuoi anche un caffè?",
+            "japanese": "Certo! Vuoi anche un caffè?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Yes, a small cappuccino.",
+            "target_text": "Sì, un cappuccino piccolo.",
+            "japanese": "Sì, un cappuccino piccolo.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, coming right up!",
+            "target_text": "Perfetto, arrivo subito!",
+            "japanese": "Perfetto, arrivo subito!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
