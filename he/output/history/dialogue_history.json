@@ -15719,6 +15719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T18:32:35.301514",
+      "dialogue": {
+        "topic": "Tel Aviv Street Life - Rothschild Boulevard",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is Rothschild Boulevard?",
+            "target_text": "סליחה, איפה שדרות רוטשילד?",
+            "transliteration": "Slicha, eifo sderot Rotshild?",
+            "japanese": "סליחה, איפה שדרות רוטשילד?",
+            "romaji": "Slicha, eifo sderot Rotshild?"
+          },
+          {
+            "speaker": "B",
+            "english": "Very close, straight ahead!",
+            "target_text": "ממש קרוב, ישר קדימה!",
+            "transliteration": "Mamash karov, yashar kadima!",
+            "japanese": "ממש קרוב, ישר קדימה!",
+            "romaji": "Mamash karov, yashar kadima!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is there coffee on the way?",
+            "target_text": "יש קפה בדרך?",
+            "transliteration": "Yesh kafe baderech?",
+            "japanese": "יש קפה בדרך?",
+            "romaji": "Yesh kafe baderech?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, coffee on every corner!",
+            "target_text": "כן, קפה בכל פינה!",
+            "transliteration": "Ken, kafe bechol pina!",
+            "japanese": "כן, קפה בכל פינה!",
+            "romaji": "Ken, kafe bechol pina!"
+          }
+        ]
+      }
     }
   ]
 }
