@@ -14111,6 +14111,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T23:42:05.781174",
+      "dialogue": {
+        "topic": "Festa animada",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, did the party start?",
+            "target_text": "Oi, a festa começou?",
+            "japanese": "Oi, a festa começou?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's very lively!",
+            "target_text": "Sim, tá muito animada!",
+            "japanese": "Sim, tá muito animada!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the music good?",
+            "target_text": "A música é boa?",
+            "japanese": "A música é boa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's really good! Come dance with me!",
+            "target_text": "É boa demais! Vem dançar comigo!",
+            "japanese": "É boa demais! Vem dançar comigo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
