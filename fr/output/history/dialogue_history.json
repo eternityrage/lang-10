@@ -14255,6 +14255,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T18:45:15.282272",
+      "dialogue": {
+        "topic": "Daily Life - Mealtime",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you hungry?",
+            "target_text": "Bonjour, tu as faim ?",
+            "japanese": "Bonjour, tu as faim ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very hungry!",
+            "target_text": "Oui, très faim !",
+            "japanese": "Oui, très faim !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we eat now?",
+            "target_text": "On mange maintenant ?",
+            "japanese": "On mange maintenant ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, to the table!",
+            "target_text": "Oui, à table !",
+            "japanese": "Oui, à table !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
