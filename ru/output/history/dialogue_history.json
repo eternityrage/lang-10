@@ -15639,6 +15639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T13:36:21.197296",
+      "dialogue": {
+        "topic": "Buying milk at a convenience store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello! Do you have milk?",
+            "russian": "Здравствуйте! У вас есть молоко?",
+            "translit": "Zdravstvuyte! U vas yest' moloko?",
+            "japanese": "Здравствуйте! У вас есть молоко?",
+            "romaji": "Zdravstvuyte! U vas yest' moloko?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here is milk!",
+            "russian": "Да, вот молоко!",
+            "translit": "Da, vot moloko!",
+            "japanese": "Да, вот молоко!",
+            "romaji": "Da, vot moloko!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is the milk?",
+            "russian": "Сколько стоит молоко?",
+            "translit": "Skol'ko stoit moloko?",
+            "japanese": "Сколько стоит молоко?",
+            "romaji": "Skol'ko stoit moloko?"
+          },
+          {
+            "speaker": "B",
+            "english": "One hundred rubles, please.",
+            "russian": "Сто рублей, пожалуйста.",
+            "translit": "Sto rubley, pozhaluysta.",
+            "japanese": "Сто рублей, пожалуйста.",
+            "romaji": "Sto rubley, pozhaluysta."
+          }
+        ]
+      }
     }
   ]
 }
