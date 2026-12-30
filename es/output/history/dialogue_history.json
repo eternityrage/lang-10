@@ -14111,6 +14111,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T12:58:01.596991",
+      "dialogue": {
+        "topic": "Ordering coffee and a small tapa",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have black coffee?",
+            "target_text": "Hola, ¿tienes café solo?",
+            "japanese": "Hola, ¿tienes café solo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very good.",
+            "target_text": "Sí, está muy rico.",
+            "japanese": "Sí, está muy rico.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And a small tapa?",
+            "target_text": "¿Y una tapa pequeña?",
+            "japanese": "¿Y una tapa pequeña?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, right now.",
+            "target_text": "Claro, ahora mismo.",
+            "japanese": "Claro, ahora mismo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
