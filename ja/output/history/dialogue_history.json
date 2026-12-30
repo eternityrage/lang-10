@@ -12575,6 +12575,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T03:29:09.659716",
+      "dialogue": {
+        "topic": "Free today?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, free today?",
+            "japanese": "マグ、きょう ひま？",
+            "romaji": "Magu, kyou hima?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, I'm free!",
+            "japanese": "うん、ひまだよ！",
+            "romaji": "Un, hima da yo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then, let's hang out!",
+            "japanese": "じゃ、あそぼう！",
+            "romaji": "Ja, asobou!"
+          },
+          {
+            "speaker": "B",
+            "english": "Nice, let's go!",
+            "japanese": "いいね、いこう！",
+            "romaji": "Ii ne, ikou!"
+          }
+        ]
+      }
     }
   ]
 }
