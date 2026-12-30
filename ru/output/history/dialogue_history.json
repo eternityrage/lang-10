@@ -15719,6 +15719,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T23:35:34.950714",
+      "dialogue": {
+        "topic": "Quick Hello to a Friend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, Masha, how are you?",
+            "russian": "Привет, Маша, как ты?",
+            "translit": "Privet, Masha, kak ty?",
+            "japanese": "Привет, Маша, как ты?",
+            "romaji": "Privet, Masha, kak ty?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, I am happy!",
+            "russian": "Отлично, я рада!",
+            "translit": "Otlichno, ya rada!",
+            "japanese": "Отлично, я рада!",
+            "romaji": "Otlichno, ya rada!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have a minute?",
+            "russian": "У тебя есть минутка?",
+            "translit": "U tebya yest minutka?",
+            "japanese": "У тебя есть минутка?",
+            "romaji": "U tebya yest minutka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, friend!",
+            "russian": "Да, конечно, друг!",
+            "translit": "Da, konechno, drug!",
+            "japanese": "Да, конечно, друг!",
+            "romaji": "Da, konechno, drug!"
+          }
+        ]
+      }
     }
   ]
 }
