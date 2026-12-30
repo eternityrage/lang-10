@@ -14219,6 +14219,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T13:04:40.040497",
+      "dialogue": {
+        "topic": "Metro ticket to the city center",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, one ticket, please?",
+            "target_text": "Bonjour, un ticket, s'il vous plaît ?",
+            "japanese": "Bonjour, un ticket, s'il vous plaît ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here is your ticket!",
+            "target_text": "Oui, voilà votre ticket !",
+            "japanese": "Oui, voilà votre ticket !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is the center far?",
+            "target_text": "Le centre, c'est loin ?",
+            "japanese": "Le centre, c'est loin ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, just ten minutes!",
+            "target_text": "Non, juste dix minutes !",
+            "japanese": "Non, juste dix minutes !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
