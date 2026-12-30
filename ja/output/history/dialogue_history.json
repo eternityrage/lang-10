@@ -12639,6 +12639,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T18:25:08.857722",
+      "dialogue": {
+        "topic": "Cute rainbow reaction",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, a rainbow!",
+            "japanese": "マグ、にじです！",
+            "romaji": "Magu, niji desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Wow! So pretty!",
+            "japanese": "わあ！とても きれいです！",
+            "romaji": "Waa! Totemo kirei desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "The colors are cute.",
+            "japanese": "いろが かわいいです。",
+            "romaji": "Iro ga kawaii desu."
+          },
+          {
+            "speaker": "B",
+            "english": "I'm happy!",
+            "japanese": "うれしいです！",
+            "romaji": "Ureshii desu!"
+          }
+        ]
+      }
     }
   ]
 }
