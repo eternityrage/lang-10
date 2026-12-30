@@ -12607,6 +12607,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T12:45:41.915492",
+      "dialogue": {
+        "topic": "Shibuya walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this Shibuya?",
+            "japanese": "ここは しぶやですか？",
+            "romaji": "Koko wa Shibuya desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's Shibuya.",
+            "japanese": "はい、しぶやです。",
+            "romaji": "Hai, Shibuya desu."
+          },
+          {
+            "speaker": "A",
+            "english": "So many people.",
+            "japanese": "ひとが おおいですね。",
+            "romaji": "Hito ga ooi desu ne."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go slowly.",
+            "japanese": "はい、ゆっくり いきましょう。",
+            "romaji": "Hai, yukkuri ikimashou."
+          }
+        ]
+      }
     }
   ]
 }
