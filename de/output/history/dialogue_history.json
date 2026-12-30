@@ -14183,6 +14183,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T13:10:50.566401",
+      "dialogue": {
+        "topic": "U-Bahn line to the main station",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Which line to the main station?",
+            "target_text": "Welche Linie zum Hauptbahnhof?",
+            "japanese": "Welche Linie zum Hauptbahnhof?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, take the U2!",
+            "target_text": "Klar, nimm die U2!",
+            "japanese": "Klar, nimm die U2!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Is it far?",
+            "target_text": "Ist das weit?",
+            "japanese": "Ist das weit?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, two stops.",
+            "target_text": "Nein, zwei Stationen.",
+            "japanese": "Nein, zwei Stationen.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
