@@ -14075,6 +14075,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T03:41:41.957082",
+      "dialogue": {
+        "topic": "Madrid and Barcelona weekend",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Madrid tomorrow?",
+            "target_text": "¿Madrid mañana?",
+            "japanese": "¿Madrid mañana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love Madrid!",
+            "target_text": "¡Sí, me encanta Madrid!",
+            "japanese": "¡Sí, me encanta Madrid!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And Barcelona on Saturday?",
+            "target_text": "¿Y Barcelona el sábado?",
+            "japanese": "¿Y Barcelona el sábado?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, two beautiful cities.",
+            "target_text": "Perfecto, dos ciudades bonitas.",
+            "japanese": "Perfecto, dos ciudades bonitas.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
