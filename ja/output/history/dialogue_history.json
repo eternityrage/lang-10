@@ -12671,6 +12671,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T22:44:53.163545",
+      "dialogue": {
+        "topic": "Anime Quotes: Friendship Power",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you okay?",
+            "japanese": "マグ、だいじょうぶですか？",
+            "romaji": "Magu, daijoubu desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I am strong.",
+            "japanese": "はい！つよいです。",
+            "romaji": "Hai! Tsuyoi desu."
+          },
+          {
+            "speaker": "A",
+            "english": "We are friends!",
+            "japanese": "わたしたちは ともだちです！",
+            "romaji": "Watashitachi wa tomodachi desu!"
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go together!",
+            "japanese": "いっしょに 行きましょう！",
+            "romaji": "Issho ni ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
