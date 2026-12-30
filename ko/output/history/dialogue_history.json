@@ -15639,6 +15639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T13:23:31.241029",
+      "dialogue": {
+        "topic": "At a convenience store near the subway",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the station?",
+            "korean": "안녕하세요, 역은 어디예요?",
+            "romaja": "Annyeonghaseyo, yeogeun eodiyeyo?",
+            "japanese": "안녕하세요, 역은 어디예요?",
+            "romaji": "Annyeonghaseyo, yeogeun eodiyeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Hi, it's right ahead!",
+            "korean": "안녕하세요, 바로 앞이에요!",
+            "romaja": "Annyeonghaseyo, baro apieyo!",
+            "japanese": "안녕하세요, 바로 앞이에요!",
+            "romaji": "Annyeonghaseyo, baro apieyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "One water too, please.",
+            "korean": "물도 하나 주세요.",
+            "romaja": "Muldo hana juseyo.",
+            "japanese": "물도 하나 주세요.",
+            "romaji": "Muldo hana juseyo."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here it is!",
+            "korean": "네, 여기 있어요!",
+            "romaja": "Ne, yeogi isseoyo!",
+            "japanese": "네, 여기 있어요!",
+            "romaji": "Ne, yeogi isseoyo!"
+          }
+        ]
+      }
     }
   ]
 }
