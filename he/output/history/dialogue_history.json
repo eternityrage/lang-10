@@ -15639,6 +15639,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T03:35:32.030459",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning! All cool?",
+            "target_text": "בוקר טוב! הכול סבבה?",
+            "transliteration": "Boker tov! Ha-kol sababa?",
+            "japanese": "בוקר טוב! הכול סבבה?",
+            "romaji": "Boker tov! Ha-kol sababa?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, totally cool!",
+            "target_text": "כן, סבבה לגמרי!",
+            "transliteration": "Ken, sababa legamrei!",
+            "japanese": "כן, סבבה לגמרי!",
+            "romaji": "Ken, sababa legamrei!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want coffee?",
+            "target_text": "בא לך קפה?",
+            "transliteration": "Ba lakh kafe?",
+            "japanese": "בא לך קפה?",
+            "romaji": "Ba lakh kafe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go, coffee now!",
+            "target_text": "יאללה, קפה עכשיו!",
+            "transliteration": "Yalla, kafe akhshav!",
+            "japanese": "יאללה, קפה עכשיו!",
+            "romaji": "Yalla, kafe akhshav!"
+          }
+        ]
+      }
     }
   ]
 }
