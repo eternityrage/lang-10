@@ -15799,6 +15799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T04:14:03.997282",
+      "dialogue": {
+        "topic": "Night Market Street Food",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want skewers?",
+            "chinese": "吃烤串吗？",
+            "pinyin": "Chī kǎochuàn ma?",
+            "japanese": "吃烤串吗？",
+            "romaji": "Chī kǎochuàn ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I want some!",
+            "chinese": "好，我要！",
+            "pinyin": "Hǎo, wǒ yào!",
+            "japanese": "好，我要！",
+            "romaji": "Hǎo, wǒ yào!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it spicy?",
+            "chinese": "辣不辣？",
+            "pinyin": "Là bu là?",
+            "japanese": "辣不辣？",
+            "romaji": "Là bu là?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not spicy, very fragrant!",
+            "chinese": "不辣，很香！",
+            "pinyin": "Bù là, hěn xiāng!",
+            "japanese": "不辣，很香！",
+            "romaji": "Bù là, hěn xiāng!"
+          }
+        ]
+      }
     }
   ]
 }
