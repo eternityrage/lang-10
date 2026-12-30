@@ -15599,6 +15599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T04:07:30.866829",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What should we eat?",
+            "korean": "우리 뭐 먹을까요?",
+            "romaja": "Uri mwo meogeulkkayo?",
+            "japanese": "우리 뭐 먹을까요?",
+            "romaji": "Uri mwo meogeulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Tteokbokki sounds really good!",
+            "korean": "떡볶이 아주 좋아요!",
+            "romaja": "Tteokbokki aju joayo!",
+            "japanese": "떡볶이 아주 좋아요!",
+            "romaji": "Tteokbokki aju joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Should we get fish cake?",
+            "korean": "그럼 어묵도 먹을까요?",
+            "romaja": "Geureom eomukdo meogeulkkayo?",
+            "japanese": "그럼 어묵도 먹을까요?",
+            "romaji": "Geureom eomukdo meogeulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s eat together!",
+            "korean": "네, 같이 먹어요!",
+            "romaja": "Ne, gachi meogeoyo!",
+            "japanese": "네, 같이 먹어요!",
+            "romaji": "Ne, gachi meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
