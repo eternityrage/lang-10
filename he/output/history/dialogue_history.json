@@ -15679,6 +15679,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T12:51:48.982957",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you have hummus?",
+            "target_text": "יש לכם חומוס?",
+            "transliteration": "Yesh lachem hummus?",
+            "japanese": "יש לכם חומוס?",
+            "romaji": "Yesh lachem hummus?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh hummus!",
+            "target_text": "כן, חומוס טרי מאוד!",
+            "transliteration": "Ken, hummus tari me'od!",
+            "japanese": "כן, חומוס טרי מאוד!",
+            "romaji": "Ken, hummus tari me'od!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have pita too?",
+            "target_text": "אפשר גם פיתה?",
+            "transliteration": "Efshar gam pita?",
+            "japanese": "אפשר גם פיתה?",
+            "romaji": "Efshar gam pita?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, warm pita, enjoy!",
+            "target_text": "בטח, פיתה חמה, בתיאבון!",
+            "transliteration": "Betach, pita chama, bete'avon!",
+            "japanese": "בטח, פיתה חמה, בתיאבון!",
+            "romaji": "Betach, pita chama, bete'avon!"
+          }
+        ]
+      }
     }
   ]
 }
