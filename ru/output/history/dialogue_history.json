@@ -15599,6 +15599,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T04:20:25.056039",
+      "dialogue": {
+        "topic": "Bakery & Fresh Bread",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good afternoon, is the bread fresh?",
+            "russian": "Добрый день, хлеб свежий?",
+            "translit": "Dobryy den', khleb svezhiy?",
+            "japanese": "Добрый день, хлеб свежий?",
+            "romaji": "Dobryy den', khleb svezhiy?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, the bread is very fresh!",
+            "russian": "Да, хлеб очень свежий!",
+            "translit": "Da, khleb ochen' svezhiy!",
+            "japanese": "Да, хлеб очень свежий!",
+            "romaji": "Da, khleb ochen' svezhiy!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have one round loaf?",
+            "russian": "Можно один круглый хлеб?",
+            "translit": "Mozhno odin kruglyy khleb?",
+            "japanese": "Можно один круглый хлеб?",
+            "romaji": "Mozhno odin kruglyy khleb?"
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, here is your bread.",
+            "russian": "Конечно, вот ваш хлеб.",
+            "translit": "Konechno, vot vash khleb.",
+            "japanese": "Конечно, вот ваш хлеб.",
+            "romaji": "Konechno, vot vash khleb."
+          }
+        ]
+      }
     }
   ]
 }
