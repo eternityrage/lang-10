@@ -14003,6 +14003,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T04:27:01.201077",
+      "dialogue": {
+        "topic": "Açaí Bowl & Smoothies",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have açaí with banana?",
+            "target_text": "Oi, tem açaí com banana?",
+            "japanese": "Oi, tem açaí com banana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we do, very cold!",
+            "target_text": "Tem sim, bem gelado!",
+            "japanese": "Tem sim, bem gelado!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one cup, please.",
+            "target_text": "Quero um copo, por favor.",
+            "japanese": "Quero um copo, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, it will be ready now!",
+            "target_text": "Claro, fica pronto já!",
+            "japanese": "Claro, fica pronto já!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
