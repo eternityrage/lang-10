@@ -15759,6 +15759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T22:51:19.241213",
+      "dialogue": {
+        "topic": "Directions & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you free?",
+            "target_text": "היי, אתה פנוי?",
+            "transliteration": "Hai, ata panui?",
+            "japanese": "היי, אתה פנוי?",
+            "romaji": "Hai, ata panui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, gladly!",
+            "target_text": "כן, בטח, בשמחה!",
+            "transliteration": "Ken, betach, besimcha!",
+            "japanese": "כן, בטח, בשמחה!",
+            "romaji": "Ken, betach, besimcha!"
+          },
+          {
+            "speaker": "A",
+            "english": "How long is it?",
+            "target_text": "כמה זמן זה?",
+            "transliteration": "Kama zman ze?",
+            "japanese": "כמה זמן זה?",
+            "romaji": "Kama zman ze?"
+          },
+          {
+            "speaker": "B",
+            "english": "Ten minutes, come.",
+            "target_text": "עשר דקות, בוא.",
+            "transliteration": "Eser dakot, bo.",
+            "japanese": "עשר דקות, בוא.",
+            "romaji": "Eser dakot, bo."
+          }
+        ]
+      }
     }
   ]
 }
