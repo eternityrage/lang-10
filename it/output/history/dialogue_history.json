@@ -14147,6 +14147,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-30T13:17:13.926387",
+      "dialogue": {
+        "topic": "Trattoria & Pizza",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening, a table for two?",
+            "target_text": "Buonasera, un tavolo per due?",
+            "japanese": "Buonasera, un tavolo per due?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Of course, come with me!",
+            "target_text": "Certo, venite con me!",
+            "japanese": "Certo, venite con me!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Can we see the menu?",
+            "target_text": "Possiamo vedere il menù?",
+            "japanese": "Possiamo vedere il menù?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Right away, here is the menu!",
+            "target_text": "Subito, ecco il menù!",
+            "japanese": "Subito, ecco il menù!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
