@@ -15839,6 +15839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T13:06:42.282427",
+      "dialogue": {
+        "topic": "Buying olives at Shuk Carmel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, are there olives?",
+            "target_text": "שלום, יש זיתים?",
+            "transliteration": "Shalom, yesh zeitim?",
+            "japanese": "שלום, יש זיתים?",
+            "romaji": "Shalom, yesh zeitim?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, there are good olives!",
+            "target_text": "כן, יש זיתים טובים!",
+            "transliteration": "Ken, yesh zeitim tovim!",
+            "japanese": "כן, יש זיתים טובים!",
+            "romaji": "Ken, yesh zeitim tovim!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I taste one?",
+            "target_text": "אפשר לטעום אחד?",
+            "transliteration": "Efshar lit'om echad?",
+            "japanese": "אפשר לטעום אחד?",
+            "romaji": "Efshar lit'om echad?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, take one, please.",
+            "target_text": "בטח, קח אחד בבקשה.",
+            "transliteration": "Betach, kach echad bevakasha.",
+            "japanese": "בטח, קח אחד בבקשה.",
+            "romaji": "Betach, kach echad bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
