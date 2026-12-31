@@ -12799,6 +12799,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T22:37:39.953919",
+      "dialogue": {
+        "topic": "A sweet confession",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, I like you.",
+            "japanese": "マグさん、すきです。",
+            "romaji": "Magu-san, suki desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Really? I like you too.",
+            "japanese": "ほんとう？わたしも すきです。",
+            "romaji": "Hontou? Watashi mo suki desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Let's walk together.",
+            "japanese": "いっしょに さんぽしましょう。",
+            "romaji": "Issho ni sanpo shimashou."
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go slowly.",
+            "japanese": "はい、ゆっくり いきましょう。",
+            "romaji": "Hai, yukkuri ikimashou."
+          }
+        ]
+      }
     }
   ]
 }
