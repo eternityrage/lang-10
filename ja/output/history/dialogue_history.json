@@ -12703,6 +12703,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T03:41:00.301211",
+      "dialogue": {
+        "topic": "Green Light in Tokyo",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, is it green?",
+            "japanese": "マグ、あおですか？",
+            "romaji": "Magu, ao desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is green.",
+            "japanese": "はい、あおです。",
+            "romaji": "Hai, ao desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Do we go now?",
+            "japanese": "いま、いきますか？",
+            "romaji": "Ima, ikimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go!",
+            "japanese": "はい、いきましょう！",
+            "romaji": "Hai, ikimashou!"
+          }
+        ]
+      }
     }
   ]
 }
