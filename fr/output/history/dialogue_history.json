@@ -14363,6 +14363,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T13:19:32.104608",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is it leaving?",
+            "target_text": "Bonjour, ça part ?",
+            "japanese": "Bonjour, ça part ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, right now!",
+            "target_text": "Oui, maintenant !",
+            "japanese": "Oui, maintenant !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do I get on here?",
+            "target_text": "Je monte ici ?",
+            "japanese": "Je monte ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, have a good trip!",
+            "target_text": "Oui, bon voyage !",
+            "japanese": "Oui, bon voyage !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
