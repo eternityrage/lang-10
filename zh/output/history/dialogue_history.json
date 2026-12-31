@@ -16079,6 +16079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T23:21:20.747006",
+      "dialogue": {
+        "topic": "Evening Greeting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good evening!",
+            "chinese": "晚上好！",
+            "pinyin": "Wǎnshàng hǎo!",
+            "japanese": "晚上好！",
+            "romaji": "Wǎnshàng hǎo!"
+          },
+          {
+            "speaker": "B",
+            "english": "Good evening!",
+            "chinese": "晚上好呀！",
+            "pinyin": "Wǎnshàng hǎo ya!",
+            "japanese": "晚上好呀！",
+            "romaji": "Wǎnshàng hǎo ya!"
+          },
+          {
+            "speaker": "A",
+            "english": "Are you tired?",
+            "chinese": "你累吗？",
+            "pinyin": "Nǐ lèi ma?",
+            "japanese": "你累吗？",
+            "romaji": "Nǐ lèi ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not tired, happy!",
+            "chinese": "不累，开心！",
+            "pinyin": "Bù lèi, kāixīn!",
+            "japanese": "不累，开心！",
+            "romaji": "Bù lèi, kāixīn!"
+          }
+        ]
+      }
     }
   ]
 }
