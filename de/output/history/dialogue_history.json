@@ -14291,6 +14291,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T04:10:27.624178",
+      "dialogue": {
+        "topic": "Cafe & Biergarten",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this seat free?",
+            "target_text": "Hallo, ist hier frei?",
+            "japanese": "Hallo, ist hier frei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, sit down!",
+            "target_text": "Ja, klar, setz dich!",
+            "japanese": "Ja, klar, setz dich!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "What are you drinking?",
+            "target_text": "Was trinkst du?",
+            "japanese": "Was trinkst du?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I’ll take apple spritzer.",
+            "target_text": "Ich nehme Apfelschorle.",
+            "japanese": "Ich nehme Apfelschorle.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
