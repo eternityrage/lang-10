@@ -14147,6 +14147,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T04:42:27.892131",
+      "dialogue": {
+        "topic": "Street Slang & Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What's up, all good?",
+            "target_text": "E aí, beleza?",
+            "japanese": "E aí, beleza?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All good, I'm chill!",
+            "target_text": "Beleza, tô de boa!",
+            "japanese": "Beleza, tô de boa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Want to grab coffee?",
+            "target_text": "Bora tomar um café?",
+            "japanese": "Bora tomar um café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go, I'm in!",
+            "target_text": "Bora, eu topo!",
+            "japanese": "Bora, eu topo!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
