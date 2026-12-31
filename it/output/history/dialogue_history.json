@@ -14291,6 +14291,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T13:31:45.015317",
+      "dialogue": {
+        "topic": "Slang: “figo”",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what does “figo” mean?",
+            "target_text": "Ciao, cosa vuol dire “figo”?",
+            "japanese": "Ciao, cosa vuol dire “figo”?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means very cool!",
+            "target_text": "Vuol dire molto bello!",
+            "japanese": "Vuol dire molto bello!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do I use it with friends?",
+            "target_text": "Lo uso con gli amici?",
+            "japanese": "Lo uso con gli amici?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with friends!",
+            "target_text": "Sì, con gli amici!",
+            "japanese": "Sì, con gli amici!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
