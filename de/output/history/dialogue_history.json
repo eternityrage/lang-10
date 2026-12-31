@@ -14399,6 +14399,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T23:02:34.953561",
+      "dialogue": {
+        "topic": "Finding a seat and ordering beer",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this seat free?",
+            "target_text": "Hallo, ist hier frei?",
+            "japanese": "Hallo, ist hier frei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "A small beer, please.",
+            "target_text": "Ein kleines Bier, bitte.",
+            "japanese": "Ein kleines Bier, bitte.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Coming right away, thanks!",
+            "target_text": "Kommt sofort, danke!",
+            "japanese": "Kommt sofort, danke!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
