@@ -15759,6 +15759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T04:35:54.036211",
+      "dialogue": {
+        "topic": "Moscow Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this taxi free?",
+            "russian": "Здравствуйте, это такси свободно?",
+            "translit": "Zdravstvuyte, eto taksi svobodno?",
+            "japanese": "Здравствуйте, это такси свободно?",
+            "romaji": "Zdravstvuyte, eto taksi svobodno?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course, please sit!",
+            "russian": "Да, конечно, садитесь, пожалуйста!",
+            "translit": "Da, konechno, sadites', pozhaluysta!",
+            "japanese": "Да, конечно, садитесь, пожалуйста!",
+            "romaji": "Da, konechno, sadites', pozhaluysta!"
+          },
+          {
+            "speaker": "A",
+            "english": "To Arbatskaya metro, please.",
+            "russian": "До метро Арбатская, пожалуйста.",
+            "translit": "Do metro Arbatskaya, pozhaluysta.",
+            "japanese": "До метро Арбатская, пожалуйста.",
+            "romaji": "Do metro Arbatskaya, pozhaluysta."
+          },
+          {
+            "speaker": "B",
+            "english": "Great, we go right now!",
+            "russian": "Хорошо, едем прямо сейчас!",
+            "translit": "Khorosho, edem pryamo seychas!",
+            "japanese": "Хорошо, едем прямо сейчас!",
+            "romaji": "Khorosho, edem pryamo seychas!"
+          }
+        ]
+      }
     }
   ]
 }
