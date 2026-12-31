@@ -15919,6 +15919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T22:43:58.277015",
+      "dialogue": {
+        "topic": "Tel Aviv scooter to the beach",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is this scooter free?",
+            "target_text": "היי, הקורקינט פנוי?",
+            "transliteration": "Hey, ha-korkinet panui?",
+            "japanese": "היי, הקורקינט פנוי?",
+            "romaji": "Hey, ha-korkinet panui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's great!",
+            "target_text": "כן, הוא מעולה!",
+            "transliteration": "Ken, hu me'ule!",
+            "japanese": "כן, הוא מעולה!",
+            "romaji": "Ken, hu me'ule!"
+          },
+          {
+            "speaker": "A",
+            "english": "Where is the beach?",
+            "target_text": "איפה החוף מכאן?",
+            "transliteration": "Eifo ha-chof mikan?",
+            "japanese": "איפה החוף מכאן?",
+            "romaji": "Eifo ha-chof mikan?"
+          },
+          {
+            "speaker": "B",
+            "english": "Straight, two minutes.",
+            "target_text": "ישר, שתי דקות.",
+            "transliteration": "Yashar, shtey dakot.",
+            "japanese": "ישר, שתי דקות.",
+            "romaji": "Yashar, shtey dakot."
+          }
+        ]
+      }
     }
   ]
 }
