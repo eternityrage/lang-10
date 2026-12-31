@@ -15799,6 +15799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T03:51:45.470704",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what's up?",
+            "target_text": "היי, מה קורה?",
+            "transliteration": "Hi, ma kore?",
+            "japanese": "היי, מה קורה?",
+            "romaji": "Hi, ma kore?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, thanks!",
+            "target_text": "סבבה, תודה!",
+            "transliteration": "Sababa, toda!",
+            "japanese": "סבבה, תודה!",
+            "romaji": "Sababa, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Want coffee?",
+            "target_text": "רוצה קפה?",
+            "transliteration": "Rotze kafe?",
+            "japanese": "רוצה קפה?",
+            "romaji": "Rotze kafe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go!",
+            "target_text": "כן, יאללה!",
+            "transliteration": "Ken, yalla!",
+            "japanese": "כן, יאללה!",
+            "romaji": "Ken, yalla!"
+          }
+        ]
+      }
     }
   ]
 }
