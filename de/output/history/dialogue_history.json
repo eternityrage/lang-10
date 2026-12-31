@@ -14327,6 +14327,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T13:25:41.266358",
+      "dialogue": {
+        "topic": "Daily Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, how are you?",
+            "target_text": "Hallo, wie geht es dir?",
+            "japanese": "Hallo, wie geht es dir?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Very good, thank you!",
+            "target_text": "Sehr gut, danke dir!",
+            "japanese": "Sehr gut, danke dir!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Will we see each other later?",
+            "target_text": "Sehen wir uns später?",
+            "japanese": "Sehen wir uns später?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, see you later!",
+            "target_text": "Ja, bis später!",
+            "japanese": "Ja, bis später!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
