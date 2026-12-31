@@ -14363,6 +14363,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T19:04:45.989779",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, does the U2 stop here?",
+            "target_text": "Entschuldigung, fährt die U2 hier?",
+            "japanese": "Entschuldigung, fährt die U2 hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sure, the U2 stops here.",
+            "target_text": "Ja, klar, die U2 fährt hier.",
+            "japanese": "Ja, klar, die U2 fährt hier.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How many stops to Alexanderplatz?",
+            "target_text": "Wie viele Stationen bis Alexanderplatz?",
+            "japanese": "Wie viele Stationen bis Alexanderplatz?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It is only three stops.",
+            "target_text": "Es sind nur drei Stationen.",
+            "japanese": "Es sind nur drei Stationen.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
