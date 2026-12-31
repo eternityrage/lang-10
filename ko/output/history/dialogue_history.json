@@ -15759,6 +15759,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T04:23:26.526146",
+      "dialogue": {
+        "topic": "Tteokbokki and Water",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is tteokbokki spicy?",
+            "korean": "떡볶이 매워요?",
+            "romaja": "Tteokbokki maewoyo?",
+            "japanese": "떡볶이 매워요?",
+            "romaji": "Tteokbokki maewoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "A little spicy!",
+            "korean": "조금 매워요!",
+            "romaja": "Jogeum maewoyo!",
+            "japanese": "조금 매워요!",
+            "romaji": "Jogeum maewoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have water?",
+            "korean": "물 있어요?",
+            "romaja": "Mul isseoyo?",
+            "japanese": "물 있어요?",
+            "romaji": "Mul isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here!",
+            "korean": "네, 여기요!",
+            "romaja": "Ne, yeogiyo!",
+            "japanese": "네, 여기요!",
+            "romaji": "Ne, yeogiyo!"
+          }
+        ]
+      }
     }
   ]
 }
