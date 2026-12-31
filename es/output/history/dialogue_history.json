@@ -14219,6 +14219,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T03:58:00.454201",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you want coffee?",
+            "target_text": "Hola, ¿quieres café?",
+            "japanese": "Hola, ¿quieres café?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with milk.",
+            "target_text": "Sí, con leche.",
+            "japanese": "Sí, con leche.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want a tapa?",
+            "target_text": "¿Quieres una tapa?",
+            "japanese": "¿Quieres una tapa?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, thank you very much.",
+            "target_text": "Perfecto, muchas gracias.",
+            "japanese": "Perfecto, muchas gracias.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
