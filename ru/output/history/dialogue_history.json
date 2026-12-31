@@ -15839,6 +15839,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T19:29:52.013394",
+      "dialogue": {
+        "topic": "Cute Russian Compliments",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is that your smile?",
+            "russian": "Привет, это твоя улыбка?",
+            "translit": "Privet, eto tvoya ulybka?",
+            "japanese": "Привет, это твоя улыбка?",
+            "romaji": "Privet, eto tvoya ulybka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is for you!",
+            "russian": "Да, она для тебя!",
+            "translit": "Da, ona dlya tebya!",
+            "japanese": "Да, она для тебя!",
+            "romaji": "Da, ona dlya tebya!"
+          },
+          {
+            "speaker": "A",
+            "english": "It is very beautiful!",
+            "russian": "Она очень красивая!",
+            "translit": "Ona ochen' krasivaya!",
+            "japanese": "Она очень красивая!",
+            "romaji": "Ona ochen' krasivaya!"
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, that is sweet!",
+            "russian": "Спасибо, это мило!",
+            "translit": "Spasibo, eto milo!",
+            "japanese": "Спасибо, это мило!",
+            "romaji": "Spasibo, eto milo!"
+          }
+        ]
+      }
     }
   ]
 }
