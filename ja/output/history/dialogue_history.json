@@ -12735,6 +12735,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T13:00:29.985232",
+      "dialogue": {
+        "topic": "Tiny Anime Friendship Quote",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, let's go!",
+            "japanese": "マグ、いきましょう！",
+            "romaji": "Magu, ikimashou!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, together!",
+            "japanese": "はい、いっしょに！",
+            "romaji": "Hai, issho ni!"
+          },
+          {
+            "speaker": "A",
+            "english": "I am okay!",
+            "japanese": "わたしは だいじょうぶ！",
+            "romaji": "Watashi wa daijoubu!"
+          },
+          {
+            "speaker": "B",
+            "english": "We are friends!",
+            "japanese": "わたしたちは ともだちです！",
+            "romaji": "Watashitachi wa tomodachi desu!"
+          }
+        ]
+      }
     }
   ]
 }
