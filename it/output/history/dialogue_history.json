@@ -14363,6 +14363,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T23:08:39.237957",
+      "dialogue": {
+        "topic": "Train Station & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is platform two?",
+            "target_text": "Scusi, dov'è il binario due?",
+            "japanese": "Scusi, dov'è il binario due?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's there, near the bar!",
+            "target_text": "È lì, vicino al bar!",
+            "japanese": "È lì, vicino al bar!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does the train leave now?",
+            "target_text": "Il treno parte adesso?",
+            "japanese": "Il treno parte adesso?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, have a good trip!",
+            "target_text": "Sì, buon viaggio!",
+            "japanese": "Sì, buon viaggio!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
