@@ -12767,6 +12767,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T18:39:22.929540",
+      "dialogue": {
+        "topic": "Work is done",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is work done?",
+            "japanese": "しごとは おわりましたか？",
+            "romaji": "Shigoto wa owarimashita ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is done.",
+            "japanese": "はい、おわりました。",
+            "romaji": "Hai, owarimashita."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we relax together?",
+            "japanese": "いっしょに やすみませんか？",
+            "romaji": "Issho ni yasumimasen ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sounds good. Let's relax!",
+            "japanese": "いいですね。やすみましょう！",
+            "romaji": "Ii desu ne. Yasumimashou!"
+          }
+        ]
+      }
     }
   ]
 }
