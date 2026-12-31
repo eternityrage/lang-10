@@ -15879,6 +15879,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T18:45:43.061367",
+      "dialogue": {
+        "topic": "Greetings & Slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what's up?",
+            "target_text": "היי, מה קורה?",
+            "transliteration": "Hey, ma kore?",
+            "japanese": "היי, מה קורה?",
+            "romaji": "Hey, ma kore?"
+          },
+          {
+            "speaker": "B",
+            "english": "Really great, thanks!",
+            "target_text": "סבבה מאוד, תודה!",
+            "transliteration": "Sababa me'od, toda!",
+            "japanese": "סבבה מאוד, תודה!",
+            "romaji": "Sababa me'od, toda!"
+          },
+          {
+            "speaker": "A",
+            "english": "Nice, see you later?",
+            "target_text": "יופי, נתראה אחר כך?",
+            "transliteration": "Yofi, nitra'eh achar kach?",
+            "japanese": "יופי, נתראה אחר כך?",
+            "romaji": "Yofi, nitra'eh achar kach?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, bye for now!",
+            "target_text": "בטח, ביי בינתיים!",
+            "transliteration": "Betach, bye beynatayim!",
+            "japanese": "בטח, ביי בינתיים!",
+            "romaji": "Betach, bye beynatayim!"
+          }
+        ]
+      }
     }
   ]
 }
