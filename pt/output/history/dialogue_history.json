@@ -14183,6 +14183,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T13:57:03.791355",
+      "dialogue": {
+        "topic": "Uber para a Avenida Paulista",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, are you going to Paulista?",
+            "target_text": "Oi, vai para a Paulista?",
+            "japanese": "Oi, vai para a Paulista?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let’s go now!",
+            "target_text": "Sim, vamos agora!",
+            "japanese": "Sim, vamos agora!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Does it take long to get there?",
+            "target_text": "Demora muito até lá?",
+            "japanese": "Demora muito até lá?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "No, only ten minutes.",
+            "target_text": "Não, só dez minutos.",
+            "japanese": "Não, só dez minutos.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
