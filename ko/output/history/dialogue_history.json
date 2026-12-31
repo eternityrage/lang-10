@@ -15799,6 +15799,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T13:38:06.921653",
+      "dialogue": {
+        "topic": "Polite to casual: ate today",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Did you eat today?",
+            "korean": "오늘 밥 먹었어요?",
+            "romaja": "oneul bap meogeosseoyo?",
+            "japanese": "오늘 밥 먹었어요?",
+            "romaji": "oneul bap meogeosseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I ate!",
+            "korean": "네, 밥 먹었어요!",
+            "romaja": "ne, bap meogeosseoyo!",
+            "japanese": "네, 밥 먹었어요!",
+            "romaji": "ne, bap meogeosseoyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then want coffee?",
+            "korean": "그럼 커피 마실래?",
+            "romaja": "geureom keopi masillae?",
+            "japanese": "그럼 커피 마실래?",
+            "romaji": "geureom keopi masillae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s go together!",
+            "korean": "좋아, 같이 가자!",
+            "romaja": "joa, gachi gaja!",
+            "japanese": "좋아, 같이 가자!",
+            "romaji": "joa, gachi gaja!"
+          }
+        ]
+      }
     }
   ]
 }
