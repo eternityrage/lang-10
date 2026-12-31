@@ -14291,6 +14291,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T18:52:03.917187",
+      "dialogue": {
+        "topic": "Madrid y Barcelona",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, shall we go to Madrid?",
+            "target_text": "Hola, ¿vamos a Madrid?",
+            "japanese": "Hola, ¿vamos a Madrid?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love Madrid!",
+            "target_text": "¡Sí, me encanta Madrid!",
+            "japanese": "¡Sí, me encanta Madrid!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "And Barcelona tomorrow?",
+            "target_text": "¿Y Barcelona mañana?",
+            "japanese": "¿Y Barcelona mañana?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, two beautiful cities.",
+            "target_text": "Perfecto, dos ciudades bonitas.",
+            "japanese": "Perfecto, dos ciudades bonitas.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
