@@ -14327,6 +14327,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2026-12-31T22:50:15.290052",
+      "dialogue": {
+        "topic": "Shopping & Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have apples?",
+            "target_text": "Hola, ¿tiene manzanas?",
+            "japanese": "Hola, ¿tiene manzanas?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very fresh.",
+            "target_text": "Sí, muy frescas.",
+            "japanese": "Sí, muy frescas.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want two, please.",
+            "target_text": "Quiero dos, por favor.",
+            "japanese": "Quiero dos, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, two euros.",
+            "target_text": "Perfecto, dos euros.",
+            "japanese": "Perfecto, dos euros.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
