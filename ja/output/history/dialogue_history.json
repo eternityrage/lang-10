@@ -12927,6 +12927,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T22:39:40.737141",
+      "dialogue": {
+        "topic": "Quiet work now, rest later",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you working?",
+            "japanese": "マグさん、しごとですか？",
+            "romaji": "Magu-san, shigoto desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I am working now.",
+            "japanese": "はい、いま しごとです。",
+            "romaji": "Hai, ima shigoto desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Okay, I will be quiet.",
+            "japanese": "じゃあ、しずかに します。",
+            "romaji": "Jaa, shizuka ni shimasu."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks. Let's rest later.",
+            "japanese": "ありがとう。あとで やすみましょう。",
+            "romaji": "Arigatou. Ato de yasumimashou."
+          }
+        ]
+      }
     }
   ]
 }
