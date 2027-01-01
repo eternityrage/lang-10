@@ -16039,6 +16039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T23:17:50.416594",
+      "dialogue": {
+        "topic": "Tteokbokki street snack",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to eat tteokbokki?",
+            "korean": "우리 떡볶이 먹을래?",
+            "romaja": "Uri tteokbokki meogeullae?",
+            "japanese": "우리 떡볶이 먹을래?",
+            "romaji": "Uri tteokbokki meogeullae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, I like tteokbokki!",
+            "korean": "좋아, 나 떡볶이 좋아해!",
+            "romaja": "Joa, na tteokbokki joahae!",
+            "japanese": "좋아, 나 떡볶이 좋아해!",
+            "romaji": "Joa, na tteokbokki joahae!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is mild flavor okay?",
+            "korean": "순한 맛 괜찮아?",
+            "romaja": "Sunhan mat gwaenchana?",
+            "japanese": "순한 맛 괜찮아?",
+            "romaji": "Sunhan mat gwaenchana?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's eat that!",
+            "korean": "응, 그거 먹자!",
+            "romaja": "Eung, geugeo meokja!",
+            "japanese": "응, 그거 먹자!",
+            "romaji": "Eung, geugeo meokja!"
+          }
+        ]
+      }
     }
   ]
 }
