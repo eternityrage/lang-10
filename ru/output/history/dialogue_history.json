@@ -15959,6 +15959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T14:59:35.637672",
+      "dialogue": {
+        "topic": "Buying milk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have milk?",
+            "russian": "Здравствуйте, есть молоко?",
+            "translit": "Zdravstvuyte, yest moloko?",
+            "japanese": "Здравствуйте, есть молоко?",
+            "romaji": "Zdravstvuyte, yest moloko?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, here it is!",
+            "russian": "Да, вот оно!",
+            "translit": "Da, vot ono!",
+            "japanese": "Да, вот оно!",
+            "romaji": "Da, vot ono!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "russian": "Сколько это стоит?",
+            "translit": "Skolko eto stoit?",
+            "japanese": "Сколько это стоит?",
+            "romaji": "Skolko eto stoit?"
+          },
+          {
+            "speaker": "B",
+            "english": "Only one hundred rubles.",
+            "russian": "Всего сто рублей.",
+            "translit": "Vsego sto rubley.",
+            "japanese": "Всего сто рублей.",
+            "romaji": "Vsego sto rubley."
+          }
+        ]
+      }
     }
   ]
 }
