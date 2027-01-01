@@ -15919,6 +15919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T04:47:31.646953",
+      "dialogue": {
+        "topic": "Tteokbokki and Fish Cake",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want spicy tteokbokki?",
+            "korean": "매운 떡볶이 먹을래요?",
+            "romaja": "Maeun tteokbokki meogeullaeyo?",
+            "japanese": "매운 떡볶이 먹을래요?",
+            "romaji": "Maeun tteokbokki meogeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I love it!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Eat fish cake too?",
+            "korean": "어묵도 같이 먹어요?",
+            "romaja": "Eomukdo gachi meogeoyo?",
+            "japanese": "어묵도 같이 먹어요?",
+            "romaji": "Eomukdo gachi meogeoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's eat together!",
+            "korean": "좋아요, 같이 먹어요!",
+            "romaja": "Joayo, gachi meogeoyo!",
+            "japanese": "좋아요, 같이 먹어요!",
+            "romaji": "Joayo, gachi meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
