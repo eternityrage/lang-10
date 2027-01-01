@@ -12895,6 +12895,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T18:50:30.223842",
+      "dialogue": {
+        "topic": "Anime Quotes",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "I won't lose!",
+            "japanese": "まけません！",
+            "romaji": "Makemasen!"
+          },
+          {
+            "speaker": "B",
+            "english": "Me too!",
+            "japanese": "わたしもです！",
+            "romaji": "Watashi mo desu!"
+          },
+          {
+            "speaker": "A",
+            "english": "Let's go!",
+            "japanese": "いきましょう！",
+            "romaji": "Ikimashou!"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, together!",
+            "japanese": "はい、いっしょに！",
+            "romaji": "Hai, issho ni!"
+          }
+        ]
+      }
     }
   ]
 }
