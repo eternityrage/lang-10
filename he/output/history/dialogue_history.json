@@ -16039,6 +16039,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T18:56:34.597935",
+      "dialogue": {
+        "topic": "Beach & Sunshine",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Good morning, beach today?",
+            "target_text": "בוקר טוב, חוף היום?",
+            "transliteration": "Boker tov, khof ha-yom?",
+            "japanese": "בוקר טוב, חוף היום?",
+            "romaji": "Boker tov, khof ha-yom?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it’s warm and nice!",
+            "target_text": "כן, חם ונעים!",
+            "transliteration": "Ken, kham ve-na'im!",
+            "japanese": "כן, חם ונעים!",
+            "romaji": "Ken, kham ve-na'im!"
+          },
+          {
+            "speaker": "A",
+            "english": "I’m bringing a hat.",
+            "target_text": "אני מביא כובע.",
+            "transliteration": "Ani mevi kova.",
+            "japanese": "אני מביא כובע.",
+            "romaji": "Ani mevi kova."
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s go!",
+            "target_text": "יופי, בוא נלך!",
+            "transliteration": "Yofi, bo nelekh!",
+            "japanese": "יופי, בוא נלך!",
+            "romaji": "Yofi, bo nelekh!"
+          }
+        ]
+      }
     }
   ]
 }
