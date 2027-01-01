@@ -16079,6 +16079,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T22:45:59.909310",
+      "dialogue": {
+        "topic": "Tel Aviv scooter",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where is the scooter?",
+            "target_text": "סליחה, איפה הקורקינט?",
+            "transliteration": "Slicha, eifo ha-korkinet?",
+            "japanese": "סליחה, איפה הקורקינט?",
+            "romaji": "Slicha, eifo ha-korkinet?"
+          },
+          {
+            "speaker": "B",
+            "english": "Here, near the tree!",
+            "target_text": "כאן, ליד העץ!",
+            "transliteration": "Kan, leyad ha-etz!",
+            "japanese": "כאן, ליד העץ!",
+            "romaji": "Kan, leyad ha-etz!"
+          },
+          {
+            "speaker": "A",
+            "english": "Is it available now?",
+            "target_text": "זה פנוי עכשיו?",
+            "transliteration": "Ze panui achshav?",
+            "japanese": "זה פנוי עכשיו?",
+            "romaji": "Ze panui achshav?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, have a good ride!",
+            "target_text": "כן, נסיעה טובה!",
+            "transliteration": "Ken, nesia tova!",
+            "japanese": "כן, נסיעה טובה!",
+            "romaji": "Ken, nesia tova!"
+          }
+        ]
+      }
     }
   ]
 }
