@@ -14507,6 +14507,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T13:54:49.689844",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do we get off here?",
+            "target_text": "On descend ici ?",
+            "japanese": "On descend ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's our stop!",
+            "target_text": "Oui, c’est notre arrêt !",
+            "japanese": "Oui, c’est notre arrêt !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "The door opens?",
+            "target_text": "La porte s’ouvre ?",
+            "japanese": "La porte s’ouvre ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "target_text": "Oui, allons-y maintenant !",
+            "japanese": "Oui, allons-y maintenant !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
