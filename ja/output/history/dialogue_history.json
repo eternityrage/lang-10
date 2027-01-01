@@ -12831,6 +12831,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T03:45:39.951657",
+      "dialogue": {
+        "topic": "Buying a Hat",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "How much is this hat?",
+            "japanese": "この ぼうし、いくらですか？",
+            "romaji": "Kono boushi, ikura desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "It is 500 yen.",
+            "japanese": "ごひゃくえんです。",
+            "romaji": "Gohyaku en desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Do you have a red one?",
+            "japanese": "あかいのは ありますか？",
+            "romaji": "Akai no wa arimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, we do!",
+            "japanese": "はい、ありますよ！",
+            "romaji": "Hai, arimasu yo!"
+          }
+        ]
+      }
     }
   ]
 }
