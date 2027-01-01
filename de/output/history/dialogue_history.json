@@ -14543,6 +14543,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T23:05:15.200608",
+      "dialogue": {
+        "topic": "Polite request: help with a bag",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, can you help me?",
+            "target_text": "Entschuldigung, helfen Sie mir bitte?",
+            "japanese": "Entschuldigung, helfen Sie mir bitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "The bag is heavy.",
+            "target_text": "Die Tasche ist schwer.",
+            "japanese": "Die Tasche ist schwer.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "I'll carry it gladly.",
+            "target_text": "Ich trage sie gern.",
+            "japanese": "Ich trage sie gern.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
