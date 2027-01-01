@@ -14543,6 +14543,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T19:09:25.242116",
+      "dialogue": {
+        "topic": "Boutique Shopping",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, can I try it?",
+            "target_text": "Bonjour, je peux essayer ?",
+            "japanese": "Bonjour, je peux essayer ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, of course!",
+            "target_text": "Oui, bien sûr !",
+            "japanese": "Oui, bien sûr !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Where is the fitting room?",
+            "target_text": "La cabine est où ?",
+            "japanese": "La cabine est où ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "At the back, on the left.",
+            "target_text": "Au fond, à gauche.",
+            "japanese": "Au fond, à gauche.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
