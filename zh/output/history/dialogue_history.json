@@ -16199,6 +16199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T19:34:06.195960",
+      "dialogue": {
+        "topic": "Metro & Taxi",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Go to the metro station?",
+            "chinese": "去地铁站？",
+            "pinyin": "Qù dìtiě zhàn?",
+            "japanese": "去地铁站？",
+            "romaji": "Qù dìtiě zhàn?"
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, let’s go!",
+            "chinese": "好，走吧！",
+            "pinyin": "Hǎo, zǒu ba!",
+            "japanese": "好，走吧！",
+            "romaji": "Hǎo, zǒu ba!"
+          },
+          {
+            "speaker": "A",
+            "english": "Take a taxi?",
+            "chinese": "坐出租车？",
+            "pinyin": "Zuò chūzūchē?",
+            "japanese": "坐出租车？",
+            "romaji": "Zuò chūzūchē?"
+          },
+          {
+            "speaker": "B",
+            "english": "No, take the metro.",
+            "chinese": "不，坐地铁。",
+            "pinyin": "Bù, zuò dìtiě.",
+            "japanese": "不，坐地铁。",
+            "romaji": "Bù, zuò dìtiě."
+          }
+        ]
+      }
     }
   ]
 }
