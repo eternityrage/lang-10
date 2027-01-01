@@ -16239,6 +16239,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T23:24:09.151275",
+      "dialogue": {
+        "topic": "Hotpot Dinner",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is this spicy?",
+            "chinese": "这个辣吗？",
+            "pinyin": "Zhège là ma?",
+            "japanese": "这个辣吗？",
+            "romaji": "Zhège là ma?"
+          },
+          {
+            "speaker": "B",
+            "english": "Not spicy, very tasty!",
+            "chinese": "不辣，很好吃！",
+            "pinyin": "Bù là, hěn hǎochī!",
+            "japanese": "不辣，很好吃！",
+            "romaji": "Bù là, hěn hǎochī!"
+          },
+          {
+            "speaker": "A",
+            "english": "I want meat.",
+            "chinese": "我要肉。",
+            "pinyin": "Wǒ yào ròu.",
+            "japanese": "我要肉。",
+            "romaji": "Wǒ yào ròu."
+          },
+          {
+            "speaker": "B",
+            "english": "Okay, eat!",
+            "chinese": "好，吃吧！",
+            "pinyin": "Hǎo, chī ba!",
+            "japanese": "好，吃吧！",
+            "romaji": "Hǎo, chī ba!"
+          }
+        ]
+      }
     }
   ]
 }
