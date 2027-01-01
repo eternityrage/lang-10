@@ -15999,6 +15999,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T19:27:45.708211",
+      "dialogue": {
+        "topic": "Gangnam cafe date",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want to go to a Gangnam cafe?",
+            "korean": "강남 카페 갈래요?",
+            "romaja": "Gangnam kape gallaeyo?",
+            "japanese": "강남 카페 갈래요?",
+            "romaji": "Gangnam kape gallaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I really like that!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we eat cake too?",
+            "korean": "케이크도 같이 먹을까요?",
+            "romaja": "Keikeudo gachi meogeulkkayo?",
+            "japanese": "케이크도 같이 먹을까요?",
+            "romaji": "Keikeudo gachi meogeulkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's go now!",
+            "korean": "좋아요, 지금 가요!",
+            "romaja": "Joayo, jigeum gayo!",
+            "japanese": "좋아요, 지금 가요!",
+            "romaji": "Joayo, jigeum gayo!"
+          }
+        ]
+      }
     }
   ]
 }
