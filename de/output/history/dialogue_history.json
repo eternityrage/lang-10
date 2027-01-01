@@ -14435,6 +14435,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T04:10:58.095519",
+      "dialogue": {
+        "topic": "Berlin Park Bench",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, is this seat free?",
+            "target_text": "Hallo, ist hier frei?",
+            "japanese": "Hallo, ist hier frei?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, gladly sit down!",
+            "target_text": "Ja, setz dich gern!",
+            "japanese": "Ja, setz dich gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Thanks, the sun is nice.",
+            "target_text": "Danke, die Sonne ist schön.",
+            "japanese": "Danke, die Sonne ist schön.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Berlin is lovely today.",
+            "target_text": "Berlin ist heute schön.",
+            "japanese": "Berlin ist heute schön.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
