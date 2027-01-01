@@ -14399,6 +14399,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T13:48:23.957068",
+      "dialogue": {
+        "topic": "Fiesta & Chill",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is there music here?",
+            "target_text": "¿Hay música aquí?",
+            "japanese": "¿Hay música aquí?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very good!",
+            "target_text": "¡Sí, muy buena!",
+            "japanese": "¡Sí, muy buena!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we have something cold?",
+            "target_text": "¿Tomamos algo fresco?",
+            "japanese": "¿Tomamos algo fresco?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, let's go now!",
+            "target_text": "¡Claro, vamos ya!",
+            "japanese": "¡Claro, vamos ya!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
