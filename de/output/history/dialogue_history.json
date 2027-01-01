@@ -14507,6 +14507,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T19:15:28.866233",
+      "dialogue": {
+        "topic": "Directions & U-Bahn",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, is U3 here?",
+            "target_text": "Entschuldigung, fährt die U3 hier?",
+            "japanese": "Entschuldigung, fährt die U3 hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, U3 stops here.",
+            "target_text": "Ja, die U3 fährt hier.",
+            "japanese": "Ja, die U3 fährt hier.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "How many stops to Mitte?",
+            "target_text": "Wie viele Stationen bis Mitte?",
+            "japanese": "Wie viele Stationen bis Mitte?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only three stops, safe travels!",
+            "target_text": "Nur drei Stationen, gute Fahrt!",
+            "japanese": "Nur drei Stationen, gute Fahrt!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
