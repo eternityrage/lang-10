@@ -14435,6 +14435,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T19:02:43.097040",
+      "dialogue": {
+        "topic": "Ordering tortilla at a tapas cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there tortilla?",
+            "target_text": "Hola, ¿hay tortilla?",
+            "japanese": "Hola, ¿hay tortilla?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very good.",
+            "target_text": "Sí, está muy rica.",
+            "japanese": "Sí, está muy rica.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one portion.",
+            "target_text": "Quiero una porción.",
+            "japanese": "Quiero una porción.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Perfect, right away.",
+            "target_text": "Perfecto, ahora mismo.",
+            "japanese": "Perfecto, ahora mismo.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
