@@ -14363,6 +14363,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T19:46:06.324179",
+      "dialogue": {
+        "topic": "Street Slang & Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey, all peaceful?",
+            "target_text": "Fala, tudo na paz?",
+            "japanese": "Fala, tudo na paz?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "All good, I'm chill!",
+            "target_text": "Tudo, tô de boa!",
+            "japanese": "Tudo, tô de boa!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we chat a bit?",
+            "target_text": "Bora trocar uma ideia?",
+            "japanese": "Bora trocar uma ideia?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let's go, we're together!",
+            "target_text": "Bora, tamo junto!",
+            "japanese": "Bora, tamo junto!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
