@@ -14507,6 +14507,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T23:11:41.059483",
+      "dialogue": {
+        "topic": "Italian hand gesture: “Che vuoi?”",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, what gesture is this?",
+            "target_text": "Ciao, che gesto è?",
+            "japanese": "Ciao, che gesto è?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: what do you want?",
+            "target_text": "Vuol dire: che vuoi?",
+            "japanese": "Vuol dire: che vuoi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do I use it with friends?",
+            "target_text": "Lo uso con amici?",
+            "japanese": "Lo uso con amici?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, but smile!",
+            "target_text": "Sì, ma sorridi!",
+            "japanese": "Sì, ma sorridi!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
