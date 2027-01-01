@@ -15959,6 +15959,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T14:13:22.191418",
+      "dialogue": {
+        "topic": "Subway Convenience Store",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Excuse me, where's the store?",
+            "korean": "저기요, 편의점 어디예요?",
+            "romaja": "Jeogiyo, pyeonuijeom eodiyeyo?",
+            "japanese": "저기요, 편의점 어디예요?",
+            "romaji": "Jeogiyo, pyeonuijeom eodiyeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "There, inside the station!",
+            "korean": "저쪽, 역 안이에요!",
+            "romaja": "Jeojjok, yeok an-ieyo!",
+            "japanese": "저쪽, 역 안이에요!",
+            "romaji": "Jeojjok, yeok an-ieyo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I buy water?",
+            "korean": "물 살 수 있어요?",
+            "romaja": "Mul sal su isseoyo?",
+            "japanese": "물 살 수 있어요?",
+            "romaji": "Mul sal su isseoyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's open now.",
+            "korean": "네, 지금 열려 있어요.",
+            "romaja": "Ne, jigeum yeollyeo isseoyo.",
+            "japanese": "네, 지금 열려 있어요.",
+            "romaji": "Ne, jigeum yeollyeo isseoyo."
+          }
+        ]
+      }
     }
   ]
 }
