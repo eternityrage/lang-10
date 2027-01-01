@@ -12863,6 +12863,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T13:35:25.055664",
+      "dialogue": {
+        "topic": "Hot coffee",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, are you hot?",
+            "japanese": "マグ、あつい？",
+            "romaji": "Magu, atsui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, super hot!",
+            "japanese": "うん、マジ あつい！",
+            "romaji": "Un, maji atsui!"
+          },
+          {
+            "speaker": "A",
+            "english": "I'll blow on it.",
+            "japanese": "ふーふー するね。",
+            "romaji": "Fūfū suru ne."
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks a lot, Cupcake!",
+            "japanese": "ありがとう、カップケーキ！",
+            "romaji": "Arigatō, kappukēki!"
+          }
+        ]
+      }
     }
   ]
 }
