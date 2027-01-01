@@ -15919,6 +15919,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T05:00:41.596391",
+      "dialogue": {
+        "topic": "Meeting a friend on the street",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, my friend! Are you free today?",
+            "russian": "Привет, мой друг! Ты сегодня свободен?",
+            "translit": "Privet, moy drug! Ty segodnya svoboden?",
+            "japanese": "Привет, мой друг! Ты сегодня свободен?",
+            "romaji": "Privet, moy drug! Ty segodnya svoboden?"
+          },
+          {
+            "speaker": "B",
+            "english": "Hi, my friend! Yes, I am free.",
+            "russian": "Привет, мой друг! Да, я свободен.",
+            "translit": "Privet, moy drug! Da, ya svoboden.",
+            "japanese": "Привет, мой друг! Да, я свободен.",
+            "romaji": "Privet, moy drug! Da, ya svoboden."
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we get coffee?",
+            "russian": "Пойдём за кофе?",
+            "translit": "Poydyom za kofe?",
+            "japanese": "Пойдём за кофе?",
+            "romaji": "Poydyom za kofe?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let’s go now!",
+            "russian": "Отлично, идём сейчас!",
+            "translit": "Otlichno, idyom seychas!",
+            "japanese": "Отлично, идём сейчас!",
+            "romaji": "Otlichno, idyom seychas!"
+          }
+        ]
+      }
     }
   ]
 }
