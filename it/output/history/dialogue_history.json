@@ -14471,6 +14471,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-01T19:21:34.018585",
+      "dialogue": {
+        "topic": "Italian hand gesture: che vuoi?",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "What does this mean?",
+            "target_text": "Che vuol dire così?",
+            "japanese": "Che vuol dire così?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It means: what do you want?",
+            "target_text": "Vuol dire: che vuoi?",
+            "japanese": "Vuol dire: che vuoi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Ah, the Italian gesture!",
+            "target_text": "Ah, il gesto italiano!",
+            "japanese": "Ah, il gesto italiano!",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very famous!",
+            "target_text": "Sì, molto famoso!",
+            "japanese": "Sì, molto famoso!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
