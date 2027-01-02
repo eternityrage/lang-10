@@ -14687,6 +14687,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T17:42:33.523873",
+      "dialogue": {
+        "topic": "Metro & Travel",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Is the metro coming soon?",
+            "target_text": "Le métro arrive bientôt ?",
+            "japanese": "Le métro arrive bientôt ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is coming now!",
+            "target_text": "Oui, il arrive maintenant !",
+            "japanese": "Oui, il arrive maintenant !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Do we get on here?",
+            "target_text": "On monte ici ?",
+            "japanese": "On monte ici ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, let's go now!",
+            "target_text": "Oui, allons-y maintenant !",
+            "japanese": "Oui, allons-y maintenant !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
