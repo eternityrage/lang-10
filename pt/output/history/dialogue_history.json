@@ -14507,6 +14507,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T18:22:47.121359",
+      "dialogue": {
+        "topic": "Street Slang & Greetings",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hey! Everything okay?",
+            "target_text": "Salve! Tudo certo?",
+            "japanese": "Salve! Tudo certo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes! I’m chill.",
+            "target_text": "Tudo! Tô de boa.",
+            "japanese": "Tudo! Tô de boa.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Wanna take a walk?",
+            "target_text": "Bora dar uma volta?",
+            "japanese": "Bora dar uma volta?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Let’s go! Right now.",
+            "target_text": "Bora! Partiu agora.",
+            "japanese": "Bora! Partiu agora.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
