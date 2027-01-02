@@ -12991,6 +12991,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T12:07:28.667227",
+      "dialogue": {
+        "topic": "Warm coffee at work",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, work now?",
+            "japanese": "マグ、いま しごとですか？",
+            "romaji": "Magu, ima shigoto desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little.",
+            "japanese": "はい、すこしです。",
+            "romaji": "Hai, sukoshi desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee is warm.",
+            "japanese": "コーヒーは あたたかいです。",
+            "romaji": "Koohii wa atatakai desu."
+          },
+          {
+            "speaker": "B",
+            "english": "Good. Let's chill.",
+            "japanese": "いいですね。ゆっくりしましょう。",
+            "romaji": "Ii desu ne. Yukkuri shimashou."
+          }
+        ]
+      }
     }
   ]
 }
