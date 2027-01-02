@@ -16119,6 +16119,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T12:44:48.317347",
+      "dialogue": {
+        "topic": "Late Night Pocha",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Want one ramen?",
+            "korean": "라면 하나 먹을래요?",
+            "romaja": "Ramyeon hana meogeullaeyo?",
+            "japanese": "라면 하나 먹을래요?",
+            "romaji": "Ramyeon hana meogeullaeyo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, sounds great!",
+            "korean": "네, 정말 좋아요!",
+            "romaja": "Ne, jeongmal joayo!",
+            "japanese": "네, 정말 좋아요!",
+            "romaji": "Ne, jeongmal joayo!"
+          },
+          {
+            "speaker": "A",
+            "english": "Order tteokbokki too?",
+            "korean": "떡볶이도 같이 시킬까요?",
+            "romaja": "Tteokbokkido gachi sikilkkayo?",
+            "japanese": "떡볶이도 같이 시킬까요?",
+            "romaji": "Tteokbokkido gachi sikilkkayo?"
+          },
+          {
+            "speaker": "B",
+            "english": "Great, let's share!",
+            "korean": "좋아요, 나눠 먹어요!",
+            "romaja": "Joayo, nanwo meogeoyo!",
+            "japanese": "좋아요, 나눠 먹어요!",
+            "romaji": "Joayo, nanwo meogeoyo!"
+          }
+        ]
+      }
     }
   ]
 }
