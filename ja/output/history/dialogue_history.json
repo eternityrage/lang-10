@@ -12959,6 +12959,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T03:23:54.628530",
+      "dialogue": {
+        "topic": "Sleepy morning slang",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Mug, sleepy?",
+            "japanese": "マグ、ねむい？",
+            "romaji": "Magu, nemui?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yeah, super sleepy.",
+            "japanese": "うん、めちゃ ねむい。",
+            "romaji": "Un, mecha nemui."
+          },
+          {
+            "speaker": "A",
+            "english": "Coffee, please!",
+            "japanese": "コーヒー、ちょうだい！",
+            "romaji": "Koohii, choudai!"
+          },
+          {
+            "speaker": "B",
+            "english": "OK, drink up!",
+            "japanese": "いいよ、のんで！",
+            "romaji": "Ii yo, nonde!"
+          }
+        ]
+      }
     }
   ]
 }
