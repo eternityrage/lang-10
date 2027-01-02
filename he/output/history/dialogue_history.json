@@ -16199,6 +16199,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T17:29:40.250570",
+      "dialogue": {
+        "topic": "Shopping & Boutiques",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have a dress?",
+            "target_text": "שלום, יש שמלה?",
+            "transliteration": "Shalom, yesh simla?",
+            "japanese": "שלום, יש שמלה?",
+            "romaji": "Shalom, yesh simla?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a beautiful dress!",
+            "target_text": "כן, שמלה יפה!",
+            "transliteration": "Ken, simla yafa!",
+            "japanese": "כן, שמלה יפה!",
+            "romaji": "Ken, simla yafa!"
+          },
+          {
+            "speaker": "A",
+            "english": "How much is it?",
+            "target_text": "כמה זה עולה?",
+            "transliteration": "Kama ze oleh?",
+            "japanese": "כמה זה עולה?",
+            "romaji": "Kama ze oleh?"
+          },
+          {
+            "speaker": "B",
+            "english": "Fifty shekels, please.",
+            "target_text": "חמישים שקלים, בבקשה.",
+            "transliteration": "Chamishim shkalim, bevakasha.",
+            "japanese": "חמישים שקלים, בבקשה.",
+            "romaji": "Chamishim shkalim, bevakasha."
+          }
+        ]
+      }
     }
   ]
 }
