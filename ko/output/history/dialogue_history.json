@@ -16159,6 +16159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T18:01:38.246152",
+      "dialogue": {
+        "topic": "Cute K-Drama Confession",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Do you like me?",
+            "korean": "너 나 좋아해?",
+            "romaja": "Neo na joahae?",
+            "japanese": "너 나 좋아해?",
+            "romaji": "Neo na joahae?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, I like you a lot!",
+            "korean": "응, 많이 좋아해!",
+            "romaja": "Eung, mani joahae!",
+            "japanese": "응, 많이 좋아해!",
+            "romaji": "Eung, mani joahae!"
+          },
+          {
+            "speaker": "A",
+            "english": "Then, are we day one?",
+            "korean": "그럼 우리 1일?",
+            "romaja": "Geureom uri iril?",
+            "japanese": "그럼 우리 1일?",
+            "romaji": "Geureom uri iril?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, day one starts today!",
+            "korean": "응, 오늘부터 1일!",
+            "romaja": "Eung, oneulbuteo iril!",
+            "japanese": "응, 오늘부터 1일!",
+            "romaji": "Eung, oneulbuteo iril!"
+          }
+        ]
+      }
     }
   ]
 }
