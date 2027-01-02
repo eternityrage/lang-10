@@ -14507,6 +14507,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T03:36:31.250460",
+      "dialogue": {
+        "topic": "Tapas & Cafe",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you have tortilla?",
+            "target_text": "Hola, ¿tiene tortilla?",
+            "japanese": "Hola, ¿tiene tortilla?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it is very good!",
+            "target_text": "¡Sí, está muy buena!",
+            "japanese": "¡Sí, está muy buena!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One tapa, please.",
+            "target_text": "Una tapa, por favor.",
+            "japanese": "Una tapa, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go.",
+            "target_text": "Claro, aquí tiene.",
+            "japanese": "Claro, aquí tiene.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
