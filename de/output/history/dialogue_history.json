@@ -14615,6 +14615,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T12:32:21.447353",
+      "dialogue": {
+        "topic": "Street Music in Berlin",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you play here?",
+            "target_text": "Hallo, spielst du hier?",
+            "japanese": "Hallo, spielst du hier?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, very gladly!",
+            "target_text": "Ja, sehr gern!",
+            "japanese": "Ja, sehr gern!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "That sounds nice.",
+            "target_text": "Das klingt schön.",
+            "japanese": "Das klingt schön.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thanks, have a nice day!",
+            "target_text": "Danke, schönen Tag!",
+            "japanese": "Danke, schönen Tag!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
