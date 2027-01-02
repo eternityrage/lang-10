@@ -14543,6 +14543,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T03:55:33.977873",
+      "dialogue": {
+        "topic": "Rome & Florence Walk",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, where is the Duomo?",
+            "target_text": "Ciao, dov'è il Duomo?",
+            "japanese": "Ciao, dov'è il Duomo?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "It's nearby, on the right!",
+            "target_text": "È vicino, a destra!",
+            "japanese": "È vicino, a destra!",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Shall we go on foot?",
+            "target_text": "Andiamo a piedi?",
+            "japanese": "Andiamo a piedi?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, it's a nice walk!",
+            "target_text": "Sì, è una bella passeggiata!",
+            "japanese": "Sì, è una bella passeggiata!",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
