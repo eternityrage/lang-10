@@ -14651,6 +14651,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T12:26:04.910558",
+      "dialogue": {
+        "topic": "Romantic flirting",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, do you smile for me?",
+            "target_text": "Salut, tu souris pour moi ?",
+            "japanese": "Salut, tu souris pour moi ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, with pleasure!",
+            "target_text": "Oui, avec plaisir !",
+            "japanese": "Oui, avec plaisir !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "Your smile is beautiful.",
+            "target_text": "Ton sourire est beau.",
+            "japanese": "Ton sourire est beau.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Thank you, you are adorable.",
+            "target_text": "Merci, tu es adorable.",
+            "japanese": "Merci, tu es adorable.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
