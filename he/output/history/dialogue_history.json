@@ -16159,6 +16159,46 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T12:13:42.267648",
+      "dialogue": {
+        "topic": "Food & Hummus",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, is there hummus?",
+            "target_text": "היי, יש חומוס?",
+            "transliteration": "Hai, yesh hummus?",
+            "japanese": "היי, יש חומוס?",
+            "romaji": "Hai, yesh hummus?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh and warm!",
+            "target_text": "כן, טרי וחם!",
+            "transliteration": "Ken, tari ve-cham!",
+            "japanese": "כן, טרי וחם!",
+            "romaji": "Ken, tari ve-cham!"
+          },
+          {
+            "speaker": "A",
+            "english": "Can I have tahini too?",
+            "target_text": "אפשר גם טחינה?",
+            "transliteration": "Efshar gam tchina?",
+            "japanese": "אפשר גם טחינה?",
+            "romaji": "Efshar gam tchina?"
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, bon appetit, friend!",
+            "target_text": "בטח, בתיאבון חבר!",
+            "transliteration": "Betach, bete'avon chaver!",
+            "japanese": "בטח, בתיאבון חבר!",
+            "romaji": "Betach, bete'avon chaver!"
+          }
+        ]
+      }
     }
   ]
 }
