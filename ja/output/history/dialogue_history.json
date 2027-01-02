@@ -13023,6 +13023,38 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T17:22:51.219975",
+      "dialogue": {
+        "topic": "Hot Coffee and Sugar",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Coffee, is it hot?",
+            "japanese": "コーヒー、あついですか？",
+            "romaji": "Koohii, atsui desu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, a little hot.",
+            "japanese": "はい、すこし あついです。",
+            "romaji": "Hai, sukoshi atsui desu."
+          },
+          {
+            "speaker": "A",
+            "english": "Do you want sugar?",
+            "japanese": "さとう、いりますか？",
+            "romaji": "Satou, irimasu ka?"
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, please!",
+            "japanese": "はい、おねがいします！",
+            "romaji": "Hai, onegai shimasu!"
+          }
+        ]
+      }
     }
   ]
 }
