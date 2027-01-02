@@ -14543,6 +14543,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T12:20:00.039027",
+      "dialogue": {
+        "topic": "Shopping & Market",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hi, how much is this?",
+            "target_text": "Hola, ¿cuánto cuesta esto?",
+            "japanese": "Hola, ¿cuánto cuesta esto?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Only two euros.",
+            "target_text": "Solo dos euros.",
+            "japanese": "Solo dos euros.",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "I want one, please.",
+            "target_text": "Quiero uno, por favor.",
+            "japanese": "Quiero uno, por favor.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Sure, here you go.",
+            "target_text": "Claro, aquí tienes.",
+            "japanese": "Claro, aquí tienes.",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
