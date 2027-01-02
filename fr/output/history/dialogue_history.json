@@ -14615,6 +14615,42 @@
           }
         ]
       }
+    },
+    {
+      "timestamp": "2027-01-02T03:43:04.173466",
+      "dialogue": {
+        "topic": "Parisian Cafe & Bakery",
+        "lines": [
+          {
+            "speaker": "A",
+            "english": "Hello, do you have bread?",
+            "target_text": "Bonjour, vous avez du pain ?",
+            "japanese": "Bonjour, vous avez du pain ?",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Yes, fresh bread!",
+            "target_text": "Oui, du pain frais !",
+            "japanese": "Oui, du pain frais !",
+            "romaji": ""
+          },
+          {
+            "speaker": "A",
+            "english": "One baguette, please.",
+            "target_text": "Une baguette, s'il vous plaît.",
+            "japanese": "Une baguette, s'il vous plaît.",
+            "romaji": ""
+          },
+          {
+            "speaker": "B",
+            "english": "Here you go, have a good day!",
+            "target_text": "Voilà, bonne journée !",
+            "japanese": "Voilà, bonne journée !",
+            "romaji": ""
+          }
+        ]
+      }
     }
   ]
 }
